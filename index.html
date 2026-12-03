@@ -633,8 +633,16 @@ function build(id){const g=new THREE.Group();
     const th=mk(new THREE.CylinderGeometry(.08,.08,.26,12),gl,.46,0,.05);th.rotation.z=Math.PI/2.6;g.add(th);
     const cuff=mk(new THREE.CylinderGeometry(.2,.22,.22,24),M('#ff4b3e',{roughness:.4}),0,0,-.42);cuff.rotation.x=Math.PI/2;g.add(cuff)}
   if(id==='weight'){const w=makeWeight();w.scale.setScalar(.38);g.add(w)}
-  if(id==='flick'){const sk=M('#f2c6a6',{roughness:.6});const f=mk(new THREE.CylinderGeometry(.07,.08,.55,16),sk,0,-.3,0);g.add(f);g.add(mk(new THREE.SphereGeometry(.07,16,12),sk,0,-.02,0));
-    const nail=mk(new THREE.SphereGeometry(.05,12,8),M('#ffd9d0',{roughness:.3}),0,-.03,.045);nail.scale.set(1,1.2,.35);g.add(nail);const fist=mk(new THREE.SphereGeometry(.2,20,16),sk,.02,-.62,-.02);fist.scale.set(1,.9,.85);g.add(fist)}
+  if(id==='flick'){const sk=M('#f0c3a2',{roughness:.62}),nm=M('#ffd9d0',{roughness:.3});
+    const fist=mk(new THREE.SphereGeometry(.15,24,18),sk,0,-.02,-.2);fist.scale.set(1.05,.85,1);g.add(fist);
+    [-.075,.075,.13].forEach((x,k)=>{const kn=mk(new THREE.SphereGeometry(.045,14,10),sk,x,.06-k*.01,-.1);kn.scale.set(1,.8,1.2);g.add(kn)});
+    const piv=new THREE.Group();piv.position.set(0,.06,-.08);g.add(piv);
+    const seg1=mk(new THREE.CylinderGeometry(.04,.045,.13,14),sk,0,0,.065);seg1.rotation.x=Math.PI/2;piv.add(seg1);
+    const j2=new THREE.Group();j2.position.z=.13;piv.add(j2);j2.add(mk(new THREE.SphereGeometry(.041,12,10),sk));
+    const seg2=mk(new THREE.CylinderGeometry(.037,.04,.12,14),sk,0,0,.06);seg2.rotation.x=Math.PI/2;j2.add(seg2);
+    const tip=mk(new THREE.SphereGeometry(.037,14,10),sk,0,0,.12);j2.add(tip);const nail=mk(new THREE.SphereGeometry(.03,12,8),nm,0,.022,.11);nail.scale.set(1,.35,1.25);j2.add(nail);
+    const th=mk(new THREE.SphereGeometry(.05,14,10),sk,-.03,-.01,-.02);th.scale.set(1.25,.8,1.6);g.add(th);
+    g.userData.piv=piv;g.userData.j2=j2;g.traverse(o=>{o.castShadow=false});const root=new THREE.Group();root.add(g);root.visible=false;scene.add(root);return root}
   if(id==='swatter'){const c=document.createElement('canvas');c.width=c.height=128;const x=c.getContext('2d');x.fillStyle='#e85a8a';x.fillRect(0,0,128,128);x.strokeStyle='#a8305a';x.lineWidth=3;for(let i=0;i<=128;i+=12){x.beginPath();x.moveTo(i,0);x.lineTo(i,128);x.stroke();x.beginPath();x.moveTo(0,i);x.lineTo(128,i);x.stroke()}
     const tx=new THREE.CanvasTexture(c);tx.encoding=THREE.sRGBEncoding;g.add(mk(new THREE.BoxGeometry(.42,.42,.02),new THREE.MeshStandardMaterial({map:tx,roughness:.6}),0,.05,0));g.add(mk(new THREE.CylinderGeometry(.025,.025,1,10),M('#c9c9c9',{metalness:.5,roughness:.4}),0,-.65,0))}
   if(id==='marker'){g.add(mk(new THREE.ConeGeometry(.04,.1,16),M('#111',{roughness:.4}),0,-.05,0));const b=mk(new THREE.CylinderGeometry(.07,.07,.7,20),M('#151515',{roughness:.35}),0,-.45,0);g.add(b);g.add(mk(new THREE.CylinderGeometry(.072,.072,.18,20),M('#eeeeee',{roughness:.5}),0,-.5,0));g.cone=true}
@@ -686,7 +694,7 @@ function askUnlock(id){const t=TOOLS.find(x=>x.id===id);$('adTool').textContent=
 $('dock').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.lock){askUnlock(b.dataset.t);return}fxReleaseTool();
   const was=toolObj.visible;toolObj.visible=false;tool=TOOLS.find(t=>t.id===b.dataset.t);toolObj=models[tool.id];toolObj.visible=was;
   document.querySelectorAll('#dock button').forEach(x=>x.setAttribute('aria-pressed',x===b));
-  if(tool.id==='tweezers'){if(!fainted)enterNose()}else exitNose();if(tool.id==='pimple')enterPimple();else exitPimple();if(tool.id==='marker')enterMarker();else exitMarker();bigW.visible=tool.id==='weight';if(tool.id==='weight'){wGoal.set(0,1.95,0);bigW.position.copy(wGoal)}});
+  if(tool.id==='tweezers'){if(!fainted)enterNose()}else exitNose();if(tool.id==='pimple')enterPimple();else exitPimple();if(tool.id==='marker')enterMarker();else exitMarker();if(tool.id==='flick')enterFlick();else exitFlick();bigW.visible=tool.id==='weight';if(tool.id==='weight'){wGoal.set(0,1.95,0);bigW.position.copy(wGoal)}});
 
 // pointer
 const ray=new THREE.Raycaster(),ndc=new THREE.Vector2(),plane=new THREE.Plane(new THREE.Vector3(0,0,1),-1.25);
@@ -736,7 +744,7 @@ const SFX={
   drip(t){osc('sine',rnd(1300,1700),rnd(380,520),t,.07,.12,.001)},
   weight(t){osc('sine',90,32,t,.45,.9,.003);noise(t,.25,.6,'lowpass',600,.7,120);osc('square',60,30,t,.2,.15,.003)},
   boom(t){osc('sine',70,28,t,.6,.8,.004);noise(t,.4,.4,'lowpass',300,.7,60)},
-  flickhit(t,x=1){osc('sine',1800,600,t,.03,.5,.001);noise(t,.025,.7,'highpass',3500);osc('sine',220+x*40,90,t+.005,.09,.3+x*.08,.002)},
+  flickhit(t,x=1){noise(t,.012,.9,'highpass',4500);osc('triangle',2600,900,t,.02,.5,.0008);osc('sine',1400-x*120,500,t,.035,.45,.001);osc('sine',260+x*30,70,t+.004,.12,.35+x*.12,.002);noise(t+.003,.05,.25+x*.08,'bandpass',900,1.2,300)},
   swatter(t){noise(t,.06,.9,'bandpass',2600,.8,1200);noise(t,.015,.6,'highpass',6000);osc('sine',130,60,t,.06,.35,.002)},
   marker(t){noise(t,.09,.12,'bandpass',rnd(3500,5500),6)},
   giggle(t){for(let i=0;i<4;i++)osc('triangle',rnd(500,700)+i*40,rnd(800,1000),t+i*.07,.05,.07,.005)},
@@ -954,11 +962,31 @@ const puffTex=(()=>{const c=document.createElement('canvas');c.width=c.height=64
 // --- 딱밤 (hold to charge, release to flick)
 let fl=null;
 const XH={};
-XH.flick={down(e){const h=hh(e);if(!h)return false;fl={...h,charge:0};toolAt=h.p.clone().addScaledVector(h.n,.03);say(draw('flk0',['…뭐 하려고?','그 손가락 내려놔','이마는 안 돼 이마는!']));return true},
-  move(e){},
-  up(){if(!fl)return;const c=fl.charge,pw2=.6+c*2.4;sound('flickhit',c*3);paint(fl.uv,22+c*38,RED);bulge(fl.dir,.015+c*.05,.11);
-    hv.x+=-fl.dir.y*(2+c*7);hv.y+=fl.dir.x*(2+c*7);squash=.6+c*.4;shake=.04+c*.2;if(c>.7)stars();toolAt=fl.p.clone().addScaledVector(fl.n,.03);
-    registerHit(pw2);say(c>.75?draw('flk2',['으아악 이마 깨진다!!','별이 보여…','그건 딱밤이 아니라 대포야']):line());lastSayAt=performance.now();idleSaid=false;fl=null;ring.visible=false}};
+let whipA=0,whipV=0;let flSnap=0,flHover=null,flTickT=0,fkMode=false;const fkCenter=V(0,0,0);
+function enterFlick(){if(fkMode)return;fkMode=true;say(draw('flk0',['…그 손가락 뭐야?','딱밤은 안 돼 딱밤은','이마 가리고 있을 거야!']))}
+function exitFlick(){fkMode=false;fl=null;ring.visible=false}
+XH.flick={down(e){const h=hh(e);if(!h)return false;fl={...h,charge:0};flHover=h;flSnap=0;flTickT=0;buzz(8);return true},
+  move(e){const h=hh(e);if(h&&!fl)flHover=h},
+  up(){if(!fl)return;const c=Math.max(.15,fl.charge),pw2=.5+c*2.6;flSnap=1;
+    sound('flickhit',c*3);if(c>.6)setTimeout(()=>sound('flickhit',c*2),35);buzz(c>.7?[40,20,120]:c>.35?[30,15,60]:20);
+    paint(fl.uv,16+c*42,[[0,`rgba(235,40,50,${.55+c*.35})`],[.5,`rgba(240,70,70,${.3+c*.3})`],[1,'rgba(255,90,90,0)']]);if(c>.5){const u0=fl.uv;setTimeout(()=>paint(u0,10+c*18,BRUISE),600)}
+    bulge(fl.dir,.012+c*.065,.09+c*.04);
+    whipV-=5+c*15;hv.y+=fl.dir.x*(1.5+c*5);setTimeout(()=>{if(c>.45)say(draw('whip',['목… 목 꺾였어…','으어… 천장 보였어','머리가 뒤로 날아갈 뻔!']))},700);squash=.4+c*.6;shake=.03+c*.28;if(c>.65)stars();
+    registerHit(pw2);say(c>.8?draw('flk2',['으아악 이마 깨진다!!','별이 보여…','그건 딱밤이 아니라 대포야','이마에 혹 생겼잖아!!']):c>.4?draw('t_flick',TOOL_LINES.flick):draw('flk1',['아얏','따끔해…','그 정도는 참는다']));
+    lastSayAt=performance.now();idleSaid=false;fl=null;ring.visible=false;setTimeout(()=>{if(!fl)flHover=null},380)}};
+function stepFlick(dt,t){const root=models.flick,g=root.children[0],piv=g.userData.piv,j2=g.userData.j2;
+  head.updateMatrixWorld();const fc=eyeTex?{x:(eyeTex[0].x+eyeTex[1].x)/2/2048,y:1-((eyeTex[0].y+eyeTex[1].y)/2-70)/1024}:{x:.25,y:.6};
+  fkCenter.copy(surf(fc.x,fc.y,1.0));lookZoom.copy(fkCenter).add(V(0,.15,0));camZoom.copy(lookZoom).add(V(.1,.02,3.1));
+  const tgt=fl||flHover;root.visible=true;root.scale.setScalar(1.25);
+  if(tgt){const p=tgt.p,n=tgt.n;const back=fl?.15+fl.charge*.07:.2;const side=V(1,0,0).applyQuaternion(camera.quaternion);const want=p.clone().addScaledVector(n,back).addScaledVector(side,.13).add(V(0,-.07,0));
+    if(fl){want.x+=Math.sin(t*60)*.004*fl.charge;want.y+=Math.cos(t*53)*.004*fl.charge}
+    root.position.lerp(want,Math.min(1,dt*(fl?30:14)));root.lookAt(p.clone().add(V(0,-.02,0)))}
+  else{root.position.lerp(hover.clone().add(V(.2,-.1,.3)),Math.min(1,dt*10));root.rotation.set(0,0,0)}
+  let curl;if(fl){fl.charge=Math.min(1,fl.charge+dt*1.05);curl=-(.5+fl.charge*1.25);flTickT-=dt;if(flTickT<=0){flTickT=.11-fl.charge*.05;sound('tick',fl.charge);if(Math.random()<.5)buzz(5)}
+    placeRing(fl.p,fl.n);ring.scale.setScalar(.8+fl.charge*1.8);ring.material.color.setRGB(1,1-fl.charge*.85,.15)}
+  else if(flSnap>0){flSnap=Math.max(0,flSnap-dt*5);const k=1-flSnap;curl=k<.25?.35:.35*(1-(k-.25)/.75)}
+  else curl=-.35;
+  piv.rotation.x+= (curl-piv.rotation.x)*Math.min(1,dt*(flSnap>0&&flSnap>.75?60:18));j2.rotation.x=Math.min(0,piv.rotation.x)*.6}
 // --- 매직펜
 let mk2=null;
 let mkMode=false,mkCol='#141418',mkW=7,inkDirty=null;const mkCenter=V(0,0,0);
@@ -1045,8 +1073,7 @@ function fxReleaseTool(){if(dragMode&&XH[dragMode]){XH[dragMode].up();dragMode=n
 function fxReset(){ix.clearRect(0,0,W,H);if(pmMode){exitPimple();if(tool.id==='pimple')enterPimple()}fxObjs.splice(0).forEach(f=>rmObj(f.o));trails=[];wasT=-1;frizz=0;hair.scale.setScalar(1);headMesh.material.emissive.setRGB(0,0,0);headMesh.material.map=texture;headMesh.material.needsUpdate=true}
 function stepFX(dt,t){
   // charge flick
-  if(fl){fl.charge=Math.min(1,fl.charge+dt*1.1);placeRing(fl.p,fl.n);ring.scale.setScalar(1+fl.charge*1.6);ring.material.color.setRGB(1,1-fl.charge*.8,.2);if(Math.random()<.1)buzz(5)}
-  else if(tool.id!=='press'){ring.material.color.setHex(0xff4b3e)}
+  if(!fl&&tool.id!=='press'){ring.material.color.setHex(0xff4b3e)}
   // tickle wiggle
   if(tk>0){tk=Math.max(0,tk-dt*.5);head.rotation.y+=Math.sin(t*28)*.07*Math.min(1,tk);head.rotation.z+=Math.sin(t*19)*.04*Math.min(1,tk)}
   // shock
@@ -1197,7 +1224,7 @@ function loop(){
   // spring head
   hv.x+=(-60*hr.x-7*hv.x)*dt;hv.y+=(-60*hr.y-7*hv.y)*dt;hr.x+=hv.x*dt;hr.y+=hv.y*dt;
   faintK+=((fainted?1:0)-faintK)*Math.min(1,dt*(fainted?4:3));
-  head.rotation.set(hr.x-faintK*.35,hr.y+Math.sin(t*.8)*.06*(1-faintK)*(mkMode?0:1),faintK*.85);
+  head.rotation.set(hr.x-faintK*.35,hr.y+Math.sin(t*.8)*.06*(1-faintK)*((mkMode||fkMode)?0:1),faintK*.85);
   head.position.x=s>=2&&!fainted&&!reduce?Math.sin(t*55)*(s===3?.018:.01):faintK*.12;head.position.y=.15-faintK*.2;
   if(doomT>0){doomT=(doomEnd-performance.now())/1000;$('doom').textContent=`${doomName} 기절까지 ${Math.ceil(doomT)}초`;if(doomT<=0)faint()}
   sealK+=((sealed?1:0)-sealK)*Math.min(1,dt*5);
@@ -1223,23 +1250,24 @@ function loop(){
       if(need>.7&&wBoom<2){wBoom=2;shake=.4;buzz([120,30,200]);sound('boom');const sp=screenOf(V(bigW.position.x,bigW.position.y-.45,0));fxText('콰직!!',sp.x,sp.y,'big');registerHit(2);bulge(uvToLocal(.25,.9),.05,.22);say(draw('wt2',['납…작…','종이가… 된 기분…','숨… 못… 쉬…','{me}… 항복…'].map(x=>x.replace('{me}',meName()))))}}}
   sqv+=(150*(sqTarget-sq)-7*sqv)*dt;sq+=sqv*dt;sq=Math.max(-.35,Math.min(.85,sq));
   sxv+=(150*(sxTarget-sx)-7*sxv)*dt;sx+=sxv*dt;sx=Math.max(-.3,Math.min(.65,sx));
-  stepExpr(dt);squash=Math.max(0,squash-dt*6);const q=Math.sin(squash*Math.PI)*.07;
+  stepExpr(dt);whipV+=(-38*whipA-3.6*whipV)*dt;whipA+=whipV*dt;if(whipA<-1.25){whipA=-1.25;whipV=Math.abs(whipV)*.35}{const d=1.1;head.rotation.x+=whipA;head.position.y+=d*(Math.cos(whipA)-1);head.position.z=d*Math.sin(whipA)}
+  squash=Math.max(0,squash-dt*6);const q=Math.sin(squash*Math.PI)*.07;
   skull.scale.set((1+q)*(1+sq*.8)*(1-sx),(1.12-q*1.4)*(1-sq)*(1+sx*.45),(1+q)*(1+sq*.55)*(1+sx*.35));head.position.y-=.7*sq;if(bigW.visible)head.rotation.z+=bigW.position.x*.35*Math.max(0,sq);
   shake=Math.max(0,shake-dt*.9);
-  flushInk();if(mkMode)stepMarker();
-  zoomK+=(((noseMode||pmMode||mkMode)?1:0)-zoomK)*Math.min(1,dt*4);if(noseMode)stepNose(dt,t);if(pmMode)stepPimple(dt,t);
+  flushInk();if(mkMode)stepMarker();if(fkMode)stepFlick(dt,t);
+  zoomK+=(((noseMode||pmMode||mkMode||fkMode)?1:0)-zoomK)*Math.min(1,dt*4);if(noseMode)stepNose(dt,t);if(pmMode)stepPimple(dt,t);
   camera.position.lerpVectors(camBase,camZoom,zoomK);camera.position.x+=(Math.random()-.5)*shake;camera.position.y+=(Math.random()-.5)*shake;
   tmp.copy(lookBase).lerp(lookZoom,zoomK);camera.lookAt(tmp);
   if(performance.now()-lastHitAt>1100&&!$('combo').hidden)$('combo').hidden=true;
   if(hits&&!idleSaid&&!fainted&&!sealed&&!grab&&!wDrag&&!nGrab&&performance.now()-lastHitAt>5500){idleSaid=true;say(draw('idle'+(stageOf()>=2?1:0),IDLE[stageOf()>=2?1:0]).replace(/\{me\}/g,meName()))}
   // tool
   strikeT+=dt;const c=strikeT<.07?strikeT/.07:Math.max(0,1-(strikeT-.07)/.25);
-  if(!noseMode&&tool.id!=='press'&&tool.id!=='weight'){tmp.copy(hover).add({x:.25,y:.25,z:.35});toolObj.position.lerpVectors(tmp,contact,c);
+  if(!noseMode&&tool.id!=='press'&&tool.id!=='weight'&&tool.id!=='flick'){tmp.copy(hover).add({x:.25,y:.25,z:.35});toolObj.position.lerpVectors(tmp,contact,c);
   toolObj.rotation.set(-(1-c)*.5,(1-c)*.35,(1-c)*.45);}
   if(tool.id==='press'){toolObj.scale.setScalar(.42);const anchor=grab?grab.cur:(ring.visible?ring.position:hover);toolObj.position.lerp(anchor.clone().addScaledVector(camDir(),-.14).add(V(.1,-.08,0)),Math.min(1,dt*22));toolObj.rotation.set(1.25,0,.3)}else{ring.visible=false;if(tool.id!=='tweezers'||!noseMode)toolObj.scale.setScalar(1)}
   if(!grab)ring.scale.setScalar(1);
   if(tool.id==='weight')toolObj.visible=false;
-  if(XH[tool.id]&&tool.id!=='pimple'){toolObj.scale.setScalar(tool.id==='flick'?.7:.8);const at=toolAt||hover;const tgt=at.clone();
+  if(XH[tool.id]&&tool.id!=='pimple'&&tool.id!=='flick'){toolObj.scale.setScalar(tool.id==='flick'?.7:.8);const at=toolAt||hover;const tgt=at.clone();
     if(tool.id==='flick'&&fl)tgt.addScaledVector(fl.n,.05+fl.charge*.35);
     if(tool.id==='saw'&&sawS&&sawS.stuck)tgt.add(V((Math.random()-.5)*.05,(Math.random()-.5)*.05,0));
     toolObj.position.lerp(tgt,Math.min(1,dt*(dragMode?30:18)));toolObj.rotation.set(-.15,.25,tool.id==='feather'?.3+Math.sin(t*9)*.25:.25)}
