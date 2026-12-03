@@ -449,6 +449,78 @@ function drawHair(){
 
 function stageOf(){return painVal<4?0:painVal<9?1:painVal<15?2:3}
 let skinNoise=null;
+// ================= photo expression rig (triangle-mesh warp) =================
+let rig=null;const EX={close:0,squint:0,worry:0,angry:0,open:0,frown:0,smile:0,oh:0};const EXr={...EX};let exLast=0,blinkT=3,flinchT=0,blinkK=0;
+function delaunay(pts){const n=pts.length;let minX=1e9,minY=1e9,maxX=-1e9,maxY=-1e9;pts.forEach(p=>{minX=Math.min(minX,p.x);minY=Math.min(minY,p.y);maxX=Math.max(maxX,p.x);maxY=Math.max(maxY,p.y)});
+  const d=Math.max(maxX-minX,maxY-minY)*10,mx_=(minX+maxX)/2,my_=(minY+maxY)/2;const P=pts.concat([{x:mx_-d,y:my_-d},{x:mx_+d,y:my_-d},{x:mx_,y:my_+d}]);
+  let tris=[[n,n+1,n+2]];const cc=t=>{const [a,b,c]=t.map(i=>P[i]);const D2=2*(a.x*(b.y-c.y)+b.x*(c.y-a.y)+c.x*(a.y-b.y))||1e-9;
+    const ux=((a.x*a.x+a.y*a.y)*(b.y-c.y)+(b.x*b.x+b.y*b.y)*(c.y-a.y)+(c.x*c.x+c.y*c.y)*(a.y-b.y))/D2,uy=((a.x*a.x+a.y*a.y)*(c.x-b.x)+(b.x*b.x+b.y*b.y)*(a.x-c.x)+(c.x*c.x+c.y*c.y)*(b.x-a.x))/D2;return {x:ux,y:uy,r:(a.x-ux)**2+(a.y-uy)**2}};
+  for(let i=0;i<n;i++){const p=P[i],bad=[],good=[];tris.forEach(t=>{const c=t.c||(t.c=cc(t));((p.x-c.x)**2+(p.y-c.y)**2<c.r?bad:good).push(t)});
+    const edges=[];bad.forEach(t=>{[[t[0],t[1]],[t[1],t[2]],[t[2],t[0]]].forEach(e=>{const k=edges.findIndex(f=>(f[0]===e[1]&&f[1]===e[0])||(f[0]===e[0]&&f[1]===e[1]));if(k>=0)edges.splice(k,1);else edges.push(e)})});
+    tris=good;edges.forEach(e=>tris.push([e[0],e[1],i]))}
+  return tris.filter(t=>t[0]<n&&t[1]<n&&t[2]<n).map(t=>[t[0],t[1],t[2]])}
+function buildRig(full,T){const avg=(a,b)=>{let x=0,y=0;for(let i=a;i<=b;i++){x+=T[i].x;y+=T[i].y}const k=b-a+1;return {x:x/k,y:y/k}};
+  const le=avg(36,41),re=avg(42,47),mo=avg(48,59),em={x:(le.x+re.x)/2,y:(le.y+re.y)/2};let dn={x:mo.x-em.x,y:mo.y-em.y};const L0=Math.hypot(dn.x,dn.y)||1;dn={x:dn.x/L0,y:dn.y/L0};const rt={x:-dn.y,y:dn.x};
+  const D=Math.hypot(re.x-le.x,re.y-le.y)*2.2;
+  const pts=T.map(p=>({x:p.x,y:p.y}));
+  // eyelid creases (between brow and upper lid) + under-eye anchors
+  [[37,19],[38,20],[43,23],[44,24]].forEach(([l,b])=>pts.push({x:T[l].x+(T[b].x-T[l].x)*.5,y:T[l].y+(T[b].y-T[l].y)*.5}));
+  [40,41,46,47,36,39,42,45].forEach(i=>pts.push({x:T[i].x+dn.x*D*.07,y:T[i].y+dn.y*D*.07}));
+  // ring around mouth
+  for(let i=48;i<=59;i+=2)pts.push({x:mo.x+(T[i].x-mo.x)*1.45,y:mo.y+(T[i].y-mo.y)*1.55});
+  // outer frame
+  let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;T.forEach(p=>{x0=Math.min(x0,p.x);y0=Math.min(y0,p.y);x1=Math.max(x1,p.x);y1=Math.max(y1,p.y)});
+  x0-=D*.45;x1+=D*.45;y0-=D*.75;y1+=D*.45;for(let k=0;k<=4;k++){const fx=x0+(x1-x0)*k/4,fy=y0+(y1-y0)*k/4;pts.push({x:fx,y:y0},{x:fx,y:y1});if(k>0&&k<4)pts.push({x:x0,y:fy},{x:x1,y:fy})}
+  const bx0=Math.max(0,Math.floor(x0-4)),by0=Math.max(0,Math.floor(y0-4)),bw=Math.min(W,Math.ceil(x1+4))-bx0,bh=Math.min(H,Math.ceil(y1+4))-by0;
+  const crop=document.createElement('canvas');crop.width=bw;crop.height=bh;crop.getContext('2d').drawImage(full,-bx0,-by0);
+  rig={full,crop,ox:bx0,oy:by0,src:pts,tris:delaunay(pts),dn,rt,D,mo,eyeH:(Math.hypot(T[37].x-T[41].x,T[37].y-T[41].y)+Math.hypot(T[44].x-T[46].x,T[44].y-T[46].y))/2}}
+function rigDest(){const R=rig,S=R.src,d=S.map(p=>({x:p.x,y:p.y})),dn=R.dn,rt=R.rt,D=R.D,e=EXr;
+  const mv=(i,a,b)=>{d[i].x+=dn.x*a+rt.x*b;d[i].y+=dn.y*a+rt.y*b};
+  const toward=(i,j,k)=>{d[i].x+=(S[j].x-S[i].x)*k;d[i].y+=(S[j].y-S[i].y)*k};
+  const shut=Math.min(1,Math.max(e.close,e.squint*.75));
+  [[37,41],[38,40],[43,47],[44,46]].forEach(([u,l])=>toward(u,l,shut*.92));[[41,37],[40,38],[47,43],[46,44]].forEach(([l,u])=>toward(l,u,e.squint*.12));
+  // crease follows a little
+  [68,69,70,71].forEach((ci,k)=>{const u=[37,38,43,44][k],l=[41,40,47,46][k];d[ci].x+=(S[l].x-S[u].x)*shut*.35;d[ci].y+=(S[l].y-S[u].y)*shut*.35});
+  // brows: worry (inner up), angry (inner down)
+  const bw=e.worry*.07*D-e.angry*.04*D;[[21,1],[20,.6],[22,1],[23,.6]].forEach(([i,k])=>mv(i,-bw*k,0));[[17,1],[18,.5],[26,1],[25,.5]].forEach(([i,k])=>mv(i,e.worry*.02*D*k+e.angry*.01*D*k,0));
+  mv(21,0,(e.worry+e.angry)*.012*D);mv(22,0,-(e.worry+e.angry)*.012*D);
+  // mouth
+  const o=e.open*.13*D,c1=-e.frown*.045*D+e.smile*.045*D;
+  [[55,.6],[56,.9],[57,1],[58,.9],[59,.6],[65,.9],[66,1],[67,.9]].forEach(([i,k])=>mv(i,o*k,0));[[61,.25],[62,.3],[63,.25]].forEach(([i,k])=>mv(i,-o*k*.4,0));
+  [[6,.3],[7,.6],[8,.8],[9,.6],[10,.3]].forEach(([i,k])=>mv(i,o*k*.55,0));
+  [48,60].forEach(i=>mv(i,-c1+o*.25,-e.smile*.02*D+e.oh*.05*D));[54,64].forEach(i=>mv(i,-c1+o*.25,e.smile*.02*D-e.oh*.05*D));
+  [[49,.5],[59,.5],[53,.5],[55,.5]].forEach(([i,k])=>mv(i,-c1*k,0));
+  if(e.smile>0){[[3,.03],[13,.03],[4,.02],[12,.02]].forEach(([i,k])=>mv(i,-e.smile*k*D,0))}
+  return d}
+function drawFaceWarp(){const R=rig;if(!R)return;const d=rigDest();const cr=R.crop,ox=R.ox,oy=R.oy;bx.drawImage(R.full,0,0);
+  const mvd=i=>Math.abs(d[i].x-R.src[i].x)+Math.abs(d[i].y-R.src[i].y)>.3;
+  R.tris.forEach(([a,b,c])=>{if(!mvd(a)&&!mvd(b)&&!mvd(c))return;const s0=R.src[a],s1=R.src[b],s2=R.src[c],d0=d[a],d1=d[b],d2=d[c];
+    const den=(s0.x*(s1.y-s2.y)+s1.x*(s2.y-s0.y)+s2.x*(s0.y-s1.y));if(Math.abs(den)<1e-6)return;
+    const ma=(d0.x*(s1.y-s2.y)+d1.x*(s2.y-s0.y)+d2.x*(s0.y-s1.y))/den,mb=(d0.y*(s1.y-s2.y)+d1.y*(s2.y-s0.y)+d2.y*(s0.y-s1.y))/den,
+      mc=(d0.x*(s2.x-s1.x)+d1.x*(s0.x-s2.x)+d2.x*(s1.x-s0.x))/den,md=(d0.y*(s2.x-s1.x)+d1.y*(s0.x-s2.x)+d2.y*(s1.x-s0.x))/den,
+      me=(d0.x*(s1.x*s2.y-s2.x*s1.y)+d1.x*(s2.x*s0.y-s0.x*s2.y)+d2.x*(s0.x*s1.y-s1.x*s0.y))/den,mf=(d0.y*(s1.x*s2.y-s2.x*s1.y)+d1.y*(s2.x*s0.y-s0.x*s2.y)+d2.y*(s0.x*s1.y-s1.x*s0.y))/den;
+    const cx_=(d0.x+d1.x+d2.x)/3,cy_=(d0.y+d1.y+d2.y)/3,g=v=>({x:v.x+(v.x-cx_)*.02+(v.x>cx_?.6:-.6),y:v.y+(v.y-cy_)*.02+(v.y>cy_?.6:-.6)});const e0=g(d0),e1=g(d1),e2=g(d2);
+    bx.save();bx.beginPath();bx.moveTo(e0.x,e0.y);bx.lineTo(e1.x,e1.y);bx.lineTo(e2.x,e2.y);bx.closePath();bx.clip();bx.setTransform(ma,mb,mc,md,me,mf);bx.drawImage(cr,ox,oy);bx.restore()});
+  // open mouth interior
+  if(EXr.open>.12||EXr.oh>.2){bx.save();bx.beginPath();[60,61,62,63,64,65,66,67].forEach((i,k)=>k?bx.lineTo(d[i].x,d[i].y):bx.moveTo(d[i].x,d[i].y));bx.closePath();
+    const g=bx.createLinearGradient(0,d[62].y,0,d[66].y);g.addColorStop(0,'#1c0505');g.addColorStop(1,'#5a1414');bx.fillStyle=g;bx.globalAlpha=Math.min(1,(EXr.open+EXr.oh)*2.2);bx.fill();bx.restore()}}
+function refreshFace(){if(!rig)return;bx.fillStyle=skin;bx.fillRect(0,0,W,H);if(skinNoise)bx.drawImage(skinNoise,0,0);drawFaceWarp();
+  if(fainted){const eh=85,ey=530+(+$('posY').value),cx=512;bx.strokeStyle='#1b1714';bx.lineWidth=11;bx.lineCap='round';
+    [-1,1].forEach(k=>{const ex=cx+k*eh;bx.beginPath();bx.moveTo(ex-24,ey-24);bx.lineTo(ex+24,ey+24);bx.moveTo(ex+24,ey-24);bx.lineTo(ex-24,ey+24);bx.stroke()})}
+  compose()}
+function exTargets(dt){const s=stageOf(),T={close:0,squint:0,worry:0,angry:0,open:0,frown:0,smile:0,oh:0};
+  const base=[{},{worry:.45,frown:.4,squint:.12},{worry:.85,frown:.7,squint:.4,open:.3},{worry:1,frown:.85,squint:.6,open:.55}][Math.min(3,s)];Object.assign(T,base);
+  if(typeof tk!=='undefined'&&tk>.25){Object.assign(T,{smile:Math.min(1,tk),open:.45,squint:.65,worry:0,frown:0})}
+  if(typeof shk!=='undefined'&&shk){Object.assign(T,{open:.75,oh:.6,close:0,squint:0,worry:.6})}
+  if(typeof wasT!=='undefined'&&wasT>0&&wasT<5){Object.assign(T,{squint:.95,open:.5,worry:.9,frown:.6})}
+  if(typeof nGrab!=='undefined'&&nGrab)T.squint=Math.max(T.squint,Math.min(1,nGrab.tension||0));
+  if(typeof pmGrab!=='undefined'&&pmGrab)T.squint=Math.max(T.squint,.7);
+  if(fainted)Object.assign(T,{close:1,open:.35,worry:.3});
+  blinkT-=dt;if(blinkT<=0){blinkT=rnd(2.5,5.5);blinkK=.14}if(blinkK>0){blinkK-=dt;T.close=Math.max(T.close,1)}
+  if(flinchT>0){flinchT-=dt;T.close=1;T.angry=.8;T.worry=0;T.frown=Math.max(T.frown,.6)}
+  return T}
+function stepExpr(dt){if(!rig)return;const T=exTargets(dt);let diff=0;for(const k in EXr){const fast=(k==='close');const r=fast?Math.min(1,dt*30):Math.min(1,dt*7);EXr[k]+=(T[k]-EXr[k])*r;diff=Math.max(diff,Math.abs(EXr[k]-EX[k]))}
+  const now=performance.now();if(diff>.035&&now-exLast>45){exLast=now;Object.assign(EX,EXr);refreshFace()}}
 function drawBase(){
   bx.fillStyle=skin;bx.fillRect(0,0,W,H);
   if(!skinNoise){skinNoise=document.createElement('canvas');skinNoise.width=W;skinNoise.height=H;const nx=skinNoise.getContext('2d');
@@ -464,13 +536,13 @@ function drawBase(){
     noseTex=fit.nose.map(toT);if(fit.pts){const T=fit.pts.map(toT);const D=Math.hypot(T[42].x-T[39].x,T[42].y-T[39].y)*2.2||170;buildRelief(T,D)}hairline=Math.min(...tp.map(p=>p.y))+48;faceHole=tp.map(p=>({x:cen.x+(p.x-cen.x)*1.03,y:cen.y+(p.y-cen.y)*1.02}));
     const t=mkC(),c=t.getContext('2d');c.save();T(c);c.drawImage(photo,0,0);c.restore();
     const m=mkC(),k=m.getContext('2d');k.filter='blur(22px)';k.save();T(k);k.beginPath();fit.poly.forEach((p,i)=>i?k.lineTo(p.x,p.y):k.moveTo(p.x,p.y));k.closePath();k.fillStyle='#000';k.fill();k.restore();
-    c.globalCompositeOperation='destination-in';c.drawImage(m,0,0);bx.drawImage(t,0,0);
-  }else if(photo){hairline=null;faceHole=null;noseTex=null;buildRelief(null);
+    c.globalCompositeOperation='destination-in';c.drawImage(m,0,0);buildRig(t,fit.pts.map(toT));drawFaceWarp();
+  }else if(photo){rig=null;hairline=null;faceHole=null;noseTex=null;buildRelief(null);
     const S=512*(+$('zoom').value/100),t=document.createElement('canvas');t.width=t.height=Math.round(S);const c=t.getContext('2d');
     const r=Math.max(S/photo.width,S/photo.height);c.drawImage(photo,(S-photo.width*r)/2,(S-photo.height*r)/2,photo.width*r,photo.height*r);
     c.globalCompositeOperation='destination-in';const g=c.createRadialGradient(S/2,S/2,S*.3,S/2,S/2,S*.5);g.addColorStop(0,'#000');g.addColorStop(1,'rgba(0,0,0,0)');c.fillStyle=g;c.fillRect(0,0,S,S);
     bx.drawImage(t,cx-S/2,cy-S/2);
-  }else{hairline=null;faceHole=null;noseTex=null;if(relief[0]!==undefined&&relief.some(v=>v))buildRelief(null);
+  }else{rig=null;hairline=null;faceHole=null;noseTex=null;if(relief[0]!==undefined&&relief.some(v=>v))buildRelief(null);
     const s=stageOf();
     bx.fillStyle='rgba(255,120,120,.28)';[-1,1].forEach(k=>{bx.beginPath();bx.ellipse(cx+k*118,cy+95,46,26,0,0,7);bx.fill()});
     [-1,1].forEach(k=>{const ex=cx+k*72,ey=cy+18;
@@ -712,7 +784,7 @@ function confetti(n){const cols=['#ff4b3e','#ffd23a','#3fc1b0','#4a86e8','#ff8ad
     stage.appendChild(d);setTimeout(()=>d.remove(),2100)}}
 const ONO=new Set(['뽁!','띠요옹!','콰직!!','쿵!!','콰앙!!']);
 function fxText(txt,x,y,cls){return;if(ONO.has(txt)||TOOLS.some(t=>t.sfx.includes(txt)))return;const f=document.createElement('div');f.className='fx'+(cls?' '+cls:'');f.textContent=txt;f.style.left=x+'px';f.style.top=y+'px';stage.appendChild(f);setTimeout(()=>f.remove(),900)}
-function registerHit(power){const now=performance.now();combo=now-lastHitAt<900?combo+1:1;lastHitAt=now;window._combo=combo;
+function registerHit(power){const now=performance.now();if(rig)flinchT=.22+Math.min(.2,power*.05);combo=now-lastHitAt<900?combo+1:1;lastHitAt=now;window._combo=combo;
   hits++;painVal+=tool.pain;used[tool.id]=(used[tool.id]||0)+1;shake=Math.min(.18,shake+power*.035);
   myStress=Math.max(0,myStress-power*(1.6+Math.min(combo,20)*.12));
   buzz(power>=4?[80,40,160]:power>=2.5?[50,30,70]:Math.min(60,14*power));if(combo>0&&combo%10===0)setTimeout(()=>buzz([30,40,30,40,30]),120)
@@ -1118,7 +1190,7 @@ function loop(){
       if(need>.7&&wBoom<2){wBoom=2;shake=.4;buzz([120,30,200]);sound('boom');const sp=screenOf(V(bigW.position.x,bigW.position.y-.45,0));fxText('콰직!!',sp.x,sp.y,'big');registerHit(2);bulge(uvToLocal(.25,.9),.05,.22);say(draw('wt2',['납…작…','종이가… 된 기분…','숨… 못… 쉬…','{me}… 항복…'].map(x=>x.replace('{me}',meName()))))}}}
   sqv+=(150*(sqTarget-sq)-7*sqv)*dt;sq+=sqv*dt;sq=Math.max(-.35,Math.min(.85,sq));
   sxv+=(150*(sxTarget-sx)-7*sxv)*dt;sx+=sxv*dt;sx=Math.max(-.3,Math.min(.65,sx));
-  squash=Math.max(0,squash-dt*6);const q=Math.sin(squash*Math.PI)*.07;
+  stepExpr(dt);squash=Math.max(0,squash-dt*6);const q=Math.sin(squash*Math.PI)*.07;
   skull.scale.set((1+q)*(1+sq*.8)*(1-sx),(1.12-q*1.4)*(1-sq)*(1+sx*.45),(1+q)*(1+sq*.55)*(1+sx*.35));head.position.y-=.7*sq;if(bigW.visible)head.rotation.z+=bigW.position.x*.35*Math.max(0,sq);
   shake=Math.max(0,shake-dt*.9);
   zoomK+=(((noseMode||pmMode)?1:0)-zoomK)*Math.min(1,dt*4);if(noseMode)stepNose(dt,t);if(pmMode)stepPimple(dt,t);
