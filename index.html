@@ -541,7 +541,7 @@ function drawBase(){
     const tp=fit.poly.map(toT),cen={x:tp.reduce((a,p)=>a+p.x,0)/tp.length,y:tp.reduce((a,p)=>a+p.y,0)/tp.length};
     noseTex=fit.nose.map(toT);{const T_=fit.pts.map(toT),av=(a,b)=>{let x=0,y=0;for(let i=a;i<=b;i++){x+=T_[i].x;y+=T_[i].y}return {x:x/(b-a+1),y:y/(b-a+1)}};eyeTex=[av(36,41),av(42,47)];mouthTex=av(48,59)}if(fit.pts){const T=fit.pts.map(toT);const D=Math.hypot(T[42].x-T[39].x,T[42].y-T[39].y)*2.2||170;buildRelief(T,D)}hairline=Math.min(...tp.map(p=>p.y))+48;faceHole=tp.map(p=>({x:cen.x+(p.x-cen.x)*1.03,y:cen.y+(p.y-cen.y)*1.02}));
     const t=mkC(),c=t.getContext('2d');c.save();T(c);c.drawImage(photo,0,0);c.restore();
-    const m=mkC(),k=m.getContext('2d');k.filter='blur(22px)';k.save();T(k);k.beginPath();fit.poly.forEach((p,i)=>i?k.lineTo(p.x,p.y):k.moveTo(p.x,p.y));k.closePath();k.fillStyle='#000';k.fill();k.restore();
+    const m=mkC(),k=m.getContext('2d');k.filter='blur(34px)';k.save();T(k);k.beginPath();(fit.maskPoly||fit.poly).forEach((p,i)=>i?k.lineTo(p.x,p.y):k.moveTo(p.x,p.y));k.closePath();k.fillStyle='#000';k.fill();k.restore();
     c.globalCompositeOperation='destination-in';c.drawImage(m,0,0);buildRig(t,fit.pts.map(toT));drawFaceWarp();
   }else if(photo){rig=null;eyeTex=null;mouthTex=null;hairline=null;faceHole=null;noseTex=null;buildRelief(null);
     const S=512*(+$('zoom').value/100),t=document.createElement('canvas');t.width=t.height=Math.round(S);const c=t.getContext('2d');
@@ -1133,6 +1133,9 @@ function fitFrom(lm,img){
   const mid={x:(le.x+re.x)/2,y:(le.y+re.y)/2},up={x:Math.sin(angle),y:-Math.cos(angle)};
   const lift=(p,k)=>({x:p.x+up.x*dist*k,y:p.y+up.y*dist*k});
   let poly=P.slice(0,17).concat([lift(P[16],.4)],P.slice(17,27).reverse().map(p=>lift(p,.5)),[lift(P[0],.4)]);
+  // features-only mask: brows, eyes, nose, mouth (no jawline / cheek contour / background)
+  const nc=P[30],inw=(p,k)=>({x:p.x+(nc.x-p.x)*k,y:p.y+(nc.y-p.y)*k});
+  const maskPoly=[inw(P[2],.42),inw(P[4],.45),inw(P[6],.42),inw(P[8],.32),inw(P[10],.42),inw(P[12],.45),inw(P[14],.42)].concat([lift(P[26],.12),lift(P[24],.2),lift(P[22],.22),lift(P[21],.22),lift(P[19],.2),lift(P[17],.12)]);
   {const c=avg(poly);poly=poly.map(p=>({x:c.x+(p.x-c.x)*.92,y:c.y+(p.y-c.y)*.96}))}
   const cheek=(i)=>{const q={x:P[i].x+(P[30].x-P[i].x)*.4,y:P[i].y+(P[30].y-P[i].y)*.4};return sample(img,q.x,q.y,Math.max(3,dist*.08))};
   const a=cheek(3),b=cheek(13),sk=[0,1,2].map(i=>(a[i]+b[i])/2|0);
@@ -1140,7 +1143,7 @@ function fitFrom(lm,img){
   let hc=hp.x>0&&hp.y>0&&hp.x<img.width&&hp.y<img.height?sample(img,hp.x,hp.y,Math.max(3,dist*.1)):null;
   const dif=c=>Math.hypot(c[0]-sk[0],c[1]-sk[1],c[2]-sk[2]);if(!hc||dif(hc)<45)hc=[42,29,22];
   const hex=a=>'#'+a.map(v=>v.toString(16).padStart(2,'0')).join('');
-  return {mid,angle,dist,poly,skin:rgb(sk),hair:hex(hc),nose:[P[31],P[33],P[35]],pts:P}}
+  return {mid,angle,dist,poly,skin:rgb(sk),hair:hex(hc),nose:[P[31],P[33],P[35]],pts:P,maskPoly}}
 function avgColor(img){return rgb(sample(img,img.width*.5,img.height*.6,Math.min(img.width,img.height)*.15))}
 $('file').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;const url=URL.createObjectURL(f),im=new Image();
   im.onload=async()=>{URL.revokeObjectURL(url);
