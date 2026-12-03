@@ -541,6 +541,12 @@ function drawBase(){
     const tp=fit.poly.map(toT),cen={x:tp.reduce((a,p)=>a+p.x,0)/tp.length,y:tp.reduce((a,p)=>a+p.y,0)/tp.length};
     noseTex=fit.nose.map(toT);{const T_=fit.pts.map(toT),av=(a,b)=>{let x=0,y=0;for(let i=a;i<=b;i++){x+=T_[i].x;y+=T_[i].y}return {x:x/(b-a+1),y:y/(b-a+1)}};eyeTex=[av(36,41),av(42,47)];mouthTex=av(48,59)}if(fit.pts){const T=fit.pts.map(toT);const D=Math.hypot(T[42].x-T[39].x,T[42].y-T[39].y)*2.2||170;buildRelief(T,D)}hairline=Math.min(...tp.map(p=>p.y))+48;faceHole=tp.map(p=>({x:cen.x+(p.x-cen.x)*1.03,y:cen.y+(p.y-cen.y)*1.02}));
     const t=mkC(),c=t.getContext('2d');c.save();T(c);c.drawImage(photo,0,0);c.restore();
+    {// harmonize: replace photo's low-frequency lighting/colour with the head's skin tone, keep detail
+      const xs=tp.map(p=>p.x),ys=tp.map(p=>p.y),x0=Math.max(0,(Math.min(...xs)-40)|0),y0=Math.max(0,(Math.min(...ys)-60)|0),w=Math.min(W-x0,(Math.max(...xs)-Math.min(...xs)+80)|0),h=Math.min(H-y0,(Math.max(...ys)-Math.min(...ys)+140)|0);
+      const lp=document.createElement('canvas');lp.width=w;lp.height=h;const l=lp.getContext('2d');l.filter='blur(36px)';l.drawImage(t,x0,y0,w,h,0,0,w,h);
+      const A=c.getImageData(x0,y0,w,h),B=l.getImageData(0,0,w,h),sk_=(skin.match(/\d+/g)||[200,170,150]).map(Number),a=A.data,bb=B.data;
+      for(let i=0;i<a.length;i+=4){for(let ch=0;ch<3;ch++){const v=a[i+ch]+(sk_[ch]-bb[i+ch])*.72;a[i+ch]=v<0?0:v>255?255:v}}
+      c.putImageData(A,x0,y0)}
     const m=mkC(),k=m.getContext('2d');k.filter='blur(34px)';k.save();T(k);k.beginPath();(fit.maskPoly||fit.poly).forEach((p,i)=>i?k.lineTo(p.x,p.y):k.moveTo(p.x,p.y));k.closePath();k.fillStyle='#000';k.fill();k.restore();
     c.globalCompositeOperation='destination-in';c.drawImage(m,0,0);buildRig(t,fit.pts.map(toT));drawFaceWarp();
   }else if(photo){rig=null;eyeTex=null;mouthTex=null;hairline=null;faceHole=null;noseTex=null;buildRelief(null);
@@ -1138,7 +1144,8 @@ function fitFrom(lm,img){
   const maskPoly=[inw(P[2],.42),inw(P[4],.45),inw(P[6],.42),inw(P[8],.32),inw(P[10],.42),inw(P[12],.45),inw(P[14],.42)].concat([lift(P[26],.12),lift(P[24],.2),lift(P[22],.22),lift(P[21],.22),lift(P[19],.2),lift(P[17],.12)]);
   {const c=avg(poly);poly=poly.map(p=>({x:c.x+(p.x-c.x)*.92,y:c.y+(p.y-c.y)*.96}))}
   const cheek=(i)=>{const q={x:P[i].x+(P[30].x-P[i].x)*.4,y:P[i].y+(P[30].y-P[i].y)*.4};return sample(img,q.x,q.y,Math.max(3,dist*.08))};
-  const a=cheek(3),b=cheek(13),sk=[0,1,2].map(i=>(a[i]+b[i])/2|0);
+  const ring=maskPoly.map(p=>sample(img,p.x+(nc.x-p.x)*.12,p.y+(nc.y-p.y)*.12,Math.max(3,dist*.06)));
+  const med=ch=>{const v=ring.map(r=>r[ch]).sort((x,y)=>x-y);return v[v.length>>1]};const sk=[med(0),med(1),med(2)];
   const bc=avg(P.slice(17,27)),hp=lift(bc,1.25);
   let hc=hp.x>0&&hp.y>0&&hp.x<img.width&&hp.y<img.height?sample(img,hp.x,hp.y,Math.max(3,dist*.1)):null;
   const dif=c=>Math.hypot(c[0]-sk[0],c[1]-sk[1],c[2]-sk[2]);if(!hc||dif(hc)<45)hc=[42,29,22];
