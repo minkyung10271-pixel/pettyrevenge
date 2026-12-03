@@ -249,8 +249,6 @@ input[type=range]{width:100%;accent-color:var(--red);min-height:30px}
       <div class="card">
         <h2>부적 쓰기</h2>
         <label for="tWho">대상</label><input class="txt" id="tWho" maxlength="10" placeholder="예: 김부장">
-        <label for="tCat">저주 분야</label>
-        <div class="seg" id="tCat"><button data-c="all" aria-pressed="true">랜덤</button><button data-c="daily" aria-pressed="false">일상</button><button data-c="food" aria-pressed="false">먹을 것</button><button data-c="work" aria-pressed="false">회사·코딩</button><button data-c="tech" aria-pressed="false">전자기기</button></div>
         <label for="tCustom">직접 쓰기 (비우면 랜덤)</label><input class="txt" id="tCustom" maxlength="24" placeholder="예: 커밋 직후에 오타 발견해라">
         <div class="row"><button class="btn" id="tDraw">부적 쓰기</button><button class="btn ink" id="tStick">이마에 붙이기</button><button class="btn ghost" id="tOff">떼기</button><button class="btn ghost" id="tCopy">문구 복사</button></div>
         <p class="note">이마에 붙이면 강시처럼 콩콩 뛰면서 저주 내용을 중얼거려.</p>
@@ -1173,7 +1171,7 @@ function drawTal(){const c=talC.getContext('2d'),W=360,H=720,red='#c8231b';
 function newCurse(){const custom=$('tCustom').value.trim();talWho=$('tWho').value.trim()||'스트레스 주범';
   talCurse=custom||pick(tCat==='all'?Object.values(TCURSES).flat():TCURSES[tCat]);drawTal();
   const p=$('talPaper');p.classList.remove('pop');void p.offsetWidth;p.classList.add('pop');sound('tweezers')}
-$('tCat').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tCat=b.dataset.c;document.querySelectorAll('#tCat button').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+
 $('tDraw').addEventListener('click',newCurse);
 $('tStick').addEventListener('click',()=>{if(!talCurse)newCurse();
   if(!talMesh){talMesh=new THREE.Mesh(new THREE.PlaneGeometry(.44,.88),new THREE.MeshStandardMaterial({map:talTex,roughness:.75,side:THREE.DoubleSide}));talMesh.castShadow=true;skull.add(talMesh)}
