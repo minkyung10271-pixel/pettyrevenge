@@ -379,17 +379,37 @@ function shapeV(x,y,z){let sx=.9,sz=1;
   if(y<.2){const t=Math.min(1,(.2-y)/1.2);sx*=1-.32*Math.pow(t,1.3);sz*=1-.12*t}
   if(z<0)sz*=1.07;if(y>.2&&z>0)sz*=1-.05*(y-.2);
   return [x*sx,y,z*sz]}
-const geo=new THREE.SphereGeometry(1,128,80);
+const geo=new THREE.SphereGeometry(1,192,120);
 const pos=geo.attributes.position,orig=Float32Array.from(pos.array),shaped=new Float32Array(orig.length),off=new Float32Array(pos.count);
 for(let i=0;i<pos.count;i++)shaped.set(shapeV(orig[i*3],orig[i*3+1],orig[i*3+2]),i*3);
 pos.array.set(shaped);pos.needsUpdate=true;geo.computeVertexNormals();
 const headMesh=mk(geo,M('#ffffff',{map:texture,roughness:.58}));skull.add(headMesh);
 [-1,1].forEach(s=>{const e=mk(new THREE.SphereGeometry(.15,24,16),skinMat,s*.86,-.04,-.02);e.scale.set(.55,1.15,.9);skull.add(e)});
-const hairGeo=new THREE.SphereGeometry(1,128,80),hpos=hairGeo.attributes.position;
+const hairGeo=new THREE.SphereGeometry(1,192,120),hpos=hairGeo.attributes.position;
 const grabW=new Float32Array(pos.count),Dv=new THREE.Vector3(),Dvel=new THREE.Vector3(),Dtarget=new THREE.Vector3();let deformLive=false,deformWas=false;
 function setGrab(dir,w){for(let i=0;i<pos.count;i++){const a=Math.acos(Math.max(-1,Math.min(1,orig[i*3]*dir.x+orig[i*3+1]*dir.y+orig[i*3+2]*dir.z)));grabW[i]=Math.exp(-((a/w)**2))}}
+// ---- face relief from landmarks (nose, eye sockets, lips, chin)
+const relief=new Float32Array(pos.count),uvA=geo.attributes.uv;
+function buildRelief(T,D){relief.fill(0);if(!T){applyDeform();return}
+  const P=i=>T[i],avg=(a,b)=>{let x=0,y=0;for(let i=a;i<=b;i++){x+=T[i].x;y+=T[i].y}const n=b-a+1;return {x:x/n,y:y/n}};
+  const lerp=(a,b,k)=>({x:a.x+(b.x-a.x)*k,y:a.y+(b.y-a.y)*k});
+  const le=avg(36,41),re=avg(42,47),mo=avg(48,59),eyeMid=lerp(le,re,.5),down={x:(mo.x-eyeMid.x),y:(mo.y-eyeMid.y)},dl=Math.hypot(down.x,down.y)||1,dn={x:down.x/dl,y:down.y/dl};
+  const off2=(p,k)=>({x:p.x+dn.x*D*k,y:p.y+dn.y*D*k});
+  const F=[];
+  for(let k=0;k<=4;k++){const p=lerp(P(27),P(30),k/4);F.push([p,.085*D,.13*D,.018+.022*k/4])}
+  F.push([P(30),.13*D,.12*D,.045],[off2(P(33),-.05),.15*D,.08*D,.02],[P(31),.08*D,.07*D,.022],[P(35),.08*D,.07*D,.022]);
+  F.push([off2(le,-.02),.2*D,.13*D,-.03],[off2(re,-.02),.2*D,.13*D,-.03]);
+  F.push([off2(avg(17,21),-.08),.24*D,.07*D,.018],[off2(avg(22,26),-.08),.24*D,.07*D,.018]);
+  F.push([mo,.32*D,.13*D,.028],[avg(48,54),.18*D,.05*D,.008]);
+  F.push([off2(P(57),.22),.32*D,.09*D,-.012],[off2(P(8),-.12),.26*D,.16*D,.03]);
+  F.push([lerp(P(2),P(30),.32),.24*D,.2*D,.022],[lerp(P(14),P(30),.32),.24*D,.2*D,.022]);
+  F.push([off2(eyeMid,-.55),.65*D,.35*D,.012]);
+  const minX=Math.min(...T.map(p=>p.x))-D*.6,maxX=Math.max(...T.map(p=>p.x))+D*.6,minY=Math.min(...T.map(p=>p.y))-D,maxY=Math.max(...T.map(p=>p.y))+D*.6;
+  for(let i=0;i<pos.count;i++){const x=uvA.getX(i)*W,y=(1-uvA.getY(i))*H;if(x<minX||x>maxX||y<minY||y>maxY)continue;let r=0;
+    for(const [c,sx,sy,a] of F){const dx=(x-c.x)/sx,dy=(y-c.y)/sy;const q=dx*dx+dy*dy;if(q<9)r+=a*Math.exp(-q*.5)}relief[i]=r}
+  applyDeform()}
 function applyDeform(){const dx=Dv.x,dy=Dv.y,dz=Dv.z,act=Dv.lengthSq()>1e-9;
-  for(let i=0;i<pos.count;i++){const s=1+off[i],w=act?grabW[i]:0,k=1.05+off[i]*.9;
+  for(let i=0;i<pos.count;i++){const s=1+off[i]+relief[i],w=act?grabW[i]:0,k=1.05+off[i]*.9;
     pos.setXYZ(i,shaped[i*3]*s+dx*w,shaped[i*3+1]*s+dy*w,shaped[i*3+2]*s+dz*w);
     hpos.setXYZ(i,shaped[i*3]*k+dx*w*1.02,shaped[i*3+1]*k+dy*w*1.02,shaped[i*3+2]*k+dz*w*1.02)}
   pos.needsUpdate=true;hpos.needsUpdate=true;geo.computeVertexNormals();hairGeo.computeVertexNormals()}
@@ -428,24 +448,29 @@ function drawHair(){
   hairAlpha.needsUpdate=true}
 
 function stageOf(){return painVal<4?0:painVal<9?1:painVal<15?2:3}
+let skinNoise=null;
 function drawBase(){
   bx.fillStyle=skin;bx.fillRect(0,0,W,H);
+  if(!skinNoise){skinNoise=document.createElement('canvas');skinNoise.width=W;skinNoise.height=H;const nx=skinNoise.getContext('2d');
+    for(let i=0;i<26000;i++){const l=Math.random()<.5;nx.fillStyle=l?'rgba(255,240,230,.05)':'rgba(90,40,30,.06)';const r=Math.random()*1.8+.4;nx.fillRect(Math.random()*W,Math.random()*H,r,r)}
+    const g=nx.createLinearGradient(0,0,0,H);g.addColorStop(0,'rgba(0,0,0,.06)');g.addColorStop(.5,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(0,0,0,.1)');nx.fillStyle=g;nx.fillRect(0,0,W,H)}
+  bx.drawImage(skinNoise,0,0);
   const cx=512,cy=512+(+$('posY').value);
   if(photo&&fit){
     const sc=170/fit.dist*(+$('zoom').value/100),oy=530+(+$('posY').value),ca=Math.cos(-fit.angle),sa=Math.sin(-fit.angle);
     const T=(c)=>{c.translate(cx,oy);c.scale(sc,sc);c.rotate(-fit.angle);c.translate(-fit.mid.x,-fit.mid.y)};
     const toT=p=>{const x=p.x-fit.mid.x,y=p.y-fit.mid.y;return {x:cx+sc*(x*ca-y*sa),y:oy+sc*(x*sa+y*ca)}};
     const tp=fit.poly.map(toT),cen={x:tp.reduce((a,p)=>a+p.x,0)/tp.length,y:tp.reduce((a,p)=>a+p.y,0)/tp.length};
-    noseTex=fit.nose.map(toT);hairline=Math.min(...tp.map(p=>p.y))+48;faceHole=tp.map(p=>({x:cen.x+(p.x-cen.x)*1.03,y:cen.y+(p.y-cen.y)*1.02}));
+    noseTex=fit.nose.map(toT);if(fit.pts){const T=fit.pts.map(toT);const D=Math.hypot(T[42].x-T[39].x,T[42].y-T[39].y)*2.2||170;buildRelief(T,D)}hairline=Math.min(...tp.map(p=>p.y))+48;faceHole=tp.map(p=>({x:cen.x+(p.x-cen.x)*1.03,y:cen.y+(p.y-cen.y)*1.02}));
     const t=mkC(),c=t.getContext('2d');c.save();T(c);c.drawImage(photo,0,0);c.restore();
     const m=mkC(),k=m.getContext('2d');k.filter='blur(22px)';k.save();T(k);k.beginPath();fit.poly.forEach((p,i)=>i?k.lineTo(p.x,p.y):k.moveTo(p.x,p.y));k.closePath();k.fillStyle='#000';k.fill();k.restore();
     c.globalCompositeOperation='destination-in';c.drawImage(m,0,0);bx.drawImage(t,0,0);
-  }else if(photo){hairline=null;faceHole=null;noseTex=null;
+  }else if(photo){hairline=null;faceHole=null;noseTex=null;buildRelief(null);
     const S=512*(+$('zoom').value/100),t=document.createElement('canvas');t.width=t.height=Math.round(S);const c=t.getContext('2d');
     const r=Math.max(S/photo.width,S/photo.height);c.drawImage(photo,(S-photo.width*r)/2,(S-photo.height*r)/2,photo.width*r,photo.height*r);
     c.globalCompositeOperation='destination-in';const g=c.createRadialGradient(S/2,S/2,S*.3,S/2,S/2,S*.5);g.addColorStop(0,'#000');g.addColorStop(1,'rgba(0,0,0,0)');c.fillStyle=g;c.fillRect(0,0,S,S);
     bx.drawImage(t,cx-S/2,cy-S/2);
-  }else{hairline=null;faceHole=null;noseTex=null;
+  }else{hairline=null;faceHole=null;noseTex=null;if(relief[0]!==undefined&&relief.some(v=>v))buildRelief(null);
     const s=stageOf();
     bx.fillStyle='rgba(255,120,120,.28)';[-1,1].forEach(k=>{bx.beginPath();bx.ellipse(cx+k*118,cy+95,46,26,0,0,7);bx.fill()});
     [-1,1].forEach(k=>{const ex=cx+k*72,ey=cy+18;
@@ -1037,7 +1062,7 @@ function fitFrom(lm,img){
   let hc=hp.x>0&&hp.y>0&&hp.x<img.width&&hp.y<img.height?sample(img,hp.x,hp.y,Math.max(3,dist*.1)):null;
   const dif=c=>Math.hypot(c[0]-sk[0],c[1]-sk[1],c[2]-sk[2]);if(!hc||dif(hc)<45)hc=[42,29,22];
   const hex=a=>'#'+a.map(v=>v.toString(16).padStart(2,'0')).join('');
-  return {mid,angle,dist,poly,skin:rgb(sk),hair:hex(hc),nose:[P[31],P[33],P[35]]}}
+  return {mid,angle,dist,poly,skin:rgb(sk),hair:hex(hc),nose:[P[31],P[33],P[35]],pts:P}}
 function avgColor(img){return rgb(sample(img,img.width*.5,img.height*.6,Math.min(img.width,img.height)*.15))}
 $('file').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;const url=URL.createObjectURL(f),im=new Image();
   im.onload=async()=>{URL.revokeObjectURL(url);
