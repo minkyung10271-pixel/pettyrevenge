@@ -109,7 +109,11 @@ input[type=range]{width:100%;accent-color:var(--red);min-height:30px}
 .share{background:linear-gradient(135deg,#5a0a0f,#250406);border:1px solid #6b1016;color:#fff;border-radius:18px;padding:16px 18px}
 .share strong{font:400 22px/1.2 "Black Han Sans",sans-serif;display:block}
 .share p{margin:4px 0 0;font-size:14px;opacity:.92}
-.ptabs{display:flex;gap:6px;margin:18px 0 12px}
+.ptabs{display:flex;gap:6px;margin:18px 0 12px;scroll-margin-top:76px}
+.topnav{position:sticky;top:0;z-index:30;display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:0 0 12px;padding:8px 0;background:linear-gradient(var(--bg) 78%,transparent)}
+.topnav button{display:flex;align-items:center;justify-content:center;gap:6px;font:700 16px "Noto Sans KR",sans-serif;min-height:50px;border-radius:14px;border:2px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+.topnav button span{font-size:19px}.topnav button[aria-current=true]{background:#b3141c;border-color:#b3141c;color:#fff}
+@media(max-width:420px){.topnav button{font-size:14px;gap:4px;min-height:46px}.topnav button span{font-size:16px}}
 .ptabs button{font:600 16px "Noto Sans KR",sans-serif;min-height:46px;padding:0 18px;border-radius:13px;border:2px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
 .ptabs button[aria-selected=true]{background:#1b1714;border-color:#1b1714;color:#f3ead9}
 .pane{display:none}.pane.on{display:block}.cards.pane.on{display:grid;margin-top:0}
@@ -168,6 +172,7 @@ input[type=range]{width:100%;accent-color:var(--red);min-height:30px}
 <div class="band">
   <h1>소심한 응징</h1>
   <p class="sub">얼굴 올리고, 도구 고르고, 콩. 피는 안 나고 혹이 난다.</p>
+  <nav class="topnav" id="topnav"><button data-go="pMain" aria-current="true"><span>🔨</span>응징하기</button><button data-go="pNote"><span>📓</span>저승 수첩</button><button data-go="pTal"><span>🧧</span>저주 부적</button></nav>
 
   <div class="stage" id="stage">
     <canvas id="gl" aria-label="3D 머리, 눌러서 때리기"></canvas>
@@ -1624,9 +1629,11 @@ function openBook(){const sc=$('bookScene');if(!sc.classList.contains('closed'))
 function closeBook(){$('bookScene').classList.add('closed');sound('page');$('closeBook').hidden=true}
 $('cover').addEventListener('click',openBook);$('cover').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openBook()}});
 $('closeBook').addEventListener('click',closeBook);
-document.querySelectorAll('.ptabs button').forEach(b=>b.addEventListener('click',()=>{
-  document.querySelectorAll('.ptabs button').forEach(x=>x.setAttribute('aria-selected',x===b));
-  document.querySelectorAll('.pane').forEach(p=>p.classList.toggle('on',p.id===b.dataset.p))}));
+function showPane(id){document.querySelectorAll('.ptabs button').forEach(x=>x.setAttribute('aria-selected',x.dataset.p===id));
+  document.querySelectorAll('.pane').forEach(p=>p.classList.toggle('on',p.id===id));document.querySelectorAll('#topnav button').forEach(x=>x.setAttribute('aria-current',x.dataset.go===id))}
+document.querySelectorAll('.ptabs button').forEach(b=>b.addEventListener('click',()=>showPane(b.dataset.p)));
+document.querySelectorAll('#topnav button').forEach(b=>b.addEventListener('click',()=>{const id=b.dataset.go;showPane(id);
+  const el=id==='pMain'?stage:document.querySelector('.ptabs');const y=el.getBoundingClientRect().top+scrollY-(id==='pMain'?70:66);scrollTo({top:y,behavior:'smooth'})}));
 drawBase();update();loop();
 
 $('copyShare').addEventListener('click',async()=>{const b=$('copyShare');
