@@ -38,6 +38,7 @@ body{background:radial-gradient(ellipse 80% 50% at 50% 0,#1d1210,transparent 70%
 [hidden]{display:none!important}
 html,body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
 input,textarea,select,[contenteditable]{-webkit-user-select:text;user-select:text;-webkit-touch-callout:default}
+#cardPrev{-webkit-touch-callout:default!important;-webkit-user-select:auto!important;user-select:auto!important;pointer-events:auto}
 .stage,.stage *,#dock,#dock *{-webkit-user-select:none!important;user-select:none!important;-webkit-touch-callout:none!important}
 .stage canvas{-webkit-user-drag:none}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
@@ -261,7 +262,7 @@ input[type=range]{width:100%;accent-color:var(--red);min-height:30px}
     <div class="card">
       <h2>저장 · 링크 공유</h2>
       <div class="share" hidden><strong id="shareTitle">아직 시작 전</strong><p id="shareSub">얼굴 하나 골라서 시작해봐</p></div>
-      <canvas id="cardCv" width="1080" height="1350" hidden></canvas><img id="cardPrev" alt="결과 카드 미리보기" hidden>
+      <canvas id="cardCv" width="1080" height="1350" hidden></canvas><img id="cardPrev" alt="결과 카드 미리보기" hidden><p class="note" id="saveHint" hidden style="text-align:center">사진 앨범에 넣으려면 위 이미지를 <b>꾹 눌러서 '사진 앱에 저장'</b>을 눌러줘.</p>
       <div class="row sharebtns"><button class="btn" id="saveImg">💾 내 폰에 저장</button><button class="btn ghost" id="shareLink">🔗 사이트 링크 공유</button></div>
     </div>
   </div>
@@ -1741,7 +1742,10 @@ async function doShare(b,lbl){if(needHits(b,lbl))return;const blob=await makeCar
   try{if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],text:'소심한 응징 👊 너도 해봐 '+siteUrl(),title:'소심한 응징'});return}
     if(navigator.share){await navigator.share({text:shareTxt(),url:siteUrl(),title:'소심한 응징'});return}}catch(e){if(e&&e.name==='AbortError')return}
   dl(blob);b.textContent='이미지 저장됨! 앱에서 올려줘';setTimeout(()=>b.textContent=lbl,1500)}
-function dl(blob){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='소심한응징.png';document.body.appendChild(a);a.click();a.remove()}
+let dlNS=null;try{window.claude&&window.claude.use&&window.claude.use('downloads').then(d=>{dlNS=d}).catch(()=>{})}catch(e){}
+const isIOS=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+async function dl(blob){if(dlNS){try{await dlNS.save({filename:'소심한응징.png',data:blob});return true}catch(e){try{await dlNS.save({filename:'소심한응징.png',data:new Uint8Array(await blob.arrayBuffer())});return true}catch(e2){}}}
+  try{const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='소심한응징.png';document.body.appendChild(a);a.click();a.remove();return true}catch(e){return false}}
 const KAKAO_SRC='https://t1.kakaocdn.net/kakao_js_sdk/2.8.2/kakao.min.js',KAKAO_SRI='sha384-zt/G7/KfaRQ9dT/QIkS0ujMtzouJqzuSJcXVQu50x0rl/+mD1dc70AeOejVbMD9E';
 function loadKakao(){return new Promise((ok,no)=>{if(window.Kakao)return ok();const sc=document.createElement('script');sc.src=KAKAO_SRC;sc.integrity=KAKAO_SRI;sc.crossOrigin='anonymous';sc.onload=ok;sc.onerror=no;document.head.appendChild(sc)})}
 async function linkShare(bt,lbl){const u=siteUrl();try{if(navigator.share){await navigator.share({title:'소심한 응징',text:'스트레스 받을 때 소심하게 응징하기 👊',url:u});return}}catch(e){if(e&&e.name==='AbortError')return}
@@ -1761,7 +1765,7 @@ $('shLine')?.addEventListener('click',async()=>{const bt=$('shLine'),lbl='라인
   try{if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],text:'소심한 응징 👊 너도 해봐 '+siteUrl(),title:'소심한 응징'});return}}catch(e){if(e&&e.name==='AbortError')return}
   open('https://social-plugins.line.me/lineit/share?url='+encodeURIComponent(siteUrl())+'&text='+encodeURIComponent('소심한 응징 👊 너도 해봐'),'_blank','noopener')});
 $('shareHud').addEventListener('click',()=>{if(!hits){say('먼저 몇 대 때리고 저장해!');return}showPane('pMain');$('saveImg').click();setTimeout(()=>$('cardPrev').scrollIntoView({behavior:'smooth',block:'center'}),300)});
-$('saveImg').addEventListener('click',async()=>{const b=$('saveImg');if(needHits(b,'💾 내 폰에 저장'))return;const blob=await makeCard(true);showPrev(blob);dl(blob);b.textContent='저장됨!';setTimeout(()=>b.textContent='💾 내 폰에 저장',1500)});
+$('saveImg').addEventListener('click',async()=>{const b=$('saveImg');if(needHits(b,'💾 내 폰에 저장'))return;const blob=await makeCard(true);showPrev(blob);await dl(blob);$('saveHint').hidden=false;b.textContent='저장됨!';setTimeout(()=>b.textContent='💾 내 폰에 저장',1500)});
 $('shX')?.addEventListener('click',()=>{if(needHits($('shX'),'X(트위터)'))return;open('https://twitter.com/intent/tweet?text='+encodeURIComponent(shareTxt())+'&url='+encodeURIComponent(siteUrl()),'_blank','noopener')});
 $('shFb')?.addEventListener('click',()=>{open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(siteUrl()),'_blank','noopener')});
 $('copyShare')?.addEventListener('click',async()=>{const b=$('copyShare');
