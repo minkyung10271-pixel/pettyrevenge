@@ -1149,36 +1149,36 @@ function mkArm(side){const root=new THREE.Group();const sk=new THREE.MeshStandar
   const th=mk(new THREE.CylinderGeometry(.03,.034,.14,10),sk,-side*.16,.015,.12);th.rotation.x=Math.PI/2;th.rotation.y=side*.7;hand.add(th);
   hand.scale.setScalar(1.45);root.userData={sleeve,fore,hand,sk,pl,side,stripes:[]};root.visible=false;body.add(root);return root}
 const arms={'-1':mkArm(-1),'1':mkArm(1)};
-let hyMode=false,hyK=0,hy={swing:-1,miss:false,red:{'-1':0,'1':0},dip:0,dipV:0,side:1,cnt:0,pull:0,show:0,tgt:null,jig:0,jigV:0};
+let hyMode=false,hyK=0,hy={swing:-1,miss:false,red:{'-1':0,'1':0},dip:{'-1':0,'1':0},dipV:{'-1':0,'1':0},side:1,cnt:0,pull:{'-1':0,'1':0},show:0,tgt:null,jig:0,jigV:0};
 const shoulderOf=k=>V(k*.82,-1.12,.12);
-function wristOf(k,out){const S=shoulderOf(k);if(!out)return S.clone().add(V(k*.12,-.95,.25));return V(k*.36,-.82-hy.dip*.12-hy.pull*.35,1.65-hy.pull*.6)}
+function wristOf(k,out){const S=shoulderOf(k);if(!out)return S.clone().add(V(k*.12,-.95,.25));return V(k*.42,-.82-hy.dip[k]*.12-hy.pull[k]*.35,1.6-hy.pull[k]*.6)}
 function poseArm(k,w,dt){const A=arms[k],S=shoulderOf(k);A.visible=hyK>.02;A.position.copy(S);A.userData.w=A.userData.w?A.userData.w.lerp(w,Math.min(1,dt*10)):w.clone();A.lookAt(body.localToWorld(A.userData.w.clone()));
   const Lh=A.userData.w.distanceTo(S),u=A.userData;u.sleeve.scale.set(1,Lh*.55,1);u.sleeve.position.z=Lh*.275;u.fore.scale.set(1,Lh*.5,1);u.fore.position.z=Lh*.72;u.hand.position.z=Lh*.95;
   const tr=Math.sin(performance.now()/1000*23)*.012*(1+hy.red[k]*2);u.hand.rotation.set(tr,0,tr*.5);u.sk.color.copy(L('#f0c2a0')).lerp(L('#ff5a5a'),Math.min(.75,hy.red[k]))}
-function palmWorld(){const u=arms[hy.side].userData;return u.pl.getWorldPosition(V(0,0,0))}
+function palmWorld(k=hy.side){const u=arms[k].userData;return u.pl.getWorldPosition(V(0,0,0))}
 function enterHyoja(){if(hyMode)return;hyMode=true;hy.show=0;say(draw('hy0',['…손 내밀라고? 왜?','손바닥 맞는 거야?! 초등학생도 아니고!','살살… 살살 해 주세요…']))}
 function exitHyoja(){hyMode=false;hy.swing=-1}
-function palmStripe(){const u=arms[hy.side].userData;const s_=mk(new THREE.BoxGeometry(.2,.004,.022),new THREE.MeshBasicMaterial({color:0xe0303a,transparent:true,opacity:.55}),rnd(-.03,.03),.062,rnd(0,.2));s_.rotation.y=rnd(-.5,.5);u.hand.add(s_);u.stripes.push(s_)}
+function palmStripe(k=hy.side){const u=arms[k].userData;const s_=mk(new THREE.BoxGeometry(.2,.004,.022),new THREE.MeshBasicMaterial({color:0xe0303a,transparent:true,opacity:.55}),rnd(-.03,.03),.062,rnd(0,.2));s_.rotation.y=rnd(-.5,.5);u.hand.add(s_);u.stripes.push(s_)}
 XH.hyoja={down(e){if(fainted||!hyMode||hy.swing>=0)return false;setNdc(e);
-    const hitB=ray.intersectObject(shirt)[0],hitH=ray.intersectObject(headMesh)[0],hitP=ray.intersectObject(arms[hy.side],true)[0];
+    const hitB=ray.intersectObject(shirt)[0],hitH=ray.intersectObject(headMesh)[0],hL=ray.intersectObject(arms[-1],true)[0],hR=ray.intersectObject(arms[1],true)[0];const hitP=hL&&(!hR||hL.distance<hR.distance)?hL:hR;
+    if(hitP){hy.side=hitP===hL?-1:1}else{const sx=(e.clientX-cv.getBoundingClientRect().left)/cv.clientWidth;hy.side=sx<.5?-1:1}
     if(hitP&&(!hitH||hitP.distance<hitH.distance))hy.tgt={kind:'palm'};
     else if(hitH)hy.tgt={kind:'head',p:hitH.point.clone(),uv:hitH.uv.clone()};
     else if(hitB)hy.tgt={kind:'body',p:hitB.point.clone()};else hy.tgt={kind:'palm'};
-    hy.swing=0;hy.miss=hy.tgt.kind==='palm'&&hy.red[hy.side]>.15&&Math.random()<.22;return false},move(){},up(){}};
+    hy.swing=0;hy.miss=hy.tgt.kind==='palm'&&hy.red[hy.side]>.15&&Math.random()<.22;hy.tgt.k=hy.side;return false},move(){},up(){}};
 function stepHyoja(dt,t){hyK+=((hyMode?1:0)-hyK)*Math.min(1,dt*3);
-  hy.pull+=((hy.miss&&hy.swing>=0&&hy.swing<.5?1:0)-hy.pull)*Math.min(1,dt*(hy.pull<.5?30:6));
-  hy.dipV+=(-160*hy.dip-12*hy.dipV)*dt;hy.dip+=hy.dipV*dt;hy.jigV+=(-220*hy.jig-9*hy.jigV)*dt;hy.jig+=hy.jigV*dt;
+  [-1,1].forEach(k=>{const on=hy.miss&&hy.swing>=0&&hy.swing<.5&&hy.side===k?1:0;hy.pull[k]+=(on-hy.pull[k])*Math.min(1,dt*(on?30:6));hy.dipV[k]+=(-160*hy.dip[k]-12*hy.dipV[k])*dt;hy.dip[k]+=hy.dipV[k]*dt});hy.jigV+=(-220*hy.jig-9*hy.jigV)*dt;hy.jig+=hy.jigV*dt;
   shirt.scale.set(1.3*(1+hy.jig*.06),.62*(1-hy.jig*.08),.8*(1+hy.jig*.04));
-  [-1,1].forEach(k=>{if(hy.red[k]>0)hy.red[k]=Math.max(0,hy.red[k]-dt*.025);poseArm(k,wristOf(k,hyMode&&k===hy.side&&hyK>.5),dt)});
+  [-1,1].forEach(k=>{if(hy.red[k]>0)hy.red[k]=Math.max(0,hy.red[k]-dt*.025);poseArm(k,wristOf(k,hyMode&&hyK>.5),dt)});
   if(!hyMode)return;
   if(tool.id==='hyoja'&&!fainted)waxFear=Math.max(waxFear,.2);
   const st=toolObj;let a;if(hy.swing<0)a=0;else{hy.swing+=dt;const k=hy.swing;a=k<.12?-k/.12*.2:k<.22?-.2+(k-.12)/.1*1.2:1-Math.min(1,(k-.22)/.38);
     if(k>=.22&&!hy.hitDone){hy.hitDone=true;const T=hy.tgt||{kind:'palm'};
       if(hy.miss){sound('woosh');say(pick(['헤헤 안 맞았지롱~','피했다!!','어딜!']));buzz(8)}
-      else if(T.kind==='palm'){sound('swatter');sound('slipper');buzz([30,20,30]);hy.red[hy.side]=Math.min(1,hy.red[hy.side]+.16);hy.dipV-=3.5;hy.cnt++;palmStripe();flinchT=.5;shake=.12;registerHit(1.2);
+      else if(T.kind==='palm'){sound('swatter');sound('slipper');buzz([30,20,30]);hy.red[hy.side]=Math.min(1,hy.red[hy.side]+.16);hy.dipV[hy.side]-=3.5;hy.cnt++;palmStripe();flinchT=.5;shake=.12;registerHit(1.2);
         const pw=palmWorld();for(let i=0;i<3;i++)puff(pw.clone().add(V(rnd(-.08,.08),.1,rnd(-.05,.05))),V(rnd(-.2,.2),rnd(.3,.5),.1),'#ffd6d6',.06,.5);
         if(hy.cnt%2===0||Math.random()<.4){say(draw('t_hyoja',TOOL_LINES.hyoja));lastSayAt=performance.now();idleSaid=false}
-        if(hy.cnt%6===0)setTimeout(()=>{hy.side*=-1;say('…이번엔 다른 손이에요ㅠ')},700)}
+        if(hy.red[hy.side]>.6&&hy.red[-hy.side]<.2&&Math.random()<.3)setTimeout(()=>say('한쪽만 때리지 마… 아니 양쪽 다 때리지 마!!'),700)}
       else if(T.kind==='body'){sound('slipper');sound('swatter');buzz([40,20,40]);hy.jigV-=5;flinchT=.6;shake=.18;registerHit(1.4);hv.x-=.6;
         for(let i=0;i<5;i++)puff(T.p.clone().add(V(rnd(-.1,.1),rnd(-.05,.1),.1)),V(rnd(-.3,.3),rnd(.2,.5),.2),'#bdb6ad',.1,.7);
         say(pick(['등짝 스매싱!!','아 몸통은 반칙이지!!','옷 위로 때려도 아프거든?!','으악 옆구리!!','엄마한테도 안 맞아봤는데!']));lastSayAt=performance.now();idleSaid=false}
