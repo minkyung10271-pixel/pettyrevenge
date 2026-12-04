@@ -9,6 +9,9 @@
 <meta property="og:description" content="지하 고문실에서 소심하게 응징하자. 피는 안 나고 혹이 난다.">
 <meta property="og:url" content="https://pettyrevenge.kr/">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://pettyrevenge.kr/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://pettyrevenge.kr/og.png">
 <link rel="canonical" href="https://pettyrevenge.kr/">
 <script>
 /* ===== 광고 설정 =====
@@ -227,7 +230,7 @@ input[type=range]{width:100%;accent-color:var(--red);min-height:30px}
       <h2>결과 공유</h2>
       <div class="share"><strong id="shareTitle">아직 시작 전</strong><p id="shareSub">얼굴 하나 골라서 시작해봐</p></div>
       <canvas id="cardCv" width="1080" height="1350" hidden></canvas><img id="cardPrev" alt="결과 카드 미리보기" hidden>
-      <div class="row sharebtns"><button class="btn" id="shareImg">📤 결과 공유하기</button><button class="btn ghost" id="saveImg">💾 이미지 저장</button></div>
+      <div class="row sharebtns"><button class="btn" id="shareLink">🔗 사이트 링크 공유</button><button class="btn" id="shareImg">📤 결과 공유하기</button><button class="btn ghost" id="saveImg">💾 이미지 저장</button></div>
       <div class="row sharebtns"><button class="btn ghost" id="shX">X(트위터)</button><button class="btn ghost" id="shFb">페이스북</button><button class="btn ghost" id="copyShare">문구 복사</button></div>
       <p class="note">카톡·인스타는 <b>결과 공유하기</b>를 누르면 폰 공유 목록에 떠. 인스타 스토리는 이미지 저장 후 올리면 돼.<br>사진 얼굴은 결과 이미지에 안 들어가고 귀여운 캐릭터로 나가. 당사자한테 상처 될 수 있으니까!</p>
     </div>
@@ -1677,20 +1680,15 @@ function drawToon(c,cx,cy,R_){c.save();// cute beaten character
   c.save();c.translate(cx+R_*.5,cy+R_*.05);c.rotate(-.5);c.fillStyle='#f3c98e';rrect(c,-R_*.28,-R_*.09,R_*.56,R_*.18,R_*.06);c.fill();c.fillStyle='#e7b676';c.fillRect(-R_*.08,-R_*.09,R_*.16,R_*.18);c.restore();
   c.fillStyle='#ffd23a';for(let i=0;i<3;i++){const a=-Math.PI/2+(i-1)*.6,x=cx+Math.cos(a)*R_*1.25,y=cy-R_*.9+Math.sin(a)*R_*.35;c.beginPath();for(let q=0;q<10;q++){const rr=q%2?R_*.05:R_*.12,aa=q*Math.PI/5;c.lineTo(x+Math.cos(aa)*rr,y+Math.sin(aa)*rr)}c.fill()}
   c.restore()}
-function makeCard(){const c=$('cardCv').getContext('2d'),W_=1080,H_=1350;
-  const g=c.createLinearGradient(0,0,0,H_);g.addColorStop(0,'#24110e');g.addColorStop(1,'#0c0908');c.fillStyle=g;c.fillRect(0,0,W_,H_);
-  c.fillStyle='#d0242c';c.font='900 64px "Noto Sans KR",sans-serif';c.textAlign='center';c.fillText('소심한 응징',W_/2,120);
-  c.fillStyle='#9c8a7b';c.font='500 30px "Noto Sans KR",sans-serif';c.fillText('피는 안 나고 혹이 난다',W_/2,170);
-  rrect(c,90,215,900,700,40);c.fillStyle='#17110f';c.fill();c.save();rrect(c,90,215,900,700,40);c.clip();
-  let usedSnap=false;
-  if(!photo){try{renderer.render(scene,camera);const sw=cv.width,sh=cv.height,ar=900/700;let w=sw,h=sw/ar;if(h>sh){h=sh;w=sh*ar}c.drawImage(cv,(sw-w)/2,(sh-h)/2*.6,w,h,90,215,900,700);usedSnap=true}catch(e){}}
-  if(!usedSnap){const bg=c.createRadialGradient(540,520,50,540,560,460);bg.addColorStop(0,'#5a1d18');bg.addColorStop(1,'#17110f');c.fillStyle=bg;c.fillRect(90,215,900,700);drawToon(c,540,600,230)}
-  c.restore();
-  c.fillStyle='#efe4d6';c.font='900 60px "Noto Sans KR",sans-serif';const t1=`${rel?REL[rel][0]+'한테 ':''}${hits}대 응징!`;c.fillText(t1,W_/2,1010);
-  const fav=Object.entries(used).sort((a,b)=>b[1]-a[1])[0],fn=fav?TOOLS.find(t=>t.id===fav[0]).name:'-';
-  c.font='600 34px "Noto Sans KR",sans-serif';c.fillStyle='#e6c9a8';c.fillText(`최애 도구 ${fn} · ${begs}번 빌었다 · 스트레스 ${Math.round(100-myStress)}% 날림`,W_/2,1075);
-  rrect(c,240,1150,600,96,48);c.fillStyle='#b3141c';c.fill();c.fillStyle='#fff';c.font='800 38px "Noto Sans KR",sans-serif';c.fillText('pettyrevenge.kr',W_/2,1212);
-  c.fillStyle='#9c8a7b';c.font='500 26px "Noto Sans KR",sans-serif';c.fillText('너도 소심하게 응징해 봐',W_/2,1295);
+function makeCard(){const c=$('cardCv').getContext('2d'),W_=1080,H_=1350,IH=1120;
+  c.fillStyle='#0c0908';c.fillRect(0,0,W_,H_);let usedSnap=false;
+  if(!photo){try{renderer.render(scene,camera);const sr=stage.getBoundingClientRect(),kx=cv.width/sr.width,ky=cv.height/sr.height;
+    const ctr=screenOf(head.position.clone().add(V(0,-.05,0))),top=screenOf(head.position.clone().add(V(0,1.25,0))),rad=Math.abs(ctr.y-top.y);
+    let h=rad*2.25*ky,w=h*W_/IH;const x=ctr.x*kx-w/2,y=ctr.y*ky-h*.5;c.drawImage(cv,x,y,w,h,0,0,W_,IH);usedSnap=true}catch(e){}}
+  if(!usedSnap){const bg=c.createRadialGradient(540,560,60,540,560,640);bg.addColorStop(0,'#5a1d18');bg.addColorStop(1,'#120c0a');c.fillStyle=bg;c.fillRect(0,0,W_,IH);drawToon(c,540,600,330)}
+  const gr=c.createLinearGradient(0,IH-160,0,IH);gr.addColorStop(0,'rgba(12,9,8,0)');gr.addColorStop(1,'#0c0908');c.fillStyle=gr;c.fillRect(0,IH-160,W_,160);
+  c.textAlign='center';c.fillStyle='#e0262f';c.font='900 76px "Noto Sans KR",sans-serif';c.fillText('소심한 응징',W_/2,IH+72);
+  c.fillStyle='#d9c7b4';c.font='600 38px "Noto Sans KR",sans-serif';c.fillText('pettyrevenge.kr',W_/2,IH+150);
   return new Promise(r=>$('cardCv').toBlob(r,'image/png'))}
 const shareTxt=()=>`[소심한 응징] ${$('shareTitle').textContent}! ${$('shareSub').textContent}. 너도 해봐 →`,siteUrl=()=>location.origin.startsWith('http')&&!location.host.includes('claude')?location.origin+'/':'https://pettyrevenge.kr/';
 function needHits(b,lbl){if(hits)return false;b.textContent='먼저 몇 대 때려봐';setTimeout(()=>b.textContent=lbl,1200);return true}
@@ -1700,6 +1698,9 @@ async function doShare(b,lbl){if(needHits(b,lbl))return;const blob=await makeCar
     if(navigator.share){await navigator.share({text:shareTxt(),url:siteUrl(),title:'소심한 응징'});return}}catch(e){if(e&&e.name==='AbortError')return}
   dl(blob);b.textContent='이미지 저장됨!';setTimeout(()=>b.textContent=lbl,1500)}
 function dl(blob){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='소심한응징.png';document.body.appendChild(a);a.click();a.remove()}
+$('shareLink').addEventListener('click',async()=>{const bt=$('shareLink'),u=siteUrl();
+  try{if(navigator.share){await navigator.share({title:'소심한 응징',text:'스트레스 받을 때 소심하게 응징하기 👊',url:u});return}}catch(e){if(e&&e.name==='AbortError')return}
+  try{await navigator.clipboard.writeText(u);bt.textContent='링크 복사됨!'}catch(e){bt.textContent=u}setTimeout(()=>bt.textContent='🔗 사이트 링크 공유',1500)});
 $('shareImg').addEventListener('click',()=>doShare($('shareImg'),'📤 결과 공유하기'));
 $('shareHud').addEventListener('click',()=>{if(!hits){say('먼저 몇 대 때리고 공유해!');return}showPane('pMain');doShare($('shareImg'),'📤 결과 공유하기')});
 $('saveImg').addEventListener('click',async()=>{const b=$('saveImg');if(needHits(b,'💾 이미지 저장'))return;const blob=await makeCard();showPrev(blob);dl(blob);b.textContent='저장됨!';setTimeout(()=>b.textContent='💾 이미지 저장',1500)});
