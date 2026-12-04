@@ -1112,11 +1112,13 @@ function placeStrip(k){const P=browPts(k);if(!P)return null;const outer=Math.abs
   const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));geo.setAttribute('color',new THREE.Float32BufferAttribute(col,3));geo.setIndex([]);
   const mesh=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({vertexColors:true,roughness:.18,metalness:.05,side:THREE.DoubleSide,transparent:true,opacity:.92,polygonOffset:true,polygonOffsetFactor:-2}));
   skull.add(mesh);const S={mesh,base:pos.slice(),n,pts,cov:new Array(n+1).fill(0),ready:false};waxStrip[k]=S;return S}
-function stripCover(S,px){const r=rig?rig.D*.16:26;let ch=false;S.pts.forEach((p,i)=>{if(!S.cov[i]&&Math.hypot(p.x-px.x,p.y-px.y)<r){S.cov[i]=1;ch=true}});
-  if(!ch)return;const idx=[];for(let i=0;i<S.n;i++)if(S.cov[i]&&S.cov[i+1]){const a=i*2;idx.push(a,a+1,a+2,a+1,a+3,a+2)}S.mesh.geometry.setIndex(idx);S.mesh.geometry.computeVertexNormals();
-  if(Math.random()<.5)sound('wax');if(S.cov.every(v=>v))stripReady(S)}
+function stripSeed(S,px){let bi=0,bd=1e9;S.pts.forEach((p,i)=>{const d=Math.hypot(p.x-px.x,p.y-px.y);if(d<bd){bd=d;bi=i}});[bi-1,bi,bi+1].forEach(i=>{if(i>=0&&i<=S.n)S.cov[i]=1});stripMesh(S)}
+function stripGrow(S,cnt){for(let c=0;c<cnt;c++){const cand=[];for(let i=0;i<=S.n;i++)if(!S.cov[i]&&((i>0&&S.cov[i-1])||(i<S.n&&S.cov[i+1])))cand.push(i);if(!cand.length)break;cand.forEach(i=>S.cov[i]=1)}stripMesh(S)}
+function stripCover(S,px){stripSeed(S,px)}
+function stripMesh(S){const idx=[];for(let i=0;i<S.n;i++)if(S.cov[i]&&S.cov[i+1]){const a=i*2;idx.push(a,a+1,a+2,a+1,a+3,a+2)}S.mesh.geometry.setIndex(idx);S.mesh.geometry.computeVertexNormals();
+  if(Math.random()<.5)sound('wax');if(S.cov.every(v=>v)&&!S.ready)stripReady(S)}
 function stripReady(S){S.ready=true;const c=S.mesh.geometry.attributes.color;for(let i=0;i<=S.n;i++)for(let q=0;q<2;q++){const w=i/S.n>.8;c.setXYZ(i*2+q,w?1:.97,w?1:.95,w?1:.9)}c.needsUpdate=true;S.mesh.material.roughness=.7;S.mesh.material.opacity=1;
-  sound('press');buzz(15);waxFear=3;say(pick(['…붙었어. 이제 어쩔 건데','떼지 마… 제발 떼지 마','이거 뗄 때 엄청 아픈 거 알지?','손가락 왜 와? 오지 마!!']))}
+  sound('press');buzz(15);waxFear=3;toast('띠를 꾹 잡고 쭉 당겨!');say(pick(['…붙었어. 이제 어쩔 건데','떼지 마… 제발 떼지 마','이거 뗄 때 엄청 아픈 거 알지?','손가락 왜 와? 오지 마!!']))}
 function waxCrop(k){if(!rig)return;const P=browPts(k),c=rig.crop.getContext('2d'),ox=rig.ox,oy=rig.oy,r=rig.D*.055;let seed=k*97+13;const rr=()=>{seed=(seed*9301+49297)%233280;return seed/233280};
   for(let i=0;i<P.length-1;i++)for(let j=0;j<8;j++){const f=j/8,x=P[i].x+(P[i+1].x-P[i].x)*f-ox,y=P[i].y+(P[i+1].y-P[i].y)*f-oy;if(rr()<.22)continue;
     for(const dy of [-r*.5,0,r*.5]){const g=c.createRadialGradient(x,y+dy,0,x,y+dy,r*(.8+rr()*.5));g.addColorStop(0,skinA(1));g.addColorStop(.6,skinA(.9));g.addColorStop(1,skinA(0));c.fillStyle=g;c.globalAlpha=.85;c.beginPath();c.arc(x,y+dy,r*1.3,0,7);c.fill()}}
@@ -1124,14 +1126,14 @@ function waxCrop(k){if(!rig)return;const P=browPts(k),c=rig.crop.getContext('2d'
 function waxCartoon(){[0,1].forEach(k=>{if(!waxed[k])return;const P=browPts(k);if(!P)return;let seed=k*31+7;const rr=()=>{seed=(seed*9301+49297)%233280;return seed/233280};
   bx.fillStyle=skin;for(let i=0;i<14;i++){if(rr()<.25)continue;const x=P[0].x+(P[4].x-P[0].x)*i/13;bx.beginPath();bx.arc(x,P[2].y+rnd(-2,2),9+rr()*4,0,7);bx.fill()}})}
 function rednessBrow(k){const P=browPts(k);if(!P)return;P.forEach(p=>paint({x:p.x/W,y:1-p.y/H},rig?rig.D*.09:24,[[0,'rgba(240,80,90,.45)'],[1,'rgba(240,80,90,0)']],1.3,.8))}
-function nearBrow(px){let best=-1,bd=rig?rig.D*.55:60;[0,1].forEach(k=>{const P=browPts(k);if(!P)return;P.forEach(p=>{const d=Math.hypot(p.x-px.x,p.y-px.y);if(d<bd){bd=d;best=k}})});return best}
+function nearBrow(px,big){let best=-1,bd=rig?rig.D*(big?1.1:.8):(big?120:85);[0,1].forEach(k=>{const P=browPts(k);if(!P)return;P.forEach(p=>{const d=Math.hypot(p.x-px.x,p.y-px.y);if(d<bd){bd=d;best=k}})});return best}
 // zoom + hand
 let wxMode=false,wxs=null;const wxCenter=V(0,0,0);
 const waxHand=(()=>{const g=new THREE.Group(),sk=M('#f0c2a0',{roughness:.6});const palm=mk(new THREE.SphereGeometry(1,20,14),sk,0,0,0);palm.scale.set(.1,.12,.055);g.add(palm);
   const fing=(x,y,rz,l)=>{const f=new THREE.Group();f.position.set(x,y,0);f.rotation.z=rz;const c=mk(new THREE.CylinderGeometry(.026,.03,l,12),sk,0,-l/2,0);f.add(c);const tp=mk(new THREE.SphereGeometry(.027,12,10),sk,0,-l,0);f.add(tp);
     const nail=mk(new THREE.SphereGeometry(.02,10,8),M('#ffd9d0',{roughness:.3}),0,-l+.006,.018);nail.scale.set(1,1.3,.4);f.add(nail);g.add(f);return f};
   g.userData.idx=fing(-.05,-.08,.35,.16);g.userData.th=fing(.07,-.05,-.55,.12);[.0,.04].forEach((x,k)=>fing(x-.02,-.06,.1+k*.08,.11));g.visible=false;scene.add(g);return g})();
-function enterWax(){if(wxMode)return;wxMode=true;say(draw('wxin',['…눈썹은 왜 봐?','설마… 왁싱?!','내 눈썹 건드리지 마!']))}
+function enterWax(){if(wxMode)return;wxMode=true;setTimeout(()=>wxMode&&toast('눈썹을 문질러서 왁스 바르기'),500);say(draw('wxin',['…눈썹은 왜 봐?','설마… 왁싱?!','내 눈썹 건드리지 마!']))}
 function exitWax(){if(!wxMode)return;wxMode=false;wxs=null;if(wx)XH.wax.up();waxHand.visible=false}
 function stepWax(dt){head.updateMatrixWorld();let c={x:512,y:478};const A=browPts(0),B=browPts(1);if(A&&B)c={x:(A[2].x+B[2].x)/2,y:(A[2].y+B[2].y)/2+12};
   wxCenter.copy(surf(c.x/W,1-c.y/H,1.0));lookZoom.copy(head.localToWorld(wxCenter.clone()));camZoom.copy(lookZoom).add(V(0,.02,2.0));
@@ -1140,14 +1142,14 @@ function stepWax(dt){head.updateMatrixWorld();let c={x:512,y:478};const A=browPt
     const pin=Math.min(1,(wx.t+=dt)*5);waxHand.userData.idx.rotation.z=.35-pin*.25;waxHand.userData.th.rotation.z=-.55+pin*.3}
   else if(!waxHand.visible);else{waxHand.position.y+=dt*1.2;if(waxHand.position.y>4)waxHand.visible=false}}
 XH.wax={down(e){if(fainted)return false;const h=hh(e);if(!h)return false;if(photo&&!rig){say('얼굴이 인식된 사진에서만 돼!');return false}
-    const px={x:h.uv.x*W,y:(1-h.uv.y)*H},k=nearBrow(px);if(k<0){say(pick(['눈썹에 발라야지!','거기 눈썹 없거든?','눈썹은 눈 위에 있어…']));return false}
+    const px={x:h.uv.x*W,y:(1-h.uv.y)*H};let k=nearBrow(px);const rk=[0,1].find(q=>waxStrip[q]&&waxStrip[q].ready&&nearBrow(px,1)===q);if(rk!==undefined)k=rk;if(k<0){toast('눈썹 위를 문질러서 왁스를 발라봐');say(pick(['눈썹에 발라야지!','거기 눈썹 없거든?','눈썹은 눈 위에 있어…']));return false}
     const S=waxStrip[k];
     if(S&&S.ready){wx={k,x:e.clientX,y:e.clientY,pull:0,t:0};toolObj.visible=false;waxFear=3;buzz(10);say(pick(['안 돼 안 돼 안 돼','하나 둘 셋 하고 해 줘!!','천천히… 아니 빨리!!','잡지 마!! 놔!!']));return true}
     if(waxed[k]&&!S){say(pick(['거긴 벌써 뜯었잖아ㅠㅠ','또?! 남은 게 없어!']));return false}
-    const S2=S||placeStrip(k);if(!S2)return false;wxs={};stripCover(S2,px);toolAt=h.p.clone().addScaledVector(h.n,.03);waxFear=2;if(!S)say(draw('wx0',['앗 뜨거! 뭐 바르는 거야?!','끈적해!! 이거 왁스야?!','잠깐 대화로 하자 대화로!']));return true},
-  move(e){if(wxs){const h=hh(e);if(!h)return;toolAt=h.p.clone().addScaledVector(h.n,.03);const px={x:h.uv.x*W,y:(1-h.uv.y)*H},k=nearBrow(px);if(k>=0&&waxStrip[k]&&!waxStrip[k].ready)stripCover(waxStrip[k],px);else if(k>=0&&!waxStrip[k]&&!waxed[k]){stripCover(placeStrip(k),px)}return}
+    const S2=S||placeStrip(k);if(!S2)return false;wxs={k,x:e.clientX,y:e.clientY,acc:0};stripCover(S2,px);toolAt=h.p.clone().addScaledVector(h.n,.03);waxFear=2;if(!S)say(draw('wx0',['앗 뜨거! 뭐 바르는 거야?!','끈적해!! 이거 왁스야?!','잠깐 대화로 하자 대화로!']));return true},
+  move(e){if(wxs){const h=hh(e);if(h)toolAt=h.p.clone().addScaledVector(h.n,.03);const S=waxStrip[wxs.k];if(!S||S.ready)return;wxs.acc+=Math.hypot(e.clientX-wxs.x,e.clientY-wxs.y);wxs.x=e.clientX;wxs.y=e.clientY;const step=COARSE?14:18;if(wxs.acc>step){const c=Math.floor(wxs.acc/step);wxs.acc-=c*step;stripGrow(S,c)}return}
     if(!wx)return;const S=waxStrip[wx.k];if(!S)return;const d=Math.hypot(e.clientX-wx.x,e.clientY-wx.y);wx.pull=d;waxFear=1;
-    const need=COARSE?80:100,a=S.mesh.geometry.attributes.position,b=S.base,lift=Math.min(1,d/need);
+    const need=COARSE?65:85,a=S.mesh.geometry.attributes.position,b=S.base,lift=Math.min(1,d/need);
     for(let i=0;i<=S.n;i++){const w=Math.max(0,(i/S.n-(1-lift))/Math.max(.05,lift))*lift*.1;for(let q=0;q<2;q++){const o=(i*2+q)*3,L_=Math.hypot(b[o],b[o+1],b[o+2]);a.setXYZ(i*2+q,b[o]*(1+w/L_),b[o+1]*(1+w/L_),b[o+2]*(1+w/L_))}}a.needsUpdate=true;
     head.rotation.z+=(Math.random()-.5)*.012*lift;if(Math.random()<.15)buzz(6);if(d>need)XH.wax.rip()},
   rip(){const k=wx.k,S=waxStrip[k],pull=wx.pull;wx=null;if(!S)return;waxStrip[k]=null;waxed[k]=1;sound('rip');buzz([40,30,60]);shake=.45;flinchT=1.4;waxFear=0;registerHit(2.5);
@@ -1158,7 +1160,7 @@ XH.wax={down(e){if(fainted)return false;const h=hh(e);if(!h)return false;if(phot
     if(rig){waxCrop(k);refreshFace()}else drawBase();rednessBrow(k);
     for(let i=0;i<4;i++)setTimeout(()=>drop(tearU(k?1:-1),tearV(),tearV()-.19,1.1),i*220);
     say(draw('t_wax',TOOL_LINES.wax));lastSayAt=performance.now();idleSaid=false;if(waxed[0]&&waxed[1])setTimeout(()=>say('눈썹 둘 다 없어… 나 이제 무슨 표정 지어ㅠㅠ'),1800)},
-  up(){if(wxs){wxs=null;return}if(wx){const S=waxStrip[wx.k];if(S){S.mesh.geometry.attributes.position.array.set(S.base);S.mesh.geometry.attributes.position.needsUpdate=true}waxHand.visible=false;toolObj.visible=true;say(pick(['휴… 살았다','왜 안 떼? 더 무섭잖아','떼지 말고 그냥 두자 응?']));wx=null}}};
+  up(){if(wxs){const S=waxStrip[wxs.k];if(S&&!S.ready){const c=S.cov.filter(v=>v).length/(S.n+1);if(c>.55){S.cov.fill(1);stripMesh(S)}else toast('조금 더 문질러서 눈썹 전체에 발라줘')}wxs=null;return}if(wx&&wx.pull>(COARSE?65:85)*.55){XH.wax.rip();return}if(wx){const S=waxStrip[wx.k];if(S){S.mesh.geometry.attributes.position.array.set(S.base);S.mesh.geometry.attributes.position.needsUpdate=true}waxHand.visible=false;toolObj.visible=true;say(pick(['휴… 살았다','왜 안 떼? 더 무섭잖아','떼지 말고 그냥 두자 응?']));wx=null}}};
 function waxResetAll(){waxStrip.forEach(S=>S&&rmObj(S.mesh));waxStrip=[null,null];waxed=[0,0];wx=null;wxs=null;waxHand.visible=false}
 // --- 톱 (drag to saw)
 let sawS=null;
@@ -1188,8 +1190,9 @@ XH.knife={down(e){const q=localPx(e);kn={pts:[{...q,t:performance.now()}],hits:[
 function launchEgg(hit,uv,dir,n){const e=new THREE.Mesh(new THREE.SphereGeometry(.13,20,14),M('#fbf3e2',{roughness:.35}));e.scale.set(1,1.3,1);const from=camera.position.clone().add(V(.6,-.6,-.6));e.position.copy(from);scene.add(e);sound('eggthrow');
   addFX({o:e,from,to:hit.point.clone(),t:0,dur:.32,spin:true,done(){rmObj(e);sound('egg');buzz([20,20,40]);
     for(let i=0;i<9;i++){const s2=new THREE.Mesh(new THREE.CircleGeometry(rnd(.03,.06),3),M('#fbf3e2',{side:THREE.DoubleSide,roughness:.4}));s2.position.copy(hit.point);scene.add(s2);addFX({o:s2,v:n.clone().multiplyScalar(rnd(.5,1.2)).add(V(rnd(-.8,.8),rnd(0,.9),rnd(-.2,.3))),spin:V(rnd(-9,9),rnd(-9,9),rnd(-9,9)),g:3,life:1.3})}
-    paint(uv,60,[[0,'rgba(255,248,225,.35)'],[1,'rgba(255,248,225,0)']]);paint(uv,22,[[0,'rgba(255,190,60,.35)'],[1,'rgba(255,210,90,0)']]);
+    paint(uv,60,[[0,'rgba(255,248,225,.35)'],[1,'rgba(255,248,225,0)']]);paint(uv,30,[[0,'rgba(255,175,25,.75)'],[.55,'rgba(255,195,50,.55)'],[1,'rgba(255,210,90,0)']]);for(let i=0;i<6;i++){const a=rnd(0,6.28),r_=rnd(.02,.045);paint({x:uv.x+Math.cos(a)*r_*.6,y:uv.y+Math.sin(a)*r_},rnd(8,15),[[0,'rgba(255,180,30,.65)'],[1,'rgba(255,200,60,0)']])}
     for(let i=0;i<5;i++)setTimeout(()=>drop(uv.x+rnd(-.025,.025),uv.y+rnd(-.01,.01),uv.y-rnd(.15,.3),rnd(1.2,2),eggWhiteMat),i*160);
+    for(let i=0;i<3;i++){const u0=uv.x+rnd(-.02,.02),v0=uv.y,len=rnd(.06,.14);for(let q=0;q<10;q++)setTimeout(()=>paint({x:u0,y:v0-len*q/10},rnd(5,8),[[0,'rgba(255,180,30,.55)'],[1,'rgba(255,200,60,0)']]),200+q*90+i*150)}
     const y=new THREE.Mesh(new THREE.SphereGeometry(.07,20,14,0,Math.PI*2,0,Math.PI/2),new THREE.MeshStandardMaterial({color:L('#ffb51a'),roughness:.15,emissive:L('#5a3000'),emissiveIntensity:.3}));
     head.add(y);addFX({o:y,yolk:true,u:uv.x,v:uv.y,t:0,falling:false});hv.x+=-dir.y*2;hv.y+=dir.x*2.5;squash=.6;registerHit(1.5);say(draw('t_egg',TOOL_LINES.egg));lastSayAt=performance.now();idleSaid=false}})}
 let wasT=-1;
@@ -1222,7 +1225,7 @@ function stepFX(dt,t){
     if(f.pus){f.t+=dt;const k=Math.min(1,f.t/.35);const cnt=Math.floor(f.total*k/3)*3;f.o.geometry.setDrawRange(0,cnt);f.cap.position.copy(f.base).add(f.curve.getPoint(Math.max(.02,k)));
       if(f.t>.75){f.o.position.y-=dt*(f.t-.75)*2.2;f.cap.position.y-=dt*(f.t-.75)*2.2}if(f.t>1.6){rmObj(f.o);rmObj(f.cap);fxObjs.splice(i,1)}continue}
     if(f.fly){f.life-=dt;const tt=performance.now()/1000+f.fly.ph;f.o.position.set(f.fly.c.x+Math.sin(tt*3.1)*.35+Math.sin(tt*11)*.04,f.fly.c.y+Math.sin(tt*2.3)*.25+Math.sin(tt*13)*.03,f.fly.c.z+Math.cos(tt*2.7)*.2);f.o.children[1].rotation.x=-1.2+Math.sin(tt*90)*.6;f.o.children[2].rotation.x=-1.2-Math.sin(tt*90)*.6;if(f.life<=0){rmObj(f.o);fxObjs.splice(i,1)}continue}
-    if(f.yolk){f.t+=dt;if(!f.falling){const v=f.v-f.t*f.t*.06;f.o.position.copy(surf(f.u,v,1.012));f.o.scale.set(1+f.t*.25,1-f.t*.12,1+f.t*.15);if(Math.random()<.12)paint({x:f.u,y:v},8,[[0,'rgba(255,190,50,.22)'],[1,'rgba(255,200,60,0)']]);
+    if(f.yolk){f.t+=dt;if(!f.falling){const v=f.v-f.t*f.t*.06;f.o.position.copy(surf(f.u,v,1.012));f.o.scale.set(1+f.t*.25,1-f.t*.12,1+f.t*.15);if(Math.random()<.55)paint({x:f.u+rnd(-.003,.003),y:v},rnd(9,13),[[0,'rgba(255,180,30,.5)'],[1,'rgba(255,200,60,0)']]);
         if(v<.3||f.t>2.4){f.falling=true;const wp=f.o.getWorldPosition(V(0,0,0));head.remove(f.o);scene.add(f.o);f.o.position.copy(wp);f.vel=V(rnd(-.1,.1),-.3,.25);f.t=0}}
       else{f.vel.y-=4*dt;f.o.position.addScaledVector(f.vel,dt);f.o.rotation.x+=dt*3;if(f.t>1.2){rmObj(f.o);fxObjs.splice(i,1)}}continue}
     if(f.life!=null){f.life-=dt;if(f.v){if(f.g)f.v.y-=f.g*dt;f.o.position.addScaledVector(f.v,dt)}if(f.spin&&f.spin.isVector3){f.o.rotation.x+=f.spin.x*dt;f.o.rotation.y+=f.spin.y*dt;f.o.rotation.z+=f.spin.z*dt}
