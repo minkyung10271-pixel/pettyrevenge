@@ -669,6 +669,12 @@ function drawBase(){
     const r=Math.max(S/photo.width,S/photo.height);c.drawImage(photo,(S-photo.width*r)/2,(S-photo.height*r)/2,photo.width*r,photo.height*r);
     c.globalCompositeOperation='destination-in';const g=c.createRadialGradient(S/2,S/2,S*.3,S/2,S/2,S*.5);g.addColorStop(0,'#000');g.addColorStop(1,'rgba(0,0,0,0)');c.fillStyle=g;c.fillRect(0,0,S,S);
     bx.drawImage(t,cx-S/2,cy-S/2);
+  }else if(window._snz&&!fainted){rig=null;eyeTex=null;mouthTex=null;hairline=null;faceHole=null;noseTex=null;if(relief[0]!==undefined&&relief.some(v=>v))buildRelief(null);
+    bx.fillStyle='rgba(255,105,115,.5)';[-1,1].forEach(k=>{bx.beginPath();bx.ellipse(cx+k*120,cy+92,50,28,0,0,7);bx.fill()});
+    bx.strokeStyle='#2b1a12';bx.lineWidth=12;bx.lineCap='round';[-1,1].forEach(k=>{const ex=cx+k*72,ey=cy+26;bx.beginPath();bx.moveTo(ex-k*26,ey-16);bx.lineTo(ex+k*6,ey);bx.lineTo(ex-k*26,ey+16);bx.stroke();
+      bx.lineWidth=11;bx.beginPath();bx.moveTo(ex-k*30,ey-40);bx.lineTo(ex+k*22,ey-30);bx.stroke();bx.lineWidth=12});
+    bx.fillStyle='#b26a50';[-1,1].forEach(k=>{bx.beginPath();bx.ellipse(cx+k*12,cy+78,9,6,0,0,7);bx.fill()});
+    bx.fillStyle='#6e1f16';bx.beginPath();bx.ellipse(cx,cy+140,34,40,0,0,7);bx.fill();bx.fillStyle='#ff7f7a';bx.beginPath();bx.ellipse(cx,cy+162,20,12,0,0,7);bx.fill();
   }else if(window._laugh&&!fainted){rig=null;eyeTex=null;mouthTex=null;hairline=null;faceHole=null;noseTex=null;if(relief[0]!==undefined&&relief.some(v=>v))buildRelief(null);
     bx.fillStyle='rgba(255,105,115,.45)';[-1,1].forEach(k=>{bx.beginPath();bx.ellipse(cx+k*120,cy+92,54,30,0,0,7);bx.fill()});
     bx.lineCap='round';[-1,1].forEach(k=>{const ex=cx+k*72,ey=cy+26;bx.strokeStyle='#2b1a12';bx.lineWidth=13;bx.beginPath();bx.arc(ex,ey+10,28,Math.PI*1.12,Math.PI*1.88);bx.stroke();
@@ -1219,15 +1225,17 @@ function stepWater(dt){if(!wtr)return;wtr.t+=dt;const h=wtr.h,tgt=h.p,lip=lipWor
 // --- 후추 (재채기)
 let pep=null,itch=0,snz=null;const pepMat=new THREE.MeshBasicMaterial({color:0x2a211b});
 function noseTipW(){let px,py;if(noseTex){px=noseTex[1].x;py=noseTex[1].y+6}else{px=512;py=512+18+86}return skull.localToWorld(surfLocal(px,py))}
-XH.pepper={down(e){if(fainted||snz)return false;pep={t:0,sh:0};return true},move(){},up(){pep=null;if(itch>.35&&!snz)startSneeze()}};
-function startSneeze(){snz={t:0,stage:0};itch=0}
+let pepTap=0;
+XH.pepper={down(e){if(fainted||snz)return false;pep={t:0,sh:0};pepTap=.4;itch=Math.min(1.2,itch+.28);return true},move(){},up(){pep=null;if(itch>.2&&!snz)startSneeze()}};
+function startSneeze(){snz={t:0,stage:0};itch=0;if(!photo){window._snz=1;drawBase()}}
 function stepPepper(dt,t){const st=models.pepper;if(!st)return;if(tool.id!=='pepper'){st.visible=false;pep=null;return}st.visible=true;
   const nw=noseTipW(),base=nw.clone().add(pep?V(.3,.32,.3):V(.78,.0,.35));st.position.lerp(base,Math.min(1,dt*12));
-  if(pep){pep.t+=dt;const sh=Math.sin(t*28);st.rotation.set(0,0,2.3+sh*.28);st.position.x+=sh*.03;
+  if(pepTap>0)pepTap-=dt;
+  if(pep||pepTap>0){if(pep)pep.t+=dt;const sh=Math.sin(t*28);st.rotation.set(0,0,2.3+sh*.28);st.position.x+=sh*.03;
     if(Math.random()<.5)sound('shake');
     const h=st.localToWorld(st.userData.holes.clone());for(let i=0;i<4;i++){const m=new THREE.Mesh(dropGeo,pepMat);m.scale.setScalar(rnd(.08,.16));m.position.copy(h).add(V(rnd(-.03,.03),0,rnd(-.03,.03)));scene.add(m);
       const d=nw.clone().add(V(rnd(-.06,.06),rnd(-.02,.04),rnd(0,.05))).sub(m.position),T_=rnd(.25,.4);const v=d.multiplyScalar(1/T_);v.y+=6*T_/2;fxs.push({m,v,life:T_,kind:'spark'})}
-    itch=Math.min(1.2,itch+dt*.55);if(itch>1.05&&!snz){pep=null;startSneeze()}}
+    if(pep){itch=Math.min(1.2,itch+dt*.8);if(itch>.9&&!snz){pep=null;startSneeze()}}}
   else{st.rotation.set(0,0,.2);itch=Math.max(0,itch-dt*.15)}
   if(itch>.15&&!snz){waxFear=0;wetT=0;flinchT=0;tickleItch=itch}else tickleItch=0;
   if(!snz)return;snz.t+=dt;const k=snz.t;
@@ -1239,7 +1247,7 @@ function stepPepper(dt,t){const st=models.pepper;if(!st)return;if(tool.id!=='pep
     for(let i=0;i<26;i++){const m=new THREE.Mesh(dropGeo,i%3?dropMat:pepMat);m.scale.setScalar(rnd(.25,.7));m.position.copy(nw);scene.add(m);fxs.push({m,v:V(rnd(-1.6,1.6),rnd(-.6,1),rnd(2.5,5)),life:.7,kind:'spark'})}
     for(let i=0;i<4;i++)puff(nw.clone().add(V(rnd(-.1,.1),0,.15)),V(rnd(-.4,.4),rnd(-.1,.2),.8),'#e8e2c8',.12,.8);
     sneezeScreen();setTimeout(()=>drop(.25-.012,.42,.3,1.2),300);setTimeout(()=>drop(.25+.012,.42,.3,1.3),450)}
-  if(snz.stage===4&&k>2.6){snz=null;if(Math.random()<.35){setTimeout(()=>{if(!snz){startSneeze();say('또… 또 나온다…')}},900)}}}
+  if(snz.stage===4&&k>2.6){snz=null;if(window._snz){window._snz=0;if(!photo)drawBase()}if(Math.random()<.35){setTimeout(()=>{if(!snz){startSneeze();say('또… 또 나온다…')}},900)}}}
 let tickleItch=0;
 function sneezeScreen(){const box=$('sneezeFx');box.innerHTML='';for(let i=0;i<9;i++){const d=document.createElement('i');d.style.cssText=`left:${rnd(5,85)}%;top:${rnd(5,75)}%;width:${rnd(30,90)}px;height:${rnd(30,90)}px;transform:rotate(${rnd(0,360)}deg)`;box.appendChild(d)}
   box.classList.remove('on');void box.offsetWidth;box.classList.add('on')}
