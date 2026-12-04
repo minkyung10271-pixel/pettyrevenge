@@ -327,7 +327,7 @@ input[type=range]{width:100%;accent-color:var(--red);min-height:30px}
       <div class="card">
         <h2>부적 쓰기</h2>
         <label for="tWho">대상</label><input class="txt" id="tWho" maxlength="10" placeholder="예: 김부장">
-        <label for="tCustom">직접 쓰기 (비우면 랜덤)</label><input class="txt" id="tCustom" maxlength="24" placeholder="예: 커밋 직후에 오타 발견해라">
+        <label for="tCustom">직접 쓰기 (비우면 랜덤)</label><input class="txt" id="tCustom" maxlength="24" placeholder="예: 짜장면 먹은 날 흰 티 입어라">
         <div class="row"><button class="btn" id="tDraw">부적 쓰기</button><button class="btn ink" id="tStick">이마에 붙이기</button><button class="btn ghost" id="tOff">떼기</button><button class="btn ghost" id="tCopy">문구 복사</button></div>
         <p class="note">이마에 붙이면 강시처럼 콩콩 뛰면서 저주 내용을 중얼거려.</p>
       </div>
@@ -1682,10 +1682,10 @@ function faint(){doomT=0;$('doom').hidden=true;$('doom').classList.remove('scary
   const e=entries.find(x=>x.state==='pending');if(e){e.state='dead';renderEntries()}}
 // ---- talisman
 const TCURSES={
-  daily:['양말 한 짝만 젖어라','이어폰 줄 영원히 엉켜라','엘리베이터 방금 떠나라','신호등 전부 빨간불','우산 놓고 온 날만 비 와라','샤워 중에 물 식어라','재채기 나오다 들어가라','신발 끈 하루 세 번 풀려라'],
-  food:['라면 물 항상 50ml 많아라','치킨 다리 하나 덜 와라','아아 얼음 금방 녹아라','과자 봉지 반대로 뜯겨라','배달 젓가락 빠져라','붕어빵 꼬리에만 팥 몰려라'],
-  work:['커밋 직후에 오타 발견해라','세미콜론 하나로 빌드 깨져라','회의 5분 전에 회의 생겨라','로컬에선 되는데 서버에서만 안 돼라','퇴근 10분 전에 메일 와라','console.log 지우는 거 까먹어라'],
-  tech:['충전기 항상 10cm 짧아라','와이파이 한 칸만 떠라','배터리 1%에서 길 찾아라','급할 때만 업데이트 시작돼라','USB 항상 반대로 꽂아라']};
+  daily:['양말 한 짝만 젖어라','이어폰 줄 영원히 엉켜라','엘리베이터 방금 떠나라','신호등 전부 빨간불','우산 놓고 온 날만 비 와라','샤워 중에 물 식어라','재채기 나오다 들어가라','신발 끈 하루 세 번 풀려라','모기 한 마리랑 밤새 싸워라','앉으려는 의자마다 삐걱대라','택배 항상 부재중에 와라','셀카마다 눈 감아라'],
+  food:['라면 물 항상 50ml 많아라','치킨 다리 하나 덜 와라','아아 얼음 금방 녹아라','과자 봉지 반대로 뜯겨라','배달 젓가락 빠져라','붕어빵 꼬리에만 팥 몰려라','짜장면 먹은 날 흰 티 입어라','민트초코만 남아라','떡볶이 국물 옷에 튀어라','컵라면 뚜껑 꼭 찢어져라'],
+  life:['회의 5분 전에 회의 생겨라','퇴근 10분 전에 일 생겨라','월요일이 두 번 와라','주말에만 아파라','알람 5분 전에 깨라','버스 눈앞에서 떠나라','휴가 첫날 비 와라','월급날 전날 카드값 나가라'],
+  tech:['충전기 항상 10cm 짧아라','와이파이 한 칸만 떠라','배터리 1%에서 길 찾아라','급할 때만 업데이트 시작돼라','USB 항상 반대로 꽂아라','단톡방 알림 새벽에만 울려라','폰 화면에 머리카락 낀 줄 알아라']};
 let tCat='all';
 const talC=document.createElement('canvas');talC.width=360;talC.height=720;$('talPaper').appendChild(talC);
 const talTex=new THREE.CanvasTexture(talC);talTex.encoding=THREE.sRGBEncoding;talTex.anisotropy=renderer.capabilities.getMaxAnisotropy();
