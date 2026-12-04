@@ -18,6 +18,7 @@
    client     : 애드센스 게시자 ID (아래 adsbygoogle.js 주소의 client= 와 같아야 함)
    h5         : H5 게임 광고(보상형) 승인 전엔 false → "광고 보고 열기"가 가짜 5초 광고로 동작. 승인되면 true
    bannerSlot : 디스플레이 광고 단위 번호(data-ad-slot). 비워두면 배너 없음 */
+window.SOSIM_KAKAO_KEY='';
 window.SOSIM_ADS={client:'ca-pub-4380247693181950',h5:false,bannerSlot:''};
 </script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4380247693181950" crossorigin="anonymous" onerror="window.SOSIM_ADS.failed=true"></script>
@@ -56,7 +57,7 @@ h1{font:400 clamp(44px,7vw,72px)/1 "East Sea Dokdo","Black Han Sans",sans-serif;
 .dhead{display:flex;align-items:center;justify-content:space-between;padding:14px 16px;border-bottom:1px solid var(--line)}.dhead b{font-size:18px}
 .dhead button{font:600 20px sans-serif;width:42px;height:42px;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
 .dbody{overflow-y:auto;padding:14px 16px 28px;-webkit-overflow-scrolling:touch}.dbody label{display:block;margin-top:14px}.dbody label.file{display:flex;margin-top:0}
-.sharebtns{flex-wrap:wrap;gap:8px}.sharebtns .btn{flex:1 1 auto}#cardPrev{display:block;width:100%;max-width:300px;margin:12px auto 0;border-radius:14px;box-shadow:0 10px 30px -12px #000}#cardPrev[hidden]{display:none}
+.sharebtns{flex-wrap:wrap;gap:8px}.btn.kakao{background:#fee500;color:#191600;border-color:#fee500}.btn.insta{background:linear-gradient(45deg,#f9a825,#e1306c 45%,#833ab4);color:#fff;border-color:transparent}.sharebtns .btn{flex:1 1 auto}#cardPrev{display:block;width:100%;max-width:300px;margin:12px auto 0;border-radius:14px;box-shadow:0 10px 30px -12px #000}#cardPrev[hidden]{display:none}
 .shareHud{top:112px;left:14px;font:700 13px 'Noto Sans KR',sans-serif;min-height:38px;padding:0 12px;cursor:pointer;color:var(--hudInk)}
 .dback{position:fixed;inset:0;z-index:55;background:rgba(0,0,0,.35);opacity:0;pointer-events:none;transition:opacity .3s}.dback.on{opacity:1;pointer-events:auto}
 .dhint{font-size:12px;color:var(--soft);margin:6px 0 0}
@@ -123,14 +124,14 @@ input[type=range]{width:100%;accent-color:var(--red);min-height:30px}
 .share{background:linear-gradient(135deg,#5a0a0f,#250406);border:1px solid #6b1016;color:#fff;border-radius:18px;padding:16px 18px}
 .share strong{font:400 22px/1.2 "Black Han Sans",sans-serif;display:block}
 .share p{margin:4px 0 0;font-size:14px;opacity:.92}
-.ptabs{display:flex;gap:6px;margin:18px 0 12px;scroll-margin-top:76px}
+.ptabs{display:none!important}.pane{scroll-margin-top:76px}
 .topnav{position:sticky;top:0;z-index:30;display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:0 0 12px;padding:8px 0;background:linear-gradient(var(--bg) 78%,transparent)}
 .topnav button{display:flex;align-items:center;justify-content:center;gap:6px;font:700 16px "Noto Sans KR",sans-serif;min-height:50px;border-radius:14px;border:2px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
 .topnav button span{font-size:19px}.topnav button[aria-current=true]{background:#b3141c;border-color:#b3141c;color:#fff}
 @media(max-width:420px){.topnav button{font-size:14px;gap:4px;min-height:46px}.topnav button span{font-size:16px}}
 .ptabs button{font:600 16px "Noto Sans KR",sans-serif;min-height:46px;padding:0 18px;border-radius:13px;border:2px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
 .ptabs button[aria-selected=true]{background:#1b1714;border-color:#1b1714;color:#f3ead9}
-.pane{display:none}.pane.on{display:block}.cards.pane.on{display:grid;margin-top:0}
+.pane{display:none}.pane.on{display:block}.cards.pane.on{display:grid;margin-top:18px}
 .doom{left:50%;top:84px;transform:translateX(-50%);padding:8px 18px;font:400 20px "Black Han Sans",sans-serif;background:rgba(20,16,14,.82);color:#f3ead9;border-color:rgba(0,0,0,.3);white-space:nowrap}
 .book{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);transition:background .4s,box-shadow .4s;background:#16120f;border-radius:20px;padding:14px;gap:4px;box-shadow:0 24px 50px -24px rgba(0,0,0,.7),inset 0 0 0 2px #2c2520;position:relative}
 .book::before{content:"";position:absolute;inset:7px;border:2px dashed #3a3029;border-radius:16px;pointer-events:none}
@@ -230,9 +231,10 @@ input[type=range]{width:100%;accent-color:var(--red);min-height:30px}
       <h2>결과 공유</h2>
       <div class="share"><strong id="shareTitle">아직 시작 전</strong><p id="shareSub">얼굴 하나 골라서 시작해봐</p></div>
       <canvas id="cardCv" width="1080" height="1350" hidden></canvas><img id="cardPrev" alt="결과 카드 미리보기" hidden>
-      <div class="row sharebtns"><button class="btn" id="shareLink">🔗 사이트 링크 공유</button><button class="btn" id="shareImg">📤 결과 공유하기</button><button class="btn ghost" id="saveImg">💾 이미지 저장</button></div>
+      <div class="row sharebtns"><button class="btn kakao" id="shKakao">카카오톡 공유</button><button class="btn insta" id="shareImg">인스타그램 공유</button></div>
+      <div class="row sharebtns"><button class="btn ghost" id="shareLink">🔗 링크 공유</button><button class="btn ghost" id="saveImg">💾 이미지 저장</button></div>
       <div class="row sharebtns"><button class="btn ghost" id="shX">X(트위터)</button><button class="btn ghost" id="shFb">페이스북</button><button class="btn ghost" id="copyShare">문구 복사</button></div>
-      <p class="note">카톡·인스타는 <b>결과 공유하기</b>를 누르면 폰 공유 목록에 떠. 인스타 스토리는 이미지 저장 후 올리면 돼.<br>사진 얼굴은 결과 이미지에 안 들어가고 귀여운 캐릭터로 나가. 당사자한테 상처 될 수 있으니까!</p>
+      <p class="note">인스타그램 공유를 누르면 공유 목록에서 인스타(스토리·피드·DM)를 고르면 돼. 목록에 없으면 이미지가 저장되니까 인스타에서 올려줘.<br>사진 얼굴은 결과 이미지에 안 들어가고 귀여운 캐릭터로 나가. 당사자한테 상처 될 수 있으니까!</p>
     </div>
   </div>
 
@@ -1662,7 +1664,7 @@ function showPane(id){document.querySelectorAll('.ptabs button').forEach(x=>x.se
   document.querySelectorAll('.pane').forEach(p=>p.classList.toggle('on',p.id===id));document.querySelectorAll('#topnav button').forEach(x=>x.setAttribute('aria-current',x.dataset.go===id))}
 document.querySelectorAll('.ptabs button').forEach(b=>b.addEventListener('click',()=>showPane(b.dataset.p)));
 document.querySelectorAll('#topnav button').forEach(b=>b.addEventListener('click',()=>{const id=b.dataset.go;showPane(id);
-  const el=id==='pMain'?stage:document.querySelector('.ptabs');const y=el.getBoundingClientRect().top+scrollY-(id==='pMain'?70:66);scrollTo({top:y,behavior:'smooth'})}));
+  const el=id==='pMain'?stage:document.getElementById(id);const y=el.getBoundingClientRect().top+scrollY-(id==='pMain'?70:66);scrollTo({top:y,behavior:'smooth'})}));
 drawBase();update();loop();
 
 // --- 결과 카드 이미지 (사진 얼굴은 절대 안 넣음)
@@ -1696,13 +1698,22 @@ async function showPrev(blob){const u=URL.createObjectURL(blob),im=$('cardPrev')
 async function doShare(b,lbl){if(needHits(b,lbl))return;const blob=await makeCard();showPrev(blob);const file=new File([blob],'소심한응징.png',{type:'image/png'});
   try{if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],text:shareTxt()+' '+siteUrl(),title:'소심한 응징'});return}
     if(navigator.share){await navigator.share({text:shareTxt(),url:siteUrl(),title:'소심한 응징'});return}}catch(e){if(e&&e.name==='AbortError')return}
-  dl(blob);b.textContent='이미지 저장됨!';setTimeout(()=>b.textContent=lbl,1500)}
+  dl(blob);b.textContent='저장됨! 인스타에서 올려줘';setTimeout(()=>b.textContent=lbl,1500)}
 function dl(blob){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='소심한응징.png';document.body.appendChild(a);a.click();a.remove()}
+const KAKAO_SRC='https://t1.kakaocdn.net/kakao_js_sdk/2.8.2/kakao.min.js',KAKAO_SRI='sha384-zt/G7/KfaRQ9dT/QIkS0ujMtzouJqzuSJcXVQu50x0rl/+mD1dc70AeOejVbMD9E';
+function loadKakao(){return new Promise((ok,no)=>{if(window.Kakao)return ok();const sc=document.createElement('script');sc.src=KAKAO_SRC;sc.integrity=KAKAO_SRI;sc.crossOrigin='anonymous';sc.onload=ok;sc.onerror=no;document.head.appendChild(sc)})}
+async function linkShare(bt,lbl){const u=siteUrl();try{if(navigator.share){await navigator.share({title:'소심한 응징',text:'스트레스 받을 때 소심하게 응징하기 👊',url:u});return}}catch(e){if(e&&e.name==='AbortError')return}
+  try{await navigator.clipboard.writeText(u);bt.textContent='링크 복사됨! 카톡에 붙여넣기'}catch(e){bt.textContent=u}setTimeout(()=>bt.textContent=lbl,1800)}
+$('shKakao').addEventListener('click',async()=>{const bt=$('shKakao'),key=(window.SOSIM_KAKAO_KEY||'').trim(),u=siteUrl();
+  if(!key)return linkShare(bt,'카카오톡 공유');
+  try{await loadKakao();if(!Kakao.isInitialized())Kakao.init(key);
+    Kakao.Share.sendDefault({objectType:'feed',content:{title:'소심한 응징',description:'얼굴 올리고, 콩! 피는 안 나고 혹이 난다',imageUrl:'https://pettyrevenge.kr/og.png',imageWidth:1200,imageHeight:630,link:{mobileWebUrl:u,webUrl:u}},
+      buttons:[{title:'나도 응징하러 가기',link:{mobileWebUrl:u,webUrl:u}}]})}catch(e){linkShare(bt,'카카오톡 공유')}});
 $('shareLink').addEventListener('click',async()=>{const bt=$('shareLink'),u=siteUrl();
   try{if(navigator.share){await navigator.share({title:'소심한 응징',text:'스트레스 받을 때 소심하게 응징하기 👊',url:u});return}}catch(e){if(e&&e.name==='AbortError')return}
   try{await navigator.clipboard.writeText(u);bt.textContent='링크 복사됨!'}catch(e){bt.textContent=u}setTimeout(()=>bt.textContent='🔗 사이트 링크 공유',1500)});
-$('shareImg').addEventListener('click',()=>doShare($('shareImg'),'📤 결과 공유하기'));
-$('shareHud').addEventListener('click',()=>{if(!hits){say('먼저 몇 대 때리고 공유해!');return}showPane('pMain');doShare($('shareImg'),'📤 결과 공유하기')});
+$('shareImg').addEventListener('click',()=>doShare($('shareImg'),'인스타그램 공유'));
+$('shareHud').addEventListener('click',()=>{if(!hits){say('먼저 몇 대 때리고 공유해!');return}showPane('pMain');doShare($('shareImg'),'인스타그램 공유')});
 $('saveImg').addEventListener('click',async()=>{const b=$('saveImg');if(needHits(b,'💾 이미지 저장'))return;const blob=await makeCard();showPrev(blob);dl(blob);b.textContent='저장됨!';setTimeout(()=>b.textContent='💾 이미지 저장',1500)});
 $('shX').addEventListener('click',()=>{if(needHits($('shX'),'X(트위터)'))return;open('https://twitter.com/intent/tweet?text='+encodeURIComponent(shareTxt())+'&url='+encodeURIComponent(siteUrl()),'_blank','noopener')});
 $('shFb').addEventListener('click',()=>{open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(siteUrl()),'_blank','noopener')});
