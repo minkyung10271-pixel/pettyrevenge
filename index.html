@@ -780,10 +780,17 @@ function build(id){const g=new THREE.Group();
     const tip=mk(new THREE.SphereGeometry(.03,10,8),bm,0,-.95,0);g.add(tip);
     const gd=mk(new THREE.TorusGeometry(.1,.04,10,20),M('#8b5cff',{roughness:.3}),0,.04,0);gd.rotation.x=Math.PI/2;g.add(gd);
     const hl=mk(new THREE.SphereGeometry(1,16,12),M('#ffd23a',{roughness:.3}),0,.2,0);hl.scale.set(.06,.13,.06);g.add(hl)}
-  if(id==='press'){const gl=M('#ffffff',{roughness:.45});const p=mk(new THREE.SphereGeometry(1,32,20),gl);p.scale.set(.42,.13,.36);g.add(p);
-    [-.27,-.09,.09,.27].forEach((x,i)=>{const f=mk((THREE.CapsuleGeometry?new THREE.CapsuleGeometry(.075,.22,6,12):new THREE.CylinderGeometry(.075,.075,.3,12)),gl,x,0,.38+(i===1||i===2?.04:0));f.rotation.x=Math.PI/2;g.add(f)});
-    const th=mk(new THREE.CylinderGeometry(.08,.08,.26,12),gl,.46,0,.05);th.rotation.z=Math.PI/2.6;g.add(th);
-    const cuff=mk(new THREE.CylinderGeometry(.2,.22,.22,24),M('#ff4b3e',{roughness:.4}),0,0,-.42);cuff.rotation.x=Math.PI/2;g.add(cuff)}
+  if(id==='press'){const sk=M('#f2c4a2',{roughness:.55}),nl=M('#ffd9d4',{roughness:.25}),kn=M('#e8b090',{roughness:.6});
+    const cap=(r,l,m)=>{const g2=new THREE.Group();g2.add(mk(new THREE.CylinderGeometry(r,r*1.04,l,16),m,0,l/2,0));g2.add(mk(new THREE.SphereGeometry(r,16,12),m,0,l,0));g2.add(mk(new THREE.SphereGeometry(r*1.04,16,12),m,0,0,0));return g2};
+    const palm=mk(new THREE.SphereGeometry(1,32,24),sk,0,0,0);palm.scale.set(.4,.44,.14);g.add(palm);
+    [[-.27,.38,.16],[-.09,.46,.05],[.09,.44,-.05],[.26,.34,-.16]].forEach(([x,l,rz])=>{const f=cap(.085,l,sk);f.position.set(x,.3,0);f.rotation.z=rz;g.add(f);
+      const n=mk(new THREE.SphereGeometry(1,14,10),nl,0,l-.01,.06);n.scale.set(.06,.075,.025);f.add(n);
+      const k=mk(new THREE.SphereGeometry(1,12,8),kn,0,.02,.07);k.scale.set(.07,.035,.03);f.add(k)});
+    const th=cap(.09,.3,sk);th.position.set(-.36,-.05,.02);th.rotation.z=1.0;g.add(th);
+    g.add(mk(new THREE.CylinderGeometry(.24,.27,.36,24),sk,0,-.5,-.01));
+    const cuff=mk(new THREE.CylinderGeometry(.33,.35,.5,28),M('#2f3b5c',{roughness:.85}),0,-.86,-.02);g.add(cuff);
+    g.add(mk(new THREE.TorusGeometry(.33,.04,10,28),M('#26304d',{roughness:.8}),0,-.62,-.02).rotateX(Math.PI/2));
+    g.userData.fingers=g.children.filter(c=>c.type==='Group')}
   if(id==='weight'){const w=makeWeight();w.scale.setScalar(.38);g.add(w)}
   if(id==='flick'){const sk=M('#f0c3a2',{roughness:.62}),nm=M('#ffd9d0',{roughness:.3});
     const fist=mk(new THREE.SphereGeometry(.15,24,18),sk,0,-.02,-.2);fist.scale.set(1.05,.85,1);g.add(fist);
@@ -1672,7 +1679,7 @@ function loop(){
   strikeT+=dt;const c=strikeT<.07?strikeT/.07:Math.max(0,1-(strikeT-.07)/.25);
   if(!noseMode&&tool.id!=='press'&&tool.id!=='weight'&&tool.id!=='flick'&&tool.id!=='pimple'&&tool.id!=='hyoja'&&tool.id!=='slap'&&tool.id!=='pepper'){tmp.copy(hover).add({x:.25,y:.25,z:.35});toolObj.position.lerpVectors(tmp,contact,c);
   toolObj.rotation.set(-(1-c)*.5,(1-c)*.35,(1-c)*.45);}
-  if(tool.id==='press'){toolObj.scale.setScalar(.42);const anchor=grab?grab.cur:(ring.visible?ring.position:hover);toolObj.position.lerp(anchor.clone().addScaledVector(camDir(),-.14).add(V(.1,-.08,0)),Math.min(1,dt*22));toolObj.rotation.set(1.25,0,.3)}else{ring.visible=false;if((tool.id!=='tweezers'||!noseMode)&&tool.id!=='pimple')toolObj.scale.setScalar(1)}
+  if(tool.id==='press'){toolObj.scale.setScalar(grab?.62:.55);const anchor=grab?grab.cur:(ring.visible?ring.position:hover);toolObj.position.lerp(anchor.clone().addScaledVector(camDir(),-(grab?.1:.3)).add(V(.08,-.12,0)),Math.min(1,dt*22));toolObj.rotation.set(grab?-.15:-.05,0,-.25+(grab?Math.sin(performance.now()/90)*.03:0))}else{ring.visible=false;if((tool.id!=='tweezers'||!noseMode)&&tool.id!=='pimple')toolObj.scale.setScalar(1)}
   if(!grab)ring.scale.setScalar(1);
   if(tool.id==='weight')toolObj.visible=false;
   if(XH[tool.id]&&tool.id!=='pimple'&&tool.id!=='flick'&&tool.id!=='hyoja'&&tool.id!=='slap'&&tool.id!=='pepper'){toolObj.scale.setScalar(tool.id==='flick'?.7:.8);const at=toolAt||hover;const tgt=at.clone();
