@@ -133,6 +133,37 @@ input[type=range]{width:100%;accent-color:var(--red);min-height:30px}
 .ptabs button[aria-selected=true]{background:#1b1714;border-color:#1b1714;color:#f3ead9}
 .pane{display:none}.pane.on{display:block}.cards.pane.on{display:grid;margin-top:18px}
 .doom{left:50%;top:84px;transform:translateX(-50%);padding:8px 18px;font:400 20px "Black Han Sans",sans-serif;background:rgba(20,16,14,.82);color:#f3ead9;border-color:rgba(0,0,0,.3);white-space:nowrap}
+.noteRoom{position:relative;margin:10px -14px 0;padding:10px 14px 30px;border-radius:24px;background:radial-gradient(ellipse at 50% 35%,rgba(120,10,16,.28),transparent 60%),radial-gradient(ellipse at 50% 120%,#000,transparent 70%),#060404;overflow:hidden;box-shadow:inset 0 0 120px 40px #000}
+.noteRoom::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,transparent 45%,rgba(0,0,0,.85));animation:roomBreath 5s ease-in-out infinite}
+@keyframes roomBreath{50%{opacity:.75}}
+.candle{position:absolute;bottom:26px;width:22px;height:90px;background:linear-gradient(#e8dcc0,#b9a988);border-radius:4px 4px 2px 2px;z-index:3;box-shadow:0 0 30px 6px rgba(255,140,40,.15)}
+.candle.l{left:4%}.candle.r{right:4%;height:70px}
+.candle::before{content:"";position:absolute;top:-4px;left:3px;width:9px;height:16px;background:#d9ccae;border-radius:50%}
+.candle i{position:absolute;left:50%;top:-34px;width:14px;height:28px;margin-left:-7px;border-radius:50% 50% 40% 40%/60% 60% 40% 40%;background:radial-gradient(ellipse at 50% 70%,#fff6c8,#ffb03a 45%,rgba(255,80,0,.0) 72%);filter:blur(.4px);animation:flame 1.1s ease-in-out infinite alternate;transform-origin:50% 100%}
+.candle i::after{content:"";position:absolute;left:50%;top:50%;width:160px;height:160px;margin:-80px;border-radius:50%;background:radial-gradient(rgba(255,150,50,.18),transparent 65%);animation:glowF 1.7s ease-in-out infinite alternate}
+@keyframes flame{0%{transform:scale(1,1) rotate(-2deg)}40%{transform:scale(.9,1.12) rotate(3deg)}100%{transform:scale(1.05,.92) rotate(-1deg)}}
+@keyframes glowF{to{opacity:.55}}
+.reaper{position:absolute;left:50%;top:-30px;width:min(520px,95%);transform:translateX(-50%) scale(1.1);opacity:0;z-index:4;mix-blend-mode:multiply;pointer-events:none;transition:opacity 2.5s ease,transform 6s ease;filter:blur(1px)}
+.reaper .eye{fill:#ff1a1a;filter:drop-shadow(0 0 6px #ff0000);opacity:0;transition:opacity .6s}
+.reaper.show{opacity:.55;transform:translateX(-50%) scale(1);animation:reapIn 7s ease forwards}
+@keyframes reapIn{0%{opacity:0}25%{opacity:.85}100%{opacity:.4}}
+.reaper .eye{mix-blend-mode:normal}.reaper.show .eye{opacity:1;animation:blinkE 4s infinite}
+@keyframes blinkE{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+.whisper{position:absolute;left:0;right:0;top:40%;z-index:6;text-align:center;font:400 clamp(30px,5vw,52px)/1.2 "East Sea Dokdo","Nanum Pen Script",cursive;color:#d1111b;text-shadow:0 0 18px rgba(255,0,0,.55);opacity:0;pointer-events:none;transition:opacity .8s;letter-spacing:.06em}
+.whisper.on{opacity:1;animation:shiver .12s infinite}
+@keyframes shiver{50%{transform:translate(1px,-1px)}}
+.noteRoom .bookScene{z-index:2}
+@media(max-width:720px){.candle{opacity:.7;transform:scale(.7);transform-origin:bottom}.candle.r{display:none}.reaper{top:0}}
+.noteRoom .page{background-color:#e9dcc0;background-image:radial-gradient(ellipse at 85% 90%,rgba(90,40,10,.25),transparent 40%),radial-gradient(circle at 12% 18%,rgba(110,60,20,.18),transparent 22%),radial-gradient(circle at 70% 30%,rgba(120,20,20,.10),transparent 12%),repeating-linear-gradient(transparent 0 33px,rgba(90,70,50,.18) 33px 34px);box-shadow:inset 0 0 40px rgba(60,30,10,.55),inset 0 0 4px rgba(0,0,0,.6)}
+.noteRoom .bookTitle{text-shadow:0 0 1px #5a0000,1px 1px 0 rgba(0,0,0,.25)}
+.noteRoom .rules{color:#3a1a12}
+.noteRoom .coverTitle{color:#e9e3d8;animation:titleGlow 3.2s ease-in-out infinite}
+@keyframes titleGlow{0%,100%{text-shadow:0 0 18px rgba(255,255,255,.08)}50%{text-shadow:0 0 22px rgba(200,0,0,.65),0 0 2px #ff2a2a}}
+.noteRoom .front{background:radial-gradient(ellipse at 30% 20%,#2a1d1d,#070505 55%),#050303}
+.noteRoom .front::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(120deg,transparent 30%,rgba(255,255,255,.04) 31%,transparent 32%),linear-gradient(60deg,transparent 60%,rgba(255,255,255,.035) 61%,transparent 62%),radial-gradient(circle at 75% 80%,rgba(120,0,0,.25),transparent 25%)}
+#nName,#nCause{color:#8e0a10;font-family:"Nanum Pen Script","East Sea Dokdo",cursive;font-size:24px}
+.doom.scary{color:#ff2a2a;text-shadow:0 0 10px rgba(255,0,0,.6);animation:doomP .8s ease-in-out infinite}
+@keyframes doomP{50%{transform:translateX(-50%) scale(1.06)}}
 .book{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);transition:background .4s,box-shadow .4s;background:#16120f;border-radius:20px;padding:14px;gap:4px;box-shadow:0 24px 50px -24px rgba(0,0,0,.7),inset 0 0 0 2px #2c2520;position:relative}
 .book::before{content:"";position:absolute;inset:7px;border:2px dashed #3a3029;border-radius:16px;pointer-events:none}
 .page{background:#f4ecdc;color:#2a2018;padding:22px 24px;min-height:380px;position:relative;background-image:repeating-linear-gradient(transparent 0 33px,rgba(90,70,50,.18) 33px 34px);background-position:0 18px}
@@ -236,6 +267,12 @@ input[type=range]{width:100%;accent-color:var(--red);min-height:30px}
   </div>
 
   <div class="pane" id="pNote">
+    <div class="noteRoom" id="noteRoom"><div class="candle l"><i></i></div><div class="candle r"><i></i></div>
+    <svg class="reaper" id="reaper" viewBox="0 0 300 420" aria-hidden="true"><defs><radialGradient id="rg" cx="50%" cy="35%" r="60%"><stop offset="0" stop-color="#1a1214"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient></defs>
+      <path d="M150 20c-58 0-92 52-96 120-4 66-30 150-54 280h300c-24-130-50-214-54-280-4-68-38-120-96-120z" fill="url(#rg)"/><path d="M150 52c-36 0-60 34-62 82-1 30 10 52 26 62 10 6 24 9 36 9s26-3 36-9c16-10 27-32 26-62-2-48-26-82-62-82z" fill="#000"/>
+      <ellipse class="eye" cx="128" cy="128" rx="8" ry="4"/><ellipse class="eye" cx="172" cy="128" rx="8" ry="4"/>
+      <path d="M262 60 L268 420" stroke="#120d0d" stroke-width="7"/><path d="M268 64c-70-30-150-10-196 46 60-30 130-36 196-20z" fill="#1c1517"/></svg>
+    <div class="whisper" id="whisper"></div>
     <div class="bookScene closed" id="bookScene">
     <div class="book">
       <div class="page left mOnly">
@@ -270,6 +307,7 @@ input[type=range]{width:100%;accent-color:var(--red);min-height:30px}
           <li>기절한 자의 영혼은 잠깐 천장을 떠돌다가 부활 버튼을 누르면 돌아온다.</li>
         </ol>
       </div>
+    </div>
     </div>
     </div>
     <div class="row" style="justify-content:center"><button class="btn ghost" type="button" id="closeBook" hidden>수첩 덮기</button></div>
@@ -373,7 +411,7 @@ function line(){const st=Math.min(3,Math.max(0,(typeof stageOf==='function')?sta
   else v=draw('s'+st,BEG[st]);
   return v.replace(/\{me\}/g,meName())}
 let sealed=0,sealK=0,sealSay=0,talWho='',talCurse='',talMesh=null,talFly=1,talBaseRot=0,talFrom=null,talTo=null;
-let doomEnd=0,fainted=0,faintK=0,ghost=null,doomT=0,doomName='',doomCause='',entries=[];
+let heartT=0,doomEnd=0,fainted=0,faintK=0,ghost=null,doomT=0,doomName='',doomCause='',entries=[];
 let tool=TOOLS[1],hits=0,painVal=0,begs=0,used={},photo=null,fit=null,skin='#f2c6a6';
 
 let renderer;
@@ -858,6 +896,10 @@ const SFX={
   squeak(t,x=0){const p=rnd(.9,1.25);const o=osc('square',900*p,1500*p,t,.07,.07+x*.04,.004);osc('triangle',1700*p,2300*p,t,.06,.05,.004)},
   balloon(t){const o=osc('sine',rnd(320,420),rnd(700,900),t,.18,.35,.006);osc('triangle',rnd(180,240),rnd(500,650),t,.14,.15,.006);noise(t,.05,.15,'bandpass',1200,2,2400)},
   slash(t){noise(t,.18,.5,'highpass',2000,.7,9000);osc('sine',2400,4200,t,.12,.06,.01)},
+  drone(t){osc('sine',55,52,t,2.8,.22,.6);osc('sine',58.3,55,t,2.8,.16,.6);osc('triangle',110,104,t+.2,2.4,.05,.6)},
+  whisper(t){for(let i=0;i<5;i++){const f=rnd(1800,3600);noise(t+i*.17,.22,.12,'bandpass',f,6,f*rnd(.8,1.2))}},
+  heart(t){osc('sine',62,38,t,.13,.55,.004);osc('sine',58,36,t+.19,.12,.4,.004)},
+  creak(t){osc('sawtooth',rnd(70,90),rnd(120,150),t,.7,.04,.1);noise(t,.7,.08,'bandpass',900,8,500)},
   page(t){noise(t,.45,.35,'bandpass',600,1.2,2400);noise(t+.25,.25,.2,'bandpass',2400,1.5,900);osc('sine',90,60,t+.5,.15,.2,.01)},
   flick(t){for(let i=0;i<4;i++)noise(t+i*.035+Math.random()*.02,.02,.08,'bandpass',rnd(2000,5000),3)}
 };
@@ -1511,7 +1553,8 @@ function loop(){
   faintK+=((fainted?1:0)-faintK)*Math.min(1,dt*(fainted?4:3));
   head.rotation.set(hr.x-faintK*.35,hr.y+Math.sin(t*.8)*.06*(1-faintK)*((mkMode||fkMode||wxMode)?0:1),faintK*.85);
   head.position.x=s>=2&&!fainted&&!reduce?Math.sin(t*55)*(s===3?.018:.01):faintK*.12;head.position.y=.15-faintK*.2;
-  if(doomT>0){doomT=(doomEnd-performance.now())/1000;$('doom').textContent=`${doomName} 기절까지 ${Math.ceil(doomT)}초`;if(doomT<=0)faint()}
+  if(doomT>0){heartT-=dt;if(heartT<=0){heartT=.35+Math.max(0,doomT)/10*.75;sound('heart');buzz(25)}if(Math.random()<.012)flick=.25;
+    doomT=(doomEnd-performance.now())/1000;$('doom').textContent=`${doomName} 기절까지 ${Math.ceil(doomT)}초`;if(doomT<=0)faint()}
   sealK+=((sealed?1:0)-sealK)*Math.min(1,dt*5);
   if(sealK>.01){const hop=Math.abs(Math.sin(t*4.2))*.12*sealK;body.position.y=hop;head.position.y+=hop;head.rotation.z+=Math.sin(t*4.2)*.04*sealK;
     sealSay-=dt;if(sealed&&sealSay<=0&&!fainted){sealSay=3.2;say(`${talWho} 너 ${talCurse}`)}}else body.position.y=0;
@@ -1586,7 +1629,7 @@ function makeGhost(){const g=new THREE.Group();
   const mo=new THREE.Mesh(new THREE.TorusGeometry(.05,.015,8,20),em);mo.position.set(0,-.08,.28);g.add(mo);
   const halo=new THREE.Mesh(new THREE.TorusGeometry(.2,.03,12,40),new THREE.MeshStandardMaterial({color:L('#ffd23a'),emissive:L('#ffb000'),emissiveIntensity:.6,roughness:.3,transparent:true,opacity:0}));
   halo.rotation.x=Math.PI/2;halo.position.y=.48;g.add(halo);g.userData.t=0;return g}
-function faint(){doomT=0;$('doom').hidden=true;fainted=1;drawBase();sound('hammer');
+function faint(){doomT=0;$('doom').hidden=true;$('doom').classList.remove('scary');flick=1.1;setTimeout(()=>{sound('drone');sound('whisper')},150);fainted=1;drawBase();sound('hammer');
   if(!ghost){ghost=makeGhost();scene.add(ghost)}ghost.userData.t=0;
   say(pick(['으아아… ','꼴깍…','흐…헉','이렇게… 가는 건가…'])+(doomCause?` (${doomCause})`:''));
   const e=entries.find(x=>x.state==='pending');if(e){e.state='dead';renderEntries()}}
@@ -1640,11 +1683,13 @@ function renderEntries(){const box=$('entries');
 $('noteForm').addEventListener('submit',e=>{e.preventDefault();const n=$('nName').value.trim();if(!n){$('nName').focus();return}
   if(fainted)revive();entries.forEach(x=>{if(x.state==='pending')x.state='cancel'});
   doomName=n;doomCause=$('nCause').value.trim()||'그냥 갑자기';entries.unshift({name:n,cause:doomCause,state:'pending',fresh:true});entries=entries.slice(0,8);renderEntries();
-  doomT=10;doomEnd=performance.now()+10000;$('doom').hidden=false;$('nName').value='';$('nCause').value='';
+  doomT=10;doomEnd=performance.now()+10000;$('doom').hidden=false;$('doom').classList.add('scary');$('nName').value='';$('nCause').value='';sound('drone');whisperTxt(n+'… 접수했다',2000);buzz([30,80,30,80,120]);heartT=0;
   stage.scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'});say('…방금 누가 내 이름 적었어?')});
 $('revive').addEventListener('click',revive);
-function openBook(){const sc=$('bookScene');if(!sc.classList.contains('closed'))return;sc.classList.remove('closed');sound('page');buzz(15);$('closeBook').hidden=false;setTimeout(()=>$('nName').focus({preventScroll:true}),900)}
-function closeBook(){$('bookScene').classList.add('closed');sound('page');$('closeBook').hidden=true}
+function whisperTxt(t,ms=2600){const w=$('whisper');w.textContent=t;w.classList.add('on');sound('whisper');clearTimeout(w._t);w._t=setTimeout(()=>w.classList.remove('on'),ms)}
+function openBook(){const sc=$('bookScene');if(!sc.classList.contains('closed'))return;sc.classList.remove('closed');sound('page');sound('creak');setTimeout(()=>sound('drone'),300);buzz([20,60,20]);
+  $('reaper').classList.add('show');setTimeout(()=>whisperTxt(pick(['이름을… 적어라…','누구를 데려갈까…','기다리고 있었다…'])),1100);$('closeBook').hidden=false;setTimeout(()=>$('nName').focus({preventScroll:true}),900)}
+function closeBook(){$('bookScene').classList.add('closed');sound('page');$('closeBook').hidden=true;$('reaper').classList.remove('show')}
 $('cover').addEventListener('click',openBook);$('cover').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openBook()}});
 $('closeBook').addEventListener('click',closeBook);
 // --- 얼굴 입히기 서랍
