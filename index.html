@@ -919,6 +919,7 @@ const SFX={
   wax(t){noise(t,.14,.22,'lowpass',700,1,250);osc('sine',220,140,t,.12,.12)},
   rip(t){noise(t,.32,.6,'bandpass',500,1.2,6000);noise(t+.02,.25,.35,'highpass',2500,1,7000);osc('sawtooth',900,300,t+.05,.18,.08)},
   splash(t){noise(t,.12,.25,'bandpass',rnd(900,1400),.8,400)},
+  rubh(t){noise(t,.09,.09,'bandpass',rnd(2200,3200),1.6)},
   squeak(t,x=0){const p=rnd(.9,1.25);const o=osc('square',900*p,1500*p,t,.07,.07+x*.04,.004);osc('triangle',1700*p,2300*p,t,.06,.05,.004)},
   balloon(t){const o=osc('sine',rnd(320,420),rnd(700,900),t,.18,.35,.006);osc('triangle',rnd(180,240),rnd(500,650),t,.14,.15,.006);noise(t,.05,.15,'bandpass',1200,2,2400)},
   slash(t){noise(t,.18,.5,'highpass',2000,.7,9000);osc('sine',2400,4200,t,.12,.06,.01)},
@@ -984,7 +985,12 @@ function registerHit(power,soft){const now=performance.now();if(rig&&!soft)flinc
   buzz(power>=4?[80,40,160]:power>=2.5?[50,30,70]:Math.min(60,14*power));if(combo>0&&combo%10===0)setTimeout(()=>buzz([30,40,30,40,30]),120)
   const cb=$('combo');if(false){cb.textContent=`${combo} 콤보!`+(combo>=30?' 미쳤다':combo>=20?' 무아지경':combo>=10?' 불붙었다':'');cb.hidden=false;cb.classList.remove('pop');void cb.offsetWidth;cb.classList.add('pop')}
   if(myStress<=0&&!cleared){cleared=true;confetti(80);setTimeout(()=>say('…졌다. 오늘은 네가 이겼어'),300);}
-  const s=stageOf();if(s>=2)begs++;if(s!==lastStage&&!photo){lastStage=s;drawBase()}else lastStage=s;update()}
+  const s=stageOf();if(s>=2)begs++;if(s!==lastStage&&!photo){lastStage=s;drawBase()}else lastStage=s;update();
+  if(!soft&&!gest.type&&gest.cool<=0){const headT=['hammer','flick','slipper','swatter'].includes(tool.id);
+    if(s>=3&&Math.random()<.22)gestStart('kneel',3.6);
+    else if(headT&&Math.random()<.35)gestStart('head',1.7);
+    else if(s>=2&&Math.random()<.3)gestStart('rub',2.6);
+    else if(s>=1&&Math.random()<.12)gestStart('rub',2.2)}}
 function headTop(){return head.position.y+skull.scale.y*1.06}
 function dropWeight(){if(weight)return;weight={g:makeWeight(),t:0,hit:false};weight.g.traverse(o=>{if(o.isMesh)o.castShadow=true});weight.g.position.set(0,4.5,0);scene.add(weight.g);say('…위에 뭐야?')}
 cv.addEventListener('click',e=>{
@@ -1270,7 +1276,7 @@ function stepSlap(dt){const st=models.slap;if(!st)return;if(tool.id!=='slap'){st
     for(let i=0;i<6;i++){const m=new THREE.Mesh(dropGeo,dropMat);m.scale.setScalar(rnd(.3,.6));m.position.copy(head.localToWorld(V(-s_*.15,-.35,.95)));scene.add(m);fxs.push({m,v:V(-s_*rnd(1.5,3),rnd(.5,1.8),rnd(0,.8)),life:.6,kind:'spark'})}
     for(let i=0;i<5;i++){const c=['#fff4a8','#ffd23a','#ffffff'][i%3];puff(head.localToWorld(V(rnd(-.6,.6),.95,rnd(-.2,.3))),V(rnd(-.2,.2),rnd(.2,.4),0),c,.05,.9)}
     setTimeout(()=>drop(tearU(-s_),tearV(),tearV()-.18,1),250);
-    say(draw('t_slap',TOOL_LINES.slap));lastSayAt=performance.now();idleSaid=false}
+    say(draw('t_slap',TOOL_LINES.slap));lastSayAt=performance.now();idleSaid=false;setTimeout(()=>{gest.cool=0;gest.type=null;gestStart('cheek',1.8,s_)},120)}
   if(t>.5)slp=null}
 // --- 효자손 (손바닥 때리기)
 function mkArm(side){const root=new THREE.Group();const sk=new THREE.MeshStandardMaterial({color:L('#f0c2a0'),roughness:.55});
@@ -1284,9 +1290,9 @@ const arms={'-1':mkArm(-1),'1':mkArm(1)};
 let hyMode=false,hyK=0,hy={swing:-1,miss:false,red:{'-1':0,'1':0},dip:{'-1':0,'1':0},dipV:{'-1':0,'1':0},side:1,cnt:0,pull:{'-1':0,'1':0},show:0,tgt:null,jig:0,jigV:0};
 const shoulderOf=k=>V(k*.82,-1.12,.12);
 function wristOf(k,out){const S=shoulderOf(k);if(!out)return S.clone().add(V(k*.12,-.95,.25));return V(k*.42,-.82-hy.dip[k]*.12-hy.pull[k]*.35,1.6-hy.pull[k]*.6)}
-function poseArm(k,w,dt){const A=arms[k],S=shoulderOf(k);A.visible=hyK>.02;A.position.copy(S);A.userData.w=A.userData.w?A.userData.w.lerp(w,Math.min(1,dt*10)):w.clone();A.lookAt(body.localToWorld(A.userData.w.clone()));
+function poseArm(k,w,dt){const A=arms[k],S=shoulderOf(k);A.visible=hyK>.02||gK>.06;A.position.copy(S);A.userData.w=A.userData.w?A.userData.w.lerp(w,Math.min(1,dt*10)):w.clone();A.lookAt(body.localToWorld(A.userData.w.clone()));
   const Lh=A.userData.w.distanceTo(S),u=A.userData;u.sleeve.scale.set(1,Lh*.55,1);u.sleeve.position.z=Lh*.275;u.fore.scale.set(1,Lh*.5,1);u.fore.position.z=Lh*.72;u.hand.position.z=Lh*.95;
-  const tr=Math.sin(performance.now()/1000*23)*.012*(1+hy.red[k]*2);u.hand.rotation.set(tr,0,tr*.5);u.sk.color.copy(L('#f0c2a0')).lerp(L('#ff5a5a'),Math.min(.75,hy.red[k]))}
+  const tr=Math.sin(performance.now()/1000*23)*.012*(1+hy.red[k]*2);u.hand.rotation.set(tr+(u.rx||0)*(hyMode?0:gK),(u.ry||0)*(hyMode?0:gK),tr*.5+(u.rz||0)*(hyMode?0:gK));u.sk.color.copy(L('#f0c2a0')).lerp(L('#ff5a5a'),Math.min(.75,hy.red[k]))}
 function palmWorld(k=hy.side){const u=arms[k].userData;return u.pl.getWorldPosition(V(0,0,0))}
 function enterHyoja(){if(hyMode)return;hyMode=true;hy.show=0;say(draw('hy0',['…손 내밀라고? 왜?','손바닥 맞는 거야?! 초등학생도 아니고!','살살… 살살 해 주세요…']))}
 function exitHyoja(){hyMode=false;hy.swing=-1}
@@ -1298,10 +1304,28 @@ XH.hyoja={down(e){if(fainted||!hyMode||hy.swing>=0)return false;setNdc(e);
     else if(hitH)hy.tgt={kind:'head',p:hitH.point.clone(),uv:hitH.uv.clone()};
     else if(hitB)hy.tgt={kind:'body',p:hitB.point.clone()};else hy.tgt={kind:'palm'};
     hy.swing=0;hy.miss=hy.tgt.kind==='palm'&&hy.red[hy.side]>.15&&Math.random()<.22;hy.tgt.k=hy.side;return false},move(){},up(){}};
+// --- 몸 리액션 (빌기, 머리 부여잡기, 무릎 꿇기, 볼 감싸기)
+let gest={type:null,t:0,dur:0,side:1,cool:0},gK=0,kneelK=0;
+function gestStart(type,dur,side){if(hyMode||fainted||noseMode||wxMode||mkMode||gest.type||gest.cool>0)return false;gest={type,t:0,dur,side:side||1,cool:0};
+  if(type==='rub')say(draw('g_rub',['싹싹 빌게요… 한 번만 봐주세요ㅠㅠ','잘못했어요 잘못했어요','제발요… 손이 발이 되도록 빌게요','두 손 모아 빕니다…']));
+  if(type==='kneel')say(draw('g_kneel',['무릎 꿇을게요… 제발…','이렇게 무릎까지 꿇었잖아요ㅠㅠ','큰절 올립니다… 용서해 주세요','바닥이 차가워도 괜찮아요… 용서만 해 주세요']));
+  if(type==='head')say(draw('g_head',['아악 머리야!!','골이 울려…','머리 깨질 것 같아ㅠㅠ','별이 보여…']));
+  return true}
+function stepGest(dt,t){if(gest.cool>0)gest.cool-=dt;const on=gest.type&&gest.t<gest.dur;if(gest.type){gest.t+=dt;if(gest.t>=gest.dur+.4){gest={type:null,t:0,dur:0,side:1,cool:2.2}}}
+  gK+=((on?1:0)-gK)*Math.min(1,dt*(on?7:4));kneelK+=((on&&gest.type==='kneel'?1:0)-kneelK)*Math.min(1,dt*3);
+  if(on&&(gest.type==='rub'||gest.type==='kneel')){gest.snd=(gest.snd||0)-dt;if(gest.snd<=0){gest.snd=.16;sound('rubh')}}
+  if(on&&gest.type==='head'){hr.y+=Math.sin(t*9)*.004}
+  [-1,1].forEach(k=>{const u=arms[k].userData,ty=gest.type;
+    if(ty==='rub'||ty==='kneel'){u.rx=-1.25;u.ry=0;u.rz=k*1.45}else if(ty==='head'){u.rx=-1.5;u.ry=0;u.rz=k*1.55}else if(ty==='cheek'&&k===gest.side){u.rx=-1.3;u.ry=0;u.rz=k*1.4}else{u.rx=0;u.ry=0;u.rz=0}})}
+function gestWrist(k,t){const S=shoulderOf(k),hang=S.clone().add(V(k*.12,-.95,.25));if(!gest.type&&gK<.06)return hang;let w;const ty=gest.type;
+  if(ty==='rub'||ty==='kneel')w=V(k*.085+Math.sin(t*15)*.03*k,-.8+Math.sin(t*15+(k>0?0:Math.PI))*.07-(ty==='kneel'?.05:0),1.1);
+  else if(ty==='head')w=V(k*1.0,-.05+Math.sin(t*9+k)*.03,.28);
+  else if(ty==='cheek')w=k===gest.side?V(k*.6,-.36,1.02):hang;
+  else w=hang;return hang.lerp(w,Math.min(1,gK))}
 function stepHyoja(dt,t){hyK+=((hyMode?1:0)-hyK)*Math.min(1,dt*3);
   [-1,1].forEach(k=>{const on=hy.miss&&hy.swing>=0&&hy.swing<.5&&hy.side===k?1:0;hy.pull[k]+=(on-hy.pull[k])*Math.min(1,dt*(on?30:6));hy.dipV[k]+=(-160*hy.dip[k]-12*hy.dipV[k])*dt;hy.dip[k]+=hy.dipV[k]*dt});hy.jigV+=(-220*hy.jig-9*hy.jigV)*dt;hy.jig+=hy.jigV*dt;
   shirt.scale.set(1.3*(1+hy.jig*.06),.62*(1-hy.jig*.08),.8*(1+hy.jig*.04));
-  [-1,1].forEach(k=>{if(hy.red[k]>0)hy.red[k]=Math.max(0,hy.red[k]-dt*.025);poseArm(k,wristOf(k,hyMode&&hyK>.5),dt)});
+  stepGest(dt,t);[-1,1].forEach(k=>{if(hy.red[k]>0)hy.red[k]=Math.max(0,hy.red[k]-dt*.025);poseArm(k,hyMode?wristOf(k,hyK>.5):gestWrist(k,t),dt)});
   if(!hyMode)return;
   if(tool.id==='hyoja'&&!fainted)waxFear=Math.max(waxFear,.2);
   const st=toolObj;let a;if(hy.swing<0)a=0;else{hy.swing+=dt;const k=hy.swing;a=k<.12?-k/.12*.2:k<.22?-.2+(k-.12)/.1*1.2:1-Math.min(1,(k-.22)/.38);
@@ -1613,6 +1637,7 @@ function loop(){
   sealK+=((sealed?1:0)-sealK)*Math.min(1,dt*5);
   if(sealK>.01){const hop=Math.abs(Math.sin(t*4.2))*.12*sealK;body.position.y=hop;head.position.y+=hop;head.rotation.z+=Math.sin(t*4.2)*.04*sealK;
     sealSay-=dt;if(sealed&&sealSay<=0&&!fainted){sealSay=3.2;say(`${talWho} 너 ${talCurse}`)}}else body.position.y=0;
+  if(kneelK>.005){body.position.y-=.6*kneelK;head.position.y-=.6*kneelK;head.rotation.x+=.33*kneelK}
   if(talFly<1&&talMesh){talFly=Math.min(1,talFly+dt*2.5);const e=1-(1-talFly)**3;talMesh.position.lerpVectors(talFrom,talTo,e);talMesh.scale.setScalar(.6+.4*e)}
   if(talMesh&&talFly>=1)talMesh.rotation.z=talBaseRot+Math.sin(t*6)*.04;
   if(ghost){ghost.userData.t+=dt;const gt=ghost.userData.t;ghost.position.set(1.15+Math.sin(gt*1.6)*.12,.5+Math.min(1,gt*.6)*.45+Math.sin(gt*3)*.05,.4);ghost.rotation.z=Math.sin(gt*2)*.15;
