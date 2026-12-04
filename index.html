@@ -286,11 +286,11 @@ const TOOLS=[
  {id:'slipper',name:'슬리퍼',col:'#3fc1b0',pain:1,sfx:['찰싹!','짝!','철썩!']},
  {id:'hammer',name:'뿅망치',col:'#ff4b3e',pain:1,sfx:['뿅!','뾱!','뿅뿅!']},
  {id:'tweezers',name:'핀셋',col:'#c9d1da',pain:1.5,sfx:['꼬집!','쪽!','꾹!']},
- {id:'water',name:'똥물',col:'#8a5a2b',pain:1,sfx:[]},
- {id:'wax',name:'눈썹 왁싱',col:'#f48fb1',pain:2,sfx:[]},
  {id:'press',name:'꾹 찌부',col:'#ffffff',pain:2,sfx:['뿌잉!','뽀잉!','띠요옹!']},
  {id:'flick',name:'딱밤',col:'#f2c6a6',pain:1.5,sfx:[]},
  {id:'swatter',name:'파리채',col:'#e85a8a',pain:1.2,sfx:[]},
+ {id:'water',name:'똥물',col:'#8a5a2b',pain:1,sfx:[]},
+ {id:'wax',name:'눈썹 왁싱',col:'#f48fb1',pain:2,sfx:[]},
  {id:'marker',name:'매직펜',col:'#1b1b1b',pain:.6,sfx:[]},
  {id:'feather',name:'간지럼',col:'#f4efe4',pain:.5,sfx:[]},
  {id:'egg',name:'계란',col:'#fff6e0',pain:1.5,sfx:[]},
@@ -712,7 +712,7 @@ const models={};TOOLS.forEach(t=>models[t.id]=build(t.id));
 let toolObj=models[tool.id];
 
 // dock
-const LOCKED=new Set(['flick','swatter','marker','feather','egg','clipper','shock','wasabi','pimple']);let unlocked=new Set();try{unlocked=new Set(JSON.parse(sessionStorage.getItem('unl')||'[]'))}catch(e){}
+const LOCKED=new Set(['water','wax','marker','feather','egg','clipper','shock','wasabi','pimple']);let unlocked=new Set();try{unlocked=new Set(JSON.parse(sessionStorage.getItem('unl')||'[]'))}catch(e){}
 function renderDock(){$('dock').innerHTML=TOOLS.map(t=>{const lk=LOCKED.has(t.id)&&!unlocked.has(t.id);return `<button data-t="${t.id}" aria-pressed="${t===tool}"${lk?' data-lock="1"':''}><i style="background:${t.col}"></i>${t.name}${lk?'<em>광고</em>':''}</button>`}).join('')}
 renderDock();
 // Rewarded-ad hook: replace window.showRewardedAd with your ad SDK later (call onReward() when the ad finishes)
