@@ -177,8 +177,8 @@ input[type=range]{width:100%;accent-color:var(--red);min-height:30px}
 .bookScene{position:relative;perspective:2200px;max-width:920px;margin:28px auto 10px;transition:transform 1s cubic-bezier(.6,.05,.25,1)}
 .bookScene.closed{transform:translateX(-25%) rotate(-3deg)}
 .bookScene.closed .book{background:transparent;box-shadow:none}.bookScene.closed .book::before{opacity:0}
-.mOnly{display:none}.slot{min-height:470px}
-.back .rules{font-size:23px;line-height:31px}
+.mOnly{display:none}.slot{min-height:540px}
+.back .rules{font-size:19px;line-height:24px}.back .rules li{margin-bottom:4px}
 .cover{position:absolute;top:0;bottom:0;left:50%;width:50%;transform-origin:left center;transform-style:preserve-3d;transition:transform 1.15s cubic-bezier(.6,.05,.25,1);cursor:pointer;z-index:2}
 .cover:focus-visible{outline:3px solid #b3121b;outline-offset:4px}
 .bookScene:not(.closed) .cover{transform:rotateY(-180deg);cursor:default}
@@ -193,7 +193,7 @@ input[type=range]{width:100%;accent-color:var(--red);min-height:30px}
 @keyframes hint{50%{opacity:.35}}
 .back{transform:rotateY(180deg);border-radius:10px 2px 2px 10px;box-shadow:inset -14px 0 18px -12px rgba(0,0,0,.35);overflow:hidden}
 .bookScene.closed .page.right{visibility:hidden}
-.rules{margin:0;padding-left:1.2em;font:400 25px/34px "Nanum Pen Script",cursive}
+.rules{margin:0;padding-left:1.2em;font:400 23px/31px "Nanum Pen Script",cursive}.rules li{margin-bottom:6px}.rules b{color:#9c0f16;font-weight:400;margin-right:6px;font-family:"East Sea Dokdo","Nanum Pen Script",cursive;font-size:1.12em}
 .page label{color:#6b5a48;font-size:13px;margin:6px 0 0}
 .page input{font:400 28px "Nanum Pen Script",cursive;width:100%;min-height:44px;border:0;border-bottom:2px solid #1b1714;background:transparent;color:#1b1714;padding:2px 4px;border-radius:0}
 .page input::placeholder{color:rgba(42,32,24,.35)}
@@ -283,11 +283,12 @@ input[type=range]{width:100%;accent-color:var(--red);min-height:30px}
       <div class="page left mOnly">
         <div class="bookTitle">사용법</div>
         <ol class="rules">
-          <li>여기에 이름이 적힌 자는 저주를 받는다. (언젠간)</li>
-          <li>일단은 10초 뒤에 기절부터 한다.</li>
-          <li>사인을 안 적으면 "그냥 갑자기" 기절한다.</li>
-          <li>같은 이름을 여러 번 적어도 된다. 적을 때마다 속이 조금씩 시원해진다.</li>
-          <li>기절한 자의 영혼은 잠깐 천장을 떠돌다가 부활 버튼을 누르면 돌아온다.</li>
+          <li><b>얼굴과 이름</b> 꼭 그 사람 얼굴을 떠올리면서 이름을 적는다. 얼굴이 안 떠오르면 동명이인이 그날 밤 악몽만 살짝 꾼다.</li>
+          <li><b>10초의 법칙</b> 이름을 적고 10초가 지나면 털썩 기절한다. 사인을 안 적으면 "그냥 갑자기" 기절한다.</li>
+          <li><b>사인은 자유</b> "회의 중에 방귀" "엘리베이터 문에 끼임" 무엇이든 적으면 내 상상 속에서 그대로 이루어진다.</li>
+          <li><b>필기구 무관</b> 볼펜, 립스틱, 떡볶이 국물로 써도 된다. 영수증 뒷면에 적어도 효과(내 기분)는 같다.</li>
+          <li><b>여러 번 OK</b> 같은 이름을 몇 번 적어도 된다. 적을 때마다 속이 1%씩 시원해진다.</li>
+          <li><b>부활</b> 기절한 자의 영혼은 천장을 둥둥 떠돌다가 부활 버튼을 누르면 "…뭐야 나 왜 누워있어?" 하고 돌아온다.</li>
         </ol>
       </div>
       <div class="slot"></div>
@@ -305,11 +306,12 @@ input[type=range]{width:100%;accent-color:var(--red);min-height:30px}
       <div class="face back page">
         <div class="bookTitle">사용법</div>
         <ol class="rules">
-          <li>여기에 이름이 적힌 자는 저주를 받는다. (언젠간)</li>
-          <li>일단은 10초 뒤에 기절부터 한다.</li>
-          <li>사인을 안 적으면 "그냥 갑자기" 기절한다.</li>
-          <li>같은 이름을 여러 번 적어도 된다. 적을 때마다 속이 조금씩 시원해진다.</li>
-          <li>기절한 자의 영혼은 잠깐 천장을 떠돌다가 부활 버튼을 누르면 돌아온다.</li>
+          <li><b>얼굴과 이름</b> 꼭 그 사람 얼굴을 떠올리면서 이름을 적는다. 얼굴이 안 떠오르면 동명이인이 그날 밤 악몽만 살짝 꾼다.</li>
+          <li><b>10초의 법칙</b> 이름을 적고 10초가 지나면 털썩 기절한다. 사인을 안 적으면 "그냥 갑자기" 기절한다.</li>
+          <li><b>사인은 자유</b> "회의 중에 방귀" "엘리베이터 문에 끼임" 무엇이든 적으면 내 상상 속에서 그대로 이루어진다.</li>
+          <li><b>필기구 무관</b> 볼펜, 립스틱, 떡볶이 국물로 써도 된다. 영수증 뒷면에 적어도 효과(내 기분)는 같다.</li>
+          <li><b>여러 번 OK</b> 같은 이름을 몇 번 적어도 된다. 적을 때마다 속이 1%씩 시원해진다.</li>
+          <li><b>부활</b> 기절한 자의 영혼은 천장을 둥둥 떠돌다가 부활 버튼을 누르면 "…뭐야 나 왜 누워있어?" 하고 돌아온다.</li>
         </ol>
       </div>
     </div>
