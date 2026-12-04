@@ -99,6 +99,7 @@ input[type=range]{width:100%;accent-color:var(--red);min-height:30px}
 .btn{font:600 16px "Noto Sans KR",sans-serif;min-height:46px;padding:0 18px;border-radius:13px;border:0;background:var(--red);color:#fff;cursor:pointer}
 .btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--line)}
 .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+.seg.rel button{min-height:38px;padding:0 11px;font-size:14px}
 .seg{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.seg button{font:600 15px "Noto Sans KR",sans-serif;min-height:44px;padding:0 14px;border-radius:12px;border:2px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}.seg button[aria-pressed=true]{border-color:var(--red);color:var(--red)}.seg input{width:52px;height:44px;padding:2px;border:2px solid var(--line);border-radius:12px;background:transparent}
 .note{font-size:13px;color:var(--soft);margin:8px 0 0}
 .privacy{margin:10px 0 0;padding:9px 12px;border-radius:10px;background:rgba(110,224,106,.1);border:1px solid rgba(110,224,106,.35);color:#bfeebc;font-size:13px;font-weight:600;line-height:1.45}
@@ -196,6 +197,7 @@ input[type=range]{width:100%;accent-color:var(--red);min-height:30px}
       <label class="file" for="file">사진 고르기<input type="file" id="file" accept="image/*"></label>
       <p class="privacy">🔒 사진은 내 폰(브라우저) 안에서만 처리돼요. 서버로 안 가고 저장도 안 돼요.</p>
       <p class="note" id="status">정면 사진일수록 잘 맞아. 눈, 코, 입, 턱선을 찾아서 얼굴만 오려 붙여.</p>
+      <label>이 사람은 나의</label><div class="seg rel" id="relSeg"><button data-r="boss" aria-pressed="false">직장 상사</button><button data-r="cowork" aria-pressed="false">직장 동료</button><button data-r="friend" aria-pressed="false">친구</button><button data-r="lover" aria-pressed="false">애인</button><button data-r="ex" aria-pressed="false">전 애인</button><button data-r="spouse" aria-pressed="false">배우자</button><button data-r="family" aria-pressed="false">가족</button><button data-r="acq" aria-pressed="false">그냥 아는 사람</button></div>
       <label for="meName">나를 뭐라고 부르게 할까</label><input class="txt" id="meName" maxlength="8" placeholder="대장님">
       <label for="zoom">얼굴 크기</label><input type="range" id="zoom" min="70" max="140" value="100">
       <label for="posY">위아래 미세조정</label><input type="range" id="posY" min="-80" max="80" value="0">
@@ -329,11 +331,21 @@ const TOOL_LINES={
 };
 const COMBO_LINES=['숨… 숨 쉴 틈을…','손이 안 보여!','연타 무슨 일이야','이거 리듬게임이야?','콤보 세지 마세요ㅠ','잠깐만 정신이 없어','어디서 맞는지도 모르겠어'];
 const IDLE=[['…끝났나?','휴, 살았다','이제 화 풀렸어?','다음엔 말로 하자?','…방금 그거 꿈이지?'],['흑… 아직 화나 있어?','저 아직 반성 중이에요…','혹 너무 아파…','다시는… 안 그럴게요…','{me}… 기분 좀 풀렸어요?','조용하니까 더 무서워…']];
+const REL={boss:['직장 상사',['부장님한테 이래도 돼?! 인사고과 기대해!','회의 때 내가 뭘 잘못했는데…','야근 다신 안 시킬게!!','다음 주 휴가 결재해 줄게, 그만!','보고서 한 번에 통과시켜 줄게ㅠㅠ','꼰대 짓 안 할게요… 진짜로…','"이거 오늘까지 가능하지?" 다신 안 할게!']],
+ cowork:['직장 동료',['내일 사무실에서 어떻게 보려고 그래!','탕비실 커피 내가 살게ㅠ','내 일 떠넘긴 거 사과할게…','점심 메뉴 맨날 내 맘대로 해서 미안해','회식 때 두고 보자…','메신저 읽씹 안 할게!!','공 가로챈 거 아니라고!!']],
+ friend:['친구',['우리 몇 년 친구인데!!','밥 한 번 살게 진짜로!','단톡방에서 읽씹해서 미안해…','빌린 돈 갚을게!! 다음 달에!','야 우리 우정 이거밖에 안 돼?','올해는 생일 꼭 챙길게!','약속 늦은 거 사과할게ㅠㅠ']],
+ lover:['애인',['자기야 왜 그래ㅠㅠ','연락 늦게 한 거 미안해…','기념일 안 까먹을게!!','사랑한다며!! 이게 사랑이야?','다음 데이트 내가 다 낼게ㅠ','카톡 1 안 사라진 거 일부러 아니야!','"뭐 먹을래?" "아무거나" 안 할게!!']],
+ ex:['전 애인',['헤어졌으면 됐지 왜 때려!!','그때 내가 잘못했어… 알았다고!','선물 돌려줄게 그만!','추억은 추억으로 남기자 응?','아직도 내 생각 하는구나…?','새벽에 "자니?" 안 보낼게!!']],
+ spouse:['배우자',['여보 잘못했어!!','설거지 내가 할게 평생!','양말 뒤집어 벗은 거 미안해…','용돈 올려줄게ㅠㅠ','오늘 저녁 내가 차릴게!','리모컨 양보할게!!','분리수거 내가 할게 매일!']],
+ family:['가족',['피는 물보다 진하다며!!','명절에 두고 보자…','엄마한테 이를 거야!!','어릴 때 네 과자 먹은 거 미안해!','가족끼리 이러는 거 아니야ㅠ','방 청소 내가 할게!!']],
+ acq:['그냥 아는 사람',['우리 그렇게 친한 사이 아니잖아!','나 너 잘 모르는데?!','처음 보는 사이에 이건 좀…','명함이라도 주고 때려!','내가 뭘 했다고!!']]};
+let rel='';
 const bags={};
-function draw(key,arr){let b=bags[key];if(!b||!b.length){b=bags[key]=arr.slice().sort(()=>Math.random()-.5);if(b.length>1&&b[b.length-1]===bags[key+'_last'])b.unshift(b.pop())}const v=b.pop();bags[key+'_last']=v;return v}
+function draw(key,arr){if(rel&&key.startsWith('t_')&&Math.random()<.2)key='rel_'+rel,arr=REL[rel][1];let b=bags[key];if(!b||!b.length){b=bags[key]=arr.slice().sort(()=>Math.random()-.5);if(b.length>1&&b[b.length-1]===bags[key+'_last'])b.unshift(b.pop())}const v=b.pop();bags[key+'_last']=v;return v}
 const meName=()=>{const el=document.getElementById('meName');return (el&&el.value.trim())||'대장님'};
 function line(){const st=Math.min(3,Math.max(0,(typeof stageOf==='function')?stageOf():0));let v;
   if((window._combo||0)>=5&&Math.random()<.3)v=draw('combo',COMBO_LINES);
+  else if(rel&&Math.random()<.3)v=draw('rel_'+rel,REL[rel][1]);
   else if(TOOL_LINES[tool.id]&&Math.random()<.35)v=draw('t_'+tool.id,TOOL_LINES[tool.id]);
   else v=draw('s'+st,BEG[st]);
   return v.replace(/\{me\}/g,meName())}
@@ -1394,7 +1406,7 @@ cv.addEventListener('pointerup',endDrag);cv.addEventListener('pointercancel',end
 function update(){
   $('painBar').style.width=Math.min(100,painVal/20*100)+'%';$('myBar').style.width=myStress+'%';$('myTxt').textContent=Math.round(myStress)+'%';$('hitN').textContent=hits;$('begN').textContent=begs+'번 빎';
   const fav=Object.entries(used).sort((a,b)=>b[1]-a[1])[0],fn=fav?TOOLS.find(t=>t.id===fav[0]).name:'';
-  $('shareTitle').textContent=hits?`오늘 ${hits}대 응징, 스트레스 ${Math.round(100-myStress)}% 날림`:'아직 시작 전';
+  $('shareTitle').textContent=hits?`오늘 ${rel?REL[rel][0]+'한테 ':''}${hits}대 응징, 스트레스 ${Math.round(100-myStress)}% 날림`:'아직 시작 전';
   $('shareSub').textContent=hits?`최애 도구는 ${fn}, 상대는 ${begs}번 빌었다`:'얼굴 하나 골라서 시작해봐';
 }
 function reset(){shaves.length=0;hy.red={'-1':0,'1':0};hy.cnt=0;[-1,1].forEach(k=>arms[k].userData.stripes.splice(0).forEach(rmObj));waxResetAll();fxReset();myStress=100;cleared=false;combo=0;sqTarget=0;if(weight){scene.remove(weight.g);weight=null}if(talMesh){skull.remove(talMesh);talMesh=null}sealed=0;if(fainted||doomT>0){fainted=0;doomT=0;$('doom').hidden=true;if(ghost){scene.remove(ghost);ghost=null}}hits=0;painVal=0;begs=0;used={};lastStage=0;off.fill(0);Dv.set(0,0,0);Dvel.set(0,0,0);Dtarget.set(0,0,0);applyDeform();if(noseMode){exitNose();if(tool.id==='tweezers')enterNose()}
@@ -1456,6 +1468,8 @@ $('file').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;c
     if(fit){hairColor=fit.hair;$('hairCol').value=fit.hair}
     $('zoom').value=100;$('posY').value=0;try{reset()}finally{setTimeout(()=>{FL.hidden=true},150)}};
   im.src=url});
+$('relSeg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;rel=rel===b.dataset.r?'':b.dataset.r;
+  document.querySelectorAll('#relSeg button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.r===rel));if(rel)say(draw('rel_'+rel,REL[rel][1]).replace(/\{me\}/g,meName()));update()});
 $('hairSeg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;hairStyle=b.dataset.h;
   document.querySelectorAll('#hairSeg button').forEach(x=>x.setAttribute('aria-pressed',x===b));drawHair()});
 $('hairCol').addEventListener('input',e=>{hairColor=e.target.value;drawHair()});
