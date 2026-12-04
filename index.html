@@ -377,7 +377,7 @@ const W=2048,H=1024;
 const mkC=()=>{const c=document.createElement('canvas');c.width=W;c.height=H;return c};
 const base=mkC(),marks=mkC(),tex=mkC(),ink=mkC();const ix=ink.getContext('2d');
 const bx=base.getContext('2d'),mx=marks.getContext('2d'),tx=tex.getContext('2d');
-const texture=new THREE.CanvasTexture(tex);texture.encoding=THREE.sRGBEncoding;texture.anisotropy=renderer.capabilities.getMaxAnisotropy();
+const texture=new THREE.CanvasTexture(tex);texture.encoding=THREE.sRGBEncoding;texture.generateMipmaps=false;texture.minFilter=THREE.LinearFilter;texture.anisotropy=renderer.capabilities.getMaxAnisotropy();
 
 // body
 const skinMat=M(skin,{roughness:.62});
@@ -555,12 +555,13 @@ function drawBase(){
     const toT=p=>{const x=p.x-fit.mid.x,y=p.y-fit.mid.y;return {x:cx+sc*(x*ca-y*sa),y:oy+sc*(x*sa+y*ca)}};
     const tp=fit.poly.map(toT),cen={x:tp.reduce((a,p)=>a+p.x,0)/tp.length,y:tp.reduce((a,p)=>a+p.y,0)/tp.length};
     noseTex=fit.nose.map(toT);{const T_=fit.pts.map(toT),av=(a,b)=>{let x=0,y=0;for(let i=a;i<=b;i++){x+=T_[i].x;y+=T_[i].y}return {x:x/(b-a+1),y:y/(b-a+1)}};eyeTex=[av(36,41),av(42,47)];mouthTex=av(48,59)}if(fit.pts){const T=fit.pts.map(toT);const D=Math.hypot(T[42].x-T[39].x,T[42].y-T[39].y)*2.2||170;buildRelief(T,D)}hairline=Math.min(...tp.map(p=>p.y))+48;faceHole=tp.map(p=>({x:cen.x+(p.x-cen.x)*1.03,y:cen.y+(p.y-cen.y)*1.02}));
-    const t=mkC(),c=t.getContext('2d');c.save();T(c);c.drawImage(photo,0,0);c.restore();
+    const t=mkC(),c=t.getContext('2d');c.imageSmoothingQuality='high';c.save();T(c);c.drawImage(photo,0,0);c.restore();
     {// harmonize: replace photo's low-frequency lighting/colour with the head's skin tone, keep detail
       const xs=tp.map(p=>p.x),ys=tp.map(p=>p.y),x0=Math.max(0,(Math.min(...xs)-40)|0),y0=Math.max(0,(Math.min(...ys)-60)|0),w=Math.min(W-x0,(Math.max(...xs)-Math.min(...xs)+80)|0),h=Math.min(H-y0,(Math.max(...ys)-Math.min(...ys)+140)|0);
-      const lp=document.createElement('canvas');lp.width=w;lp.height=h;const l=lp.getContext('2d');l.filter='blur(36px)';l.drawImage(t,x0,y0,w,h,0,0,w,h);
+      const lp=document.createElement('canvas');lp.width=w;lp.height=h;const l=lp.getContext('2d');l.filter='blur(64px)';l.drawImage(t,x0,y0,w,h,0,0,w,h);
       const A=c.getImageData(x0,y0,w,h),B=l.getImageData(0,0,w,h),sk_=(skin.match(/\d+/g)||[200,170,150]).map(Number),a=A.data,bb=B.data;
-      for(let i=0;i<a.length;i+=4){for(let ch=0;ch<3;ch++){const v=a[i+ch]+(sk_[ch]-bb[i+ch])*.72;a[i+ch]=v<0?0:v>255?255:v}}
+      const sp=document.createElement('canvas');sp.width=w;sp.height=h;const sq=sp.getContext('2d');sq.filter='blur(1.6px)';sq.drawImage(t,x0,y0,w,h,0,0,w,h);const S_=sq.getImageData(0,0,w,h).data;
+      for(let i=0;i<a.length;i+=4){for(let ch=0;ch<3;ch++){const o_=a[i+ch],v=o_+(o_-S_[i+ch])*.85+(sk_[ch]-bb[i+ch])*.5;a[i+ch]=v<0?0:v>255?255:v}}
       c.putImageData(A,x0,y0)}
     const m=mkC(),k=m.getContext('2d');k.filter='blur(34px)';k.save();T(k);k.beginPath();(fit.maskPoly||fit.poly).forEach((p,i)=>i?k.lineTo(p.x,p.y):k.moveTo(p.x,p.y));k.closePath();k.fillStyle='#000';k.fill();k.restore();
     c.globalCompositeOperation='destination-in';c.drawImage(m,0,0);buildRig(t,fit.pts.map(toT));drawFaceWarp();
@@ -906,7 +907,7 @@ function spawnNose(){clearNose();const uvs=nostrilUVs();nostrilMid.set(0,0,0);
     const curve=new THREE.CatmullRomCurve3([V(0,0,0),V(c*.5,-HL*.35,HL*.08),V(c,-HL*.7,HL*.1),tip]);
     const mat=new THREE.MeshStandardMaterial({color:L('#140d09'),roughness:.45,emissive:L('#000000')});
     const m=new THREE.Mesh(new THREE.TubeGeometry(curve,12,.0034+Math.random()*.002,6,false),mat);
-    const g=new THREE.Group();g.add(m);const loc=surf(uv.x,uv.y,1.012);g.position.copy(loc);nostrilMid.addScaledVector(loc,1/18);
+    const g=new THREE.Group();g.add(m);let loc=surf(uv.x,uv.y,1.012);{head.updateMatrixWorld();const far=head.localToWorld(loc.clone().multiplyScalar(3)),ctr=head.localToWorld(V(0,0,0));const h2=new THREE.Raycaster(far,ctr.clone().sub(far).normalize()).intersectObject(headMesh)[0];if(h2){const lp=head.worldToLocal(h2.point.clone());loc=lp.multiplyScalar(1+.008/Math.max(.3,lp.length()))}}g.position.copy(loc);nostrilMid.addScaledVector(loc,1/18);
     g.rotation.set(-(.45+Math.random()*.5),0,(side?1:-1)*(.08+Math.random()*.7));g.scale.setScalar(.001);head.add(g);
     nhairs.push({g,m,mat,L:HL,tip,uv,side,restQ:g.quaternion.clone(),grow:-i*.035,state:'on',snap:0,vel:V(0,0,0),life:1.2,gs:.7,tension:0,warned:false})}
   updNose()}
@@ -1238,7 +1239,9 @@ function fitFrom(lm,img){
 function avgColor(img){return rgb(sample(img,img.width*.5,img.height*.6,Math.min(img.width,img.height)*.15))}
 $('file').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;const url=URL.createObjectURL(f),im=new Image();
   im.onload=async()=>{URL.revokeObjectURL(url);
-    const r=Math.min(1,1200/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*r);c.height=Math.round(im.height*r);c.getContext('2d').drawImage(im,0,0,c.width,c.height);
+    const r=Math.min(1,1600/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*r);c.height=Math.round(im.height*r);
+    {let src=im,sw=im.width,sh=im.height;while(sw/2>c.width){const h_=document.createElement('canvas');h_.width=Math.round(sw/2);h_.height=Math.round(sh/2);const hx=h_.getContext('2d');hx.imageSmoothingQuality='high';hx.drawImage(src,0,0,h_.width,h_.height);src=h_;sw=h_.width;sh=h_.height}
+     const cx_=c.getContext('2d');cx_.imageSmoothingQuality='high';cx_.drawImage(src,0,0,c.width,c.height)}
     photo=c;fit=null;$('status').textContent='얼굴 찾는 중…';
     const FL=$('faceLoad'),flT=$('flTxt'),tick=()=>new Promise(r=>requestAnimationFrame(()=>setTimeout(r,20)));FL.hidden=false;flT.textContent='얼굴 인식 준비 중…';
     {const r_=stage.getBoundingClientRect();if(r_.top<0||r_.bottom>innerHeight)stage.scrollIntoView({behavior:'smooth',block:'center'})}await tick();
