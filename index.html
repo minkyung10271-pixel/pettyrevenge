@@ -233,7 +233,7 @@ input[type=range]{width:100%;accent-color:var(--red);min-height:30px}
       <canvas id="cardCv" width="1080" height="1350" hidden></canvas><img id="cardPrev" alt="결과 카드 미리보기" hidden>
       <div class="row sharebtns"><button class="btn kakao" id="shKakao">카카오톡</button><button class="btn line" id="shLine">라인</button><button class="btn insta" id="shareImg">인스타그램</button></div>
       <div class="row sharebtns"><button class="btn ghost" id="shX">X(트위터)</button><button class="btn ghost" id="shFb">페이스북</button><button class="btn ghost" id="copyShare">문구 복사</button></div>
-      <div class="row sharebtns"><button class="btn ghost" id="shareLink">🔗 링크 공유</button><button class="btn ghost" id="saveImg">💾 이미지 저장</button></div>
+      <div class="row sharebtns"><button class="btn ghost" id="shareLink">🔗 링크 공유</button><button class="btn ghost" id="saveImg">💾 내 폰에 저장</button></div>
     </div>
   </div>
 
@@ -1681,9 +1681,9 @@ function drawToon(c,cx,cy,R_){c.save();// cute beaten character
   c.save();c.translate(cx+R_*.5,cy+R_*.05);c.rotate(-.5);c.fillStyle='#f3c98e';rrect(c,-R_*.28,-R_*.09,R_*.56,R_*.18,R_*.06);c.fill();c.fillStyle='#e7b676';c.fillRect(-R_*.08,-R_*.09,R_*.16,R_*.18);c.restore();
   c.fillStyle='#ffd23a';for(let i=0;i<3;i++){const a=-Math.PI/2+(i-1)*.6,x=cx+Math.cos(a)*R_*1.25,y=cy-R_*.9+Math.sin(a)*R_*.35;c.beginPath();for(let q=0;q<10;q++){const rr=q%2?R_*.05:R_*.12,aa=q*Math.PI/5;c.lineTo(x+Math.cos(aa)*rr,y+Math.sin(aa)*rr)}c.fill()}
   c.restore()}
-function makeCard(){const c=$('cardCv').getContext('2d'),W_=1080,H_=1350,IH=1120;
+function makeCard(mine){const c=$('cardCv').getContext('2d'),W_=1080,H_=1350,IH=1120;
   c.fillStyle='#0c0908';c.fillRect(0,0,W_,H_);let usedSnap=false;
-  if(!photo){try{renderer.render(scene,camera);const sr=stage.getBoundingClientRect(),kx=cv.width/sr.width,ky=cv.height/sr.height;
+  if(!photo||mine){try{renderer.render(scene,camera);const sr=stage.getBoundingClientRect(),kx=cv.width/sr.width,ky=cv.height/sr.height;
     const ctr=screenOf(head.position.clone().add(V(0,-.05,0))),top=screenOf(head.position.clone().add(V(0,1.25,0))),rad=Math.abs(ctr.y-top.y);
     let h=rad*2.25*ky,w=h*W_/IH;const x=ctr.x*kx-w/2,y=ctr.y*ky-h*.5;c.drawImage(cv,x,y,w,h,0,0,W_,IH);usedSnap=true}catch(e){}}
   if(!usedSnap){const bg=c.createRadialGradient(540,560,60,540,560,640);bg.addColorStop(0,'#5a1d18');bg.addColorStop(1,'#120c0a');c.fillStyle=bg;c.fillRect(0,0,W_,IH);drawToon(c,540,600,330)}
@@ -1718,7 +1718,7 @@ $('shLine').addEventListener('click',async()=>{const bt=$('shLine'),lbl='라인'
   try{if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],text:'소심한 응징 👊 너도 해봐 '+siteUrl(),title:'소심한 응징'});return}}catch(e){if(e&&e.name==='AbortError')return}
   open('https://social-plugins.line.me/lineit/share?url='+encodeURIComponent(siteUrl())+'&text='+encodeURIComponent('소심한 응징 👊 너도 해봐'),'_blank','noopener')});
 $('shareHud').addEventListener('click',()=>{if(!hits){say('먼저 몇 대 때리고 공유해!');return}showPane('pMain');doShare($('shareImg'),'인스타그램')});
-$('saveImg').addEventListener('click',async()=>{const b=$('saveImg');if(needHits(b,'💾 이미지 저장'))return;const blob=await makeCard();showPrev(blob);dl(blob);b.textContent='저장됨!';setTimeout(()=>b.textContent='💾 이미지 저장',1500)});
+$('saveImg').addEventListener('click',async()=>{const b=$('saveImg');if(needHits(b,'💾 내 폰에 저장'))return;const blob=await makeCard(true);showPrev(blob);dl(blob);b.textContent='저장됨!';setTimeout(()=>b.textContent='💾 내 폰에 저장',1500)});
 $('shX').addEventListener('click',()=>{if(needHits($('shX'),'X(트위터)'))return;open('https://twitter.com/intent/tweet?text='+encodeURIComponent(shareTxt())+'&url='+encodeURIComponent(siteUrl()),'_blank','noopener')});
 $('shFb').addEventListener('click',()=>{open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(siteUrl()),'_blank','noopener')});
 $('copyShare').addEventListener('click',async()=>{const b=$('copyShare');
