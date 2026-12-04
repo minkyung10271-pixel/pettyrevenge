@@ -46,6 +46,17 @@ h1{font:400 clamp(44px,7vw,72px)/1 "East Sea Dokdo","Black Han Sans",sans-serif;
 .stage .fx{z-index:3}
 .stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:none;touch-action:none}
 .hud{position:absolute;background:var(--hud);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:var(--hudInk);border-radius:14px;border:1px solid rgba(255,255,255,.07);box-shadow:0 8px 24px -12px rgba(0,0,0,.8)}
+.faceBtn{top:62px;left:14px;display:flex;align-items:center;gap:6px;font:700 14px 'Noto Sans KR',sans-serif;min-height:42px;padding:0 14px;cursor:pointer;color:#fff;background:rgba(179,20,28,.88);border-color:rgba(255,120,120,.3);animation:fbPulse 2.4s ease-in-out 3}
+@keyframes fbPulse{50%{box-shadow:0 0 0 7px rgba(179,20,28,.25)}}
+.drawer{position:fixed;top:0;left:0;bottom:0;z-index:60;width:min(380px,86vw);background:var(--panel);border-right:1px solid var(--line);box-shadow:20px 0 50px -20px rgba(0,0,0,.9);transform:translateX(-104%);transition:transform .32s cubic-bezier(.2,.8,.2,1),opacity .2s;display:flex;flex-direction:column}
+.drawer.open{transform:none}.drawer.peek{opacity:.18}
+.dhead{display:flex;align-items:center;justify-content:space-between;padding:14px 16px;border-bottom:1px solid var(--line)}.dhead b{font-size:18px}
+.dhead button{font:600 20px sans-serif;width:42px;height:42px;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.dbody{overflow-y:auto;padding:14px 16px 28px;-webkit-overflow-scrolling:touch}.dbody label{display:block;margin-top:14px}.dbody label.file{display:flex;margin-top:0}
+.sharebtns{flex-wrap:wrap;gap:8px}.sharebtns .btn{flex:1 1 auto}#cardPrev{display:block;width:100%;max-width:300px;margin:12px auto 0;border-radius:14px;box-shadow:0 10px 30px -12px #000}#cardPrev[hidden]{display:none}
+.shareHud{top:112px;left:14px;font:700 13px 'Noto Sans KR',sans-serif;min-height:38px;padding:0 12px;cursor:pointer;color:var(--hudInk)}
+.dback{position:fixed;inset:0;z-index:55;background:rgba(0,0,0,.35);opacity:0;pointer-events:none;transition:opacity .3s}.dback.on{opacity:1;pointer-events:auto}
+.dhint{font-size:12px;color:var(--soft);margin:6px 0 0}
 .sndBtn{top:14px;left:14px;font:600 14px 'Noto Sans KR',sans-serif;min-height:40px;padding:0 14px;cursor:pointer;color:var(--hudInk)}.sndBtn[aria-pressed=false]{opacity:.55}
 .pain{top:14px;left:14px;padding:10px 14px;width:min(240px,46%)}
 .pain b{float:right;font-weight:800}
@@ -169,6 +180,7 @@ input[type=range]{width:100%;accent-color:var(--red);min-height:30px}
 </style>
 </head>
 <body>
+<div class="dback" id="dBack"></div><aside class="drawer" id="faceDrawer" aria-hidden="true" aria-label="얼굴 입히기"><div class="dhead"><b>📷 얼굴 입히기</b><button id="dClose" aria-label="닫기">✕</button></div><div class="dbody" id="dBody"><p class="dhint">슬라이더를 움직이는 동안엔 창이 투명해져서 얼굴을 보면서 맞출 수 있어.</p></div></aside>
 <div class="band">
   <h1>소심한 응징</h1>
   <p class="sub">얼굴 올리고, 도구 고르고, 콩. 피는 안 나고 혹이 난다.</p>
@@ -177,6 +189,8 @@ input[type=range]{width:100%;accent-color:var(--red);min-height:30px}
   <div class="stage" id="stage">
     <canvas id="gl" aria-label="3D 머리, 눌러서 때리기"></canvas>
     <button class="hud sndBtn" id="sndBtn" aria-pressed="true">소리 켜짐</button>
+    <button class="hud shareHud" id="shareHud">📤 공유</button>
+    <button class="hud faceBtn" id="faceBtn" aria-controls="faceDrawer" aria-expanded="false"><span>📷</span>얼굴 입히기</button>
     <div class="hud pain" hidden><small>내 스트레스 <b id="myTxt">100%</b></small><div class="bar my"><i id="myBar" style="width:100%"></i></div><small style="margin-top:8px">상대 아픔</small><div class="bar"><i id="painBar"></i></div></div>
     <div class="combo" id="combo" hidden></div>
     <canvas id="slashCv"></canvas><div id="faceLoad" hidden><div class="fl-box"><div class="fl-spin"></div><b id="flTxt">얼굴 찾는 중…</b><small>사진은 서버로 안 가요</small></div></div><div id="shockFlash"></div>
@@ -195,7 +209,7 @@ input[type=range]{width:100%;accent-color:var(--red);min-height:30px}
   </div>
 
   <div class="adBanner" id="adBanner" hidden></div>
-  <div class="ptabs" role="tablist"><button role="tab" aria-selected="true" data-p="pMain">얼굴·공유</button><button role="tab" aria-selected="false" data-p="pNote">저승 수첩</button><button role="tab" aria-selected="false" data-p="pTal">저주 부적</button></div>
+  <div class="ptabs" role="tablist"><button role="tab" aria-selected="true" data-p="pMain">결과 공유</button><button role="tab" aria-selected="false" data-p="pNote">저승 수첩</button><button role="tab" aria-selected="false" data-p="pTal">저주 부적</button></div>
   <div class="cards pane on" id="pMain">
     <div class="card">
       <h2>얼굴 입히기</h2>
@@ -212,8 +226,10 @@ input[type=range]{width:100%;accent-color:var(--red);min-height:30px}
     <div class="card">
       <h2>결과 공유</h2>
       <div class="share"><strong id="shareTitle">아직 시작 전</strong><p id="shareSub">얼굴 하나 골라서 시작해봐</p></div>
-      <div class="row"><button class="btn" id="copyShare">결과 문구 복사</button></div>
-      <p class="note">공유 문구엔 사진이 안 들어가. 숫자랑 앱 링크만.</p>
+      <canvas id="cardCv" width="1080" height="1350" hidden></canvas><img id="cardPrev" alt="결과 카드 미리보기" hidden>
+      <div class="row sharebtns"><button class="btn" id="shareImg">📤 결과 공유하기</button><button class="btn ghost" id="saveImg">💾 이미지 저장</button></div>
+      <div class="row sharebtns"><button class="btn ghost" id="shX">X(트위터)</button><button class="btn ghost" id="shFb">페이스북</button><button class="btn ghost" id="copyShare">문구 복사</button></div>
+      <p class="note">카톡·인스타는 <b>결과 공유하기</b>를 누르면 폰 공유 목록에 떠. 인스타 스토리는 이미지 저장 후 올리면 돼.<br>사진 얼굴은 결과 이미지에 안 들어가고 귀여운 캐릭터로 나가. 당사자한테 상처 될 수 있으니까!</p>
     </div>
   </div>
 
@@ -1629,6 +1645,16 @@ function openBook(){const sc=$('bookScene');if(!sc.classList.contains('closed'))
 function closeBook(){$('bookScene').classList.add('closed');sound('page');$('closeBook').hidden=true}
 $('cover').addEventListener('click',openBook);$('cover').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openBook()}});
 $('closeBook').addEventListener('click',closeBook);
+// --- 얼굴 입히기 서랍
+(()=>{const card=$('file').closest('.card'),body=$('dBody');[...card.children].forEach(ch=>{if(ch.tagName!=='H2')body.appendChild(ch)});card.remove();
+  const D=$('faceDrawer'),B=$('dBack'),btn=$('faceBtn');
+  const open=v=>{D.classList.toggle('open',v);B.classList.toggle('on',v);D.setAttribute('aria-hidden',!v);btn.setAttribute('aria-expanded',v);btn.style.animation='none'};
+  window.openFace=open;btn.addEventListener('click',()=>open(!D.classList.contains('open')));$('dClose').addEventListener('click',()=>open(false));B.addEventListener('click',()=>open(false));
+  addEventListener('keydown',e=>{if(e.key==='Escape')open(false)});
+  // peek through while sliding
+  body.querySelectorAll('input[type=range]').forEach(r=>{const on=()=>{D.classList.add('peek');B.classList.remove('on')},off=()=>{D.classList.remove('peek');if(D.classList.contains('open'))B.classList.add('on')};
+    r.addEventListener('pointerdown',on);r.addEventListener('touchstart',on,{passive:true});['pointerup','pointercancel','touchend','change'].forEach(ev=>r.addEventListener(ev,off))});
+  $('file').addEventListener('change',()=>{if(innerWidth<720){D.classList.add('peek');B.classList.remove('on');const chk=setInterval(()=>{if($('faceLoad').hidden){clearInterval(chk);D.classList.remove('peek');if(D.classList.contains('open'))B.classList.add('on')}},300)}})})();
 function showPane(id){document.querySelectorAll('.ptabs button').forEach(x=>x.setAttribute('aria-selected',x.dataset.p===id));
   document.querySelectorAll('.pane').forEach(p=>p.classList.toggle('on',p.id===id));document.querySelectorAll('#topnav button').forEach(x=>x.setAttribute('aria-current',x.dataset.go===id))}
 document.querySelectorAll('.ptabs button').forEach(b=>b.addEventListener('click',()=>showPane(b.dataset.p)));
@@ -1636,13 +1662,57 @@ document.querySelectorAll('#topnav button').forEach(b=>b.addEventListener('click
   const el=id==='pMain'?stage:document.querySelector('.ptabs');const y=el.getBoundingClientRect().top+scrollY-(id==='pMain'?70:66);scrollTo({top:y,behavior:'smooth'})}));
 drawBase();update();loop();
 
+// --- 결과 카드 이미지 (사진 얼굴은 절대 안 넣음)
+function rrect(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}
+function drawToon(c,cx,cy,R_){c.save();// cute beaten character
+  c.fillStyle='#3a2a22';c.beginPath();c.ellipse(cx,cy-R_*.15,R_*1.05,R_*1.05,0,Math.PI,0);c.fill();
+  c.fillStyle='#f6d2b4';c.beginPath();c.ellipse(cx,cy,R_*.9,R_,0,0,7);c.fill();
+  c.fillStyle='#3a2a22';c.beginPath();c.ellipse(cx,cy-R_*.62,R_*.92,R_*.42,0,Math.PI,0);c.fill();
+  c.fillStyle='#ffb3b3';c.beginPath();c.arc(cx-R_*.18,cy-R_*.95,R_*.22,0,7);c.fill();c.fillStyle='#ffd0d0';c.beginPath();c.arc(cx-R_*.22,cy-R_*1.0,R_*.08,0,7);c.fill();
+  c.strokeStyle='#2b1a12';c.lineWidth=R_*.06;c.lineCap='round';[-1,1].forEach(k=>{c.beginPath();c.moveTo(cx+k*R_*.42,cy-R_*.12);c.lineTo(cx+k*R_*.22,cy-R_*.02);c.lineTo(cx+k*R_*.42,cy+R_*.08);c.stroke();
+    c.beginPath();c.moveTo(cx+k*R_*.48,cy-R_*.32);c.lineTo(cx+k*R_*.2,cy-R_*.24);c.stroke()});
+  c.fillStyle='rgba(255,110,120,.55)';[-1,1].forEach(k=>{c.beginPath();c.ellipse(cx+k*R_*.55,cy+R_*.28,R_*.17,R_*.1,0,0,7);c.fill()});
+  c.fillStyle='#7b2a1e';c.beginPath();c.ellipse(cx,cy+R_*.45,R_*.16,R_*.12,0,0,7);c.fill();
+  c.fillStyle='#7fd0ff';[-1,1].forEach(k=>{c.beginPath();c.ellipse(cx+k*R_*.32,cy+R_*.22,R_*.05,R_*.09,0,0,7);c.fill()});
+  c.save();c.translate(cx+R_*.5,cy+R_*.05);c.rotate(-.5);c.fillStyle='#f3c98e';rrect(c,-R_*.28,-R_*.09,R_*.56,R_*.18,R_*.06);c.fill();c.fillStyle='#e7b676';c.fillRect(-R_*.08,-R_*.09,R_*.16,R_*.18);c.restore();
+  c.fillStyle='#ffd23a';for(let i=0;i<3;i++){const a=-Math.PI/2+(i-1)*.6,x=cx+Math.cos(a)*R_*1.25,y=cy-R_*.9+Math.sin(a)*R_*.35;c.beginPath();for(let q=0;q<10;q++){const rr=q%2?R_*.05:R_*.12,aa=q*Math.PI/5;c.lineTo(x+Math.cos(aa)*rr,y+Math.sin(aa)*rr)}c.fill()}
+  c.restore()}
+function makeCard(){const c=$('cardCv').getContext('2d'),W_=1080,H_=1350;
+  const g=c.createLinearGradient(0,0,0,H_);g.addColorStop(0,'#24110e');g.addColorStop(1,'#0c0908');c.fillStyle=g;c.fillRect(0,0,W_,H_);
+  c.fillStyle='#d0242c';c.font='900 64px "Noto Sans KR",sans-serif';c.textAlign='center';c.fillText('소심한 응징',W_/2,120);
+  c.fillStyle='#9c8a7b';c.font='500 30px "Noto Sans KR",sans-serif';c.fillText('피는 안 나고 혹이 난다',W_/2,170);
+  rrect(c,90,215,900,700,40);c.fillStyle='#17110f';c.fill();c.save();rrect(c,90,215,900,700,40);c.clip();
+  let usedSnap=false;
+  if(!photo){try{renderer.render(scene,camera);const sw=cv.width,sh=cv.height,ar=900/700;let w=sw,h=sw/ar;if(h>sh){h=sh;w=sh*ar}c.drawImage(cv,(sw-w)/2,(sh-h)/2*.6,w,h,90,215,900,700);usedSnap=true}catch(e){}}
+  if(!usedSnap){const bg=c.createRadialGradient(540,520,50,540,560,460);bg.addColorStop(0,'#5a1d18');bg.addColorStop(1,'#17110f');c.fillStyle=bg;c.fillRect(90,215,900,700);drawToon(c,540,600,230)}
+  c.restore();
+  c.fillStyle='#efe4d6';c.font='900 60px "Noto Sans KR",sans-serif';const t1=`${rel?REL[rel][0]+'한테 ':''}${hits}대 응징!`;c.fillText(t1,W_/2,1010);
+  const fav=Object.entries(used).sort((a,b)=>b[1]-a[1])[0],fn=fav?TOOLS.find(t=>t.id===fav[0]).name:'-';
+  c.font='600 34px "Noto Sans KR",sans-serif';c.fillStyle='#e6c9a8';c.fillText(`최애 도구 ${fn} · ${begs}번 빌었다 · 스트레스 ${Math.round(100-myStress)}% 날림`,W_/2,1075);
+  rrect(c,240,1150,600,96,48);c.fillStyle='#b3141c';c.fill();c.fillStyle='#fff';c.font='800 38px "Noto Sans KR",sans-serif';c.fillText('pettyrevenge.kr',W_/2,1212);
+  c.fillStyle='#9c8a7b';c.font='500 26px "Noto Sans KR",sans-serif';c.fillText('너도 소심하게 응징해 봐',W_/2,1295);
+  return new Promise(r=>$('cardCv').toBlob(r,'image/png'))}
+const shareTxt=()=>`[소심한 응징] ${$('shareTitle').textContent}! ${$('shareSub').textContent}. 너도 해봐 →`,siteUrl=()=>location.origin.startsWith('http')&&!location.host.includes('claude')?location.origin+'/':'https://pettyrevenge.kr/';
+function needHits(b,lbl){if(hits)return false;b.textContent='먼저 몇 대 때려봐';setTimeout(()=>b.textContent=lbl,1200);return true}
+async function showPrev(blob){const u=URL.createObjectURL(blob),im=$('cardPrev');im.src=u;im.hidden=false;return u}
+async function doShare(b,lbl){if(needHits(b,lbl))return;const blob=await makeCard();showPrev(blob);const file=new File([blob],'소심한응징.png',{type:'image/png'});
+  try{if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],text:shareTxt()+' '+siteUrl(),title:'소심한 응징'});return}
+    if(navigator.share){await navigator.share({text:shareTxt(),url:siteUrl(),title:'소심한 응징'});return}}catch(e){if(e&&e.name==='AbortError')return}
+  dl(blob);b.textContent='이미지 저장됨!';setTimeout(()=>b.textContent=lbl,1500)}
+function dl(blob){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='소심한응징.png';document.body.appendChild(a);a.click();a.remove()}
+$('shareImg').addEventListener('click',()=>doShare($('shareImg'),'📤 결과 공유하기'));
+$('shareHud').addEventListener('click',()=>{if(!hits){say('먼저 몇 대 때리고 공유해!');return}showPane('pMain');doShare($('shareImg'),'📤 결과 공유하기')});
+$('saveImg').addEventListener('click',async()=>{const b=$('saveImg');if(needHits(b,'💾 이미지 저장'))return;const blob=await makeCard();showPrev(blob);dl(blob);b.textContent='저장됨!';setTimeout(()=>b.textContent='💾 이미지 저장',1500)});
+$('shX').addEventListener('click',()=>{if(needHits($('shX'),'X(트위터)'))return;open('https://twitter.com/intent/tweet?text='+encodeURIComponent(shareTxt())+'&url='+encodeURIComponent(siteUrl()),'_blank','noopener')});
+$('shFb').addEventListener('click',()=>{open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(siteUrl()),'_blank','noopener')});
 $('copyShare').addEventListener('click',async()=>{const b=$('copyShare');
-  if(!hits){b.textContent='먼저 몇 대 때려봐';setTimeout(()=>b.textContent='결과 문구 복사',1200);return}
+  if(!hits){b.textContent='먼저 몇 대 때려봐';setTimeout(()=>b.textContent='문구 복사',1200);return}
   const txt=`[소심한 응징] ${$('shareTitle').textContent}! ${$('shareSub').textContent}. 너도 해봐 → ${location.href.split('#')[0]}`;
   try{await navigator.clipboard.writeText(txt);b.textContent='복사됨!'}catch(err){b.textContent='복사 안 됨'}
-  setTimeout(()=>b.textContent='결과 문구 복사',1200)});
+  setTimeout(()=>b.textContent='문구 복사',1200)});
 }
 }
 </script>
+
 </body>
 </html>
