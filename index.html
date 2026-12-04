@@ -263,7 +263,7 @@ input[type=range]{width:100%;accent-color:var(--red);min-height:30px}
 
 <section class="band" style="font-size:14px;line-height:1.75;color:var(--soft)">
   <h2 style="font-size:17px;color:var(--ink);margin:0 0 6px">소심한 응징은 이런 곳이야</h2>
-  <p style="margin:0 0 8px">대놓고 화낼 수 없는 사람, 한 명쯤 있잖아. 사진 한 장 올리면 눈·코·입을 찾아서 3D 말랑 두상에 입혀 줘. 슬리퍼, 뿅망치, 핀셋, 물총, 눈썹 왁싱, 깃털 같은 만화 도구로 콩콩 두드리면 혹이 부풀고, 반창고가 붙고, 표정이 찡그려지다가 결국 빌기 시작해. 피는 안 나고, 아무도 안 다쳐.</p>
+  <p style="margin:0 0 8px">대놓고 화낼 수 없는 사람, 한 명쯤 있잖아. 사진 한 장 올리면 눈·코·입을 찾아서 3D 말랑 두상에 입혀 줘. 슬리퍼, 뿅망치, 핀셋, 똥물 바가지, 눈썹 왁싱, 깃털 같은 만화 도구로 콩콩 두드리면 혹이 부풀고, 반창고가 붙고, 표정이 찡그려지다가 결국 빌기 시작해. 피는 안 나고, 아무도 안 다쳐.</p>
   <p style="margin:0 0 8px">사진은 이 브라우저 안에서만 처리되고 서버로 안 가. 혼자 웃고 털어버리는 용도로만 써 줘. 다른 사람 얼굴이 들어간 화면을 퍼뜨리는 건 장난이 아니라 괴롭힘이 될 수 있어.</p>
   <p style="margin:0"><a href="guide.html" style="color:var(--ink)">사용법·도구 도감</a> · <a href="blog/" style="color:var(--ink)">스트레스 이야기</a> · <a href="faq.html" style="color:var(--ink)">자주 묻는 질문</a></p>
 </section>
@@ -280,7 +280,7 @@ const TOOLS=[
  {id:'slipper',name:'슬리퍼',col:'#3fc1b0',pain:1,sfx:['찰싹!','짝!','철썩!']},
  {id:'hammer',name:'뿅망치',col:'#ff4b3e',pain:1,sfx:['뿅!','뾱!','뿅뿅!']},
  {id:'tweezers',name:'핀셋',col:'#c9d1da',pain:1.5,sfx:['꼬집!','쪽!','꾹!']},
- {id:'water',name:'물총',col:'#38b6ff',pain:1,sfx:[]},
+ {id:'water',name:'똥물',col:'#8a5a2b',pain:1,sfx:[]},
  {id:'wax',name:'눈썹 왁싱',col:'#f48fb1',pain:2,sfx:[]},
  {id:'press',name:'꾹 찌부',col:'#ffffff',pain:2,sfx:['뿌잉!','뽀잉!','띠요옹!']},
  {id:'flick',name:'딱밤',col:'#f2c6a6',pain:1.5,sfx:[]},
@@ -300,7 +300,7 @@ const BEG=[
  ['제발 용서해주세요ㅠㅠㅠ','한 번만 봐주세요 흑흑','제가 다 잘못했습니다!!','무릎 꿇을게요, 지금 꿇었어요','{me}… 저 이제 사람 됐어요','법인카드로 회식 쏠게요','주말 당직 제가 다 설게요','회의 이제 안 잡을게요 영원히','퇴근 10분 전 메일 다신 안 보낼게요','제 월급 1%… 아니 2% 드릴게요','살려만 주시면 뭐든지 할게요','엉엉 우리 엄마도 날 이렇게 안 때렸어','반성의 아이콘이 되겠습니다','{me} 만세! {me} 최고! 그러니까 제발…','오늘 일은 평생 기억할게요… 좋은 쪽으로…','제 인생 최대의 실수였습니다ㅠㅠ','{me}의 넓은 마음을 믿습니다…']
 ];
 const TOOL_LINES={
- water:['푸푸푸! 코로 들어갔어!','앞이 안 보여!!','나 방금 세수했거든?','차가워 차가워!!','옷 다 젖었잖아ㅠ'],
+ water:['우웩!!! 이게 뭐야!!','냄새… 냄새가…!!','입에 들어갔어 우에엑','나 방금 세수했단 말이야ㅠㅠ','파리 꼬인다고!!','이거 진짜 똥이야?!'],
  wax:['으아아아악 내 눈썹!!!','거울 보기 무서워…','짝짝이 됐잖아ㅠㅠ','다시 자라는 데 한 달 걸린다고!','눈썹 없으면 표정이 안 보이잖아!'],
  flick:['이마 불난다!','딱밤은 진짜 아프다고','손가락 힘 무슨 일이야','이마에 혹 났어ㅠ','튕기지 마 튕기지 마'],
  swatter:['나 파리 아니에요!','얼굴에 격자무늬 생겼잖아','파리채 어디서 났어','위생은 지켜주세요…','철썩은 좀 심했다'],
@@ -638,7 +638,8 @@ const starMat=M('#ffd23a',{emissive:'#ff9a00',emissiveIntensity:.35,roughness:.3
 function stars(){const g=new THREE.Group();g.position.set(0,1.42,0);head.add(g);for(let i=0;i<4;i++){const s=new THREE.Mesh(starGeo,starMat);s.userData.a=i*Math.PI/2;g.add(s)}fxs.push({m:g,life:1.4,kind:'stars'})}
 const dropMat=new THREE.MeshStandardMaterial({color:L('#8fd6ff'),roughness:.05,metalness:.1,transparent:true,opacity:.85,emissive:L('#3aa0e0'),emissiveIntensity:.2});
 const dropGeo=new THREE.SphereGeometry(.035,16,12);
-function drop(u,v0,v1,dur){const m=new THREE.Mesh(dropGeo,dropMat);m.scale.set(1,1.4,1);skull.add(m);fxs.push({m,u,v0,v1,t:0,dur,kind:'drop'})}
+const eggWhiteMat=new THREE.MeshStandardMaterial({color:0xfff8e6,roughness:.05,transparent:true,opacity:.6,emissive:0x221a10});
+function drop(u,v0,v1,dur,mat){const m=new THREE.Mesh(dropGeo,mat||dropMat);m.scale.set(1,1.4,1);skull.add(m);fxs.push({m,u,v0,v1,t:0,dur,kind:'drop'})}
 
 // tools
 const metal=M('#dfe5ec',{metalness:.75,roughness:.22});
@@ -650,11 +651,12 @@ function build(id){const g=new THREE.Group();
     const f=mk(new THREE.SphereGeometry(1,40,24),M('#eaf8f4',{roughness:.7}),0,-.4,.1);f.scale.set(.22,.52,.03);g.add(f);
     const st=mk(new THREE.TorusGeometry(.2,.06,14,30,Math.PI),M('#2a8f82',{roughness:.5}),0,-.2,.1);st.rotation.x=Math.PI/2;g.add(st)}
   if(id==='tweezers'){g.userData.arms=[];[-1,1].forEach(k=>{const a=mk(new THREE.BoxGeometry(.05,1.05,.025),metal,k*.05,-.5,0);a.rotation.z=k*.07;a.userData.k=k;g.add(a);g.userData.arms.push(a)});g.add(mk(new THREE.BoxGeometry(.1,.08,.04),metal,0,-1,0))}
-  if(id==='water'){const bm=M('#2f9bff',{roughness:.3}),ym=M('#ffd23a',{roughness:.3}),om=M('#ff6a3d',{roughness:.35});
-    g.add(mk(new THREE.BoxGeometry(.16,.13,.42),bm,0,0,0));const nz=mk(new THREE.CylinderGeometry(.03,.04,.2,14),om,0,.01,.3);nz.rotation.x=Math.PI/2;g.add(nz);
-    const tk_=mk(new THREE.CylinderGeometry(.09,.09,.2,20),new THREE.MeshStandardMaterial({color:L('#9fe3ff'),roughness:.1,transparent:true,opacity:.6}),0,.15,-.02);g.add(tk_);
-    g.add(mk(new THREE.BoxGeometry(.11,.26,.12),ym,0,-.17,-.13));const tr=mk(new THREE.TorusGeometry(.05,.015,8,16,Math.PI),om,0,-.08,-.02);tr.rotation.y=Math.PI/2;g.add(tr);
-    g.userData.nozzle=new THREE.Vector3(0,.01,.41)}
+  if(id==='water'){const bk=new THREE.Group();const wm=M('#c9ccd2',{metalness:.5,roughness:.35});
+    const body=mk(new THREE.CylinderGeometry(.2,.15,.3,24,1,true),new THREE.MeshStandardMaterial({color:L('#c9ccd2'),metalness:.5,roughness:.35,side:THREE.DoubleSide}),0,0,0);bk.add(body);
+    bk.add(mk(new THREE.CircleGeometry(.15,24),wm,0,-.15,0).rotateX(-Math.PI/2));
+    const liq=mk(new THREE.CircleGeometry(.185,24),M('#6b3f14',{roughness:.15}),0,.1,0);liq.rotation.x=-Math.PI/2;bk.add(liq);
+    const hd=mk(new THREE.TorusGeometry(.2,.012,8,24,Math.PI),wm,0,.15,0);bk.add(hd);
+    bk.add(mk(new THREE.TorusGeometry(.2,.015,8,28),wm,0,.15,0).rotateX(Math.PI/2));g.add(bk);g.userData.lip=new THREE.Vector3(-.2,.15,0)}
   if(id==='wax'){const sp=mk(new THREE.BoxGeometry(.06,.5,.02),M('#d9b48a',{roughness:.6}),0,-.1,0);g.add(sp);
     const blob=mk(new THREE.SphereGeometry(1,16,12),M('#f48fb1',{roughness:.2}),0,-.38,.01);blob.scale.set(.07,.09,.04);g.add(blob)}
   if(id==='saw'){const sh=new THREE.Shape();sh.moveTo(-.6,-.22);sh.lineTo(.25,-.28);sh.lineTo(.25,0);for(let x=.25;x>-.6;x-=.085){sh.absarc(x-.0425,0,.0425,0,Math.PI,false)}sh.lineTo(-.6,-.22);
@@ -693,7 +695,7 @@ function build(id){const g=new THREE.Group();
       const nl=mk(new THREE.SphereGeometry(.045,12,8),M('#ffd9d0',{roughness:.3}),0,-.03,.04);nl.scale.set(1,1.2,.35);f.add(nl);f.position.x=k*.13;f.rotation.z=-k*.35;g.add(f);g.userData.tips.push(f)})}
   if(id==='wasabi'){g.add(mk(new THREE.CylinderGeometry(.09,.09,.55,20),M('#8bc34a',{roughness:.45}),0,-.35,0));g.add(mk(new THREE.CylinderGeometry(.03,.05,.1,16),M('#f4f4f4'),0,-.02,0));
     const lab=mk(new THREE.CylinderGeometry(.092,.092,.2,20),M('#e9f5d9'),0,-.32,0);g.add(lab)}
-  if(id==='water'){g.traverse(o=>{o.castShadow=false});const root=new THREE.Group();root.add(g);root.userData.nozzle=g.userData.nozzle;root.visible=false;scene.add(root);return root}
+  if(id==='water'){g.traverse(o=>{o.castShadow=false});const root=new THREE.Group();root.add(g);root.userData.lip=g.userData.lip;root.visible=false;scene.add(root);return root}
   if(id==='press'||id==='weight'){g.traverse(o=>{o.castShadow=false});const root=new THREE.Group();root.add(g);root.visible=false;scene.add(root);return root}
   g.traverse(o=>{o.castShadow=false});g.scale.setScalar(.9);g.rotation.set(-.6,0,.6);const root=new THREE.Group();root.add(g);root.visible=false;scene.add(root);return root}
 function makeWeight(){const g=new THREE.Group(),dark=M('#2e2e33',{roughness:.35,metalness:.5});
@@ -732,7 +734,7 @@ function askUnlock(id){const t=TOOLS.find(x=>x.id===id);$('adTool').textContent=
 $('dock').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.lock){askUnlock(b.dataset.t);return}fxReleaseTool();
   const was=toolObj.visible;toolObj.visible=false;tool=TOOLS.find(t=>t.id===b.dataset.t);toolObj=models[tool.id];toolObj.visible=was;
   document.querySelectorAll('#dock button').forEach(x=>x.setAttribute('aria-pressed',x===b));
-  if(tool.id==='tweezers'){if(!fainted)enterNose()}else exitNose();if(tool.id==='pimple')enterPimple();else exitPimple();if(tool.id==='marker')enterMarker();else exitMarker();if(tool.id==='flick')enterFlick();else exitFlick();bigW.visible=tool.id==='weight';if(tool.id==='weight'){wGoal.set(0,1.95,0);bigW.position.copy(wGoal)}});
+  if(tool.id==='tweezers'){if(!fainted)enterNose()}else exitNose();if(tool.id==='pimple')enterPimple();else exitPimple();if(tool.id==='marker')enterMarker();else exitMarker();if(tool.id==='wax')enterWax();else exitWax();if(tool.id==='flick')enterFlick();else exitFlick();bigW.visible=tool.id==='weight';if(tool.id==='weight'){wGoal.set(0,1.95,0);bigW.position.copy(wGoal)}});
 
 // pointer
 const ray=new THREE.Raycaster(),ndc=new THREE.Vector2(),plane=new THREE.Plane(new THREE.Vector3(0,0,1),-1.25);
@@ -804,7 +806,7 @@ const SFX={
 };
 function loopSnd(kind){if(!sfxOn)return null;try{actx();const t=ac.currentTime,g=ac.createGain();g.gain.setValueAtTime(0.0001,t);g.gain.exponentialRampToValueAtTime(kind==='clipper'?.12:.16,t+.05);g.connect(master);const nodes=[];
   const add=(type,f)=>{const o=ac.createOscillator();o.type=type;o.frequency.value=f;o.connect(g);o.start();nodes.push(o);return o};
-  if(kind==='water'){const n=ac.createBufferSource();n.buffer=noiseBuf;n.loop=true;const f=ac.createBiquadFilter();f.type='bandpass';f.frequency.value=2200;f.Q.value=.6;n.connect(f).connect(g);n.start();nodes.push(n);const tr=ac.createOscillator(),tg=ac.createGain();tr.frequency.value=9;tg.gain.value=.05;tr.connect(tg).connect(g.gain);tr.start();nodes.push(tr)}
+  if(kind==='water'){const n=ac.createBufferSource();n.buffer=noiseBuf;n.loop=true;const f=ac.createBiquadFilter();f.type='bandpass';f.frequency.value=650;f.Q.value=.5;n.connect(f).connect(g);n.start();nodes.push(n);const tr=ac.createOscillator(),tg=ac.createGain();tr.frequency.value=9;tg.gain.value=.05;tr.connect(tg).connect(g.gain);tr.start();nodes.push(tr)}
   else if(kind==='clipper'){add('sawtooth',118);add('square',236);const tr=ac.createOscillator(),tg=ac.createGain();tr.frequency.value=30;tg.gain.value=.06;tr.connect(tg).connect(g.gain);tr.start();nodes.push(tr)}
   else{add('square',55);add('sawtooth',110);const n=ac.createBufferSource();n.buffer=noiseBuf;n.loop=true;const f=ac.createBiquadFilter();f.type='bandpass';f.frequency.value=4000;n.connect(f).connect(g);n.start();nodes.push(n);
     const tr=ac.createOscillator(),tg=ac.createGain();tr.type='square';tr.frequency.value=13;tg.gain.value=.12;tr.connect(tg).connect(g.gain);tr.start();nodes.push(tr)}
@@ -1077,21 +1079,24 @@ XH.shock={down(e){const h=hh(e);if(!h)return false;shk={t:0,hitT:0,flashT:0,snd:
       for(let i=0;i<8;i++)puff(head.position.clone().add(V(rnd(-.5,.5),1.2,rnd(0,.4))),V(rnd(-.1,.1),rnd(.3,.6),0),'#6a6a6a',.18,1.6);
       say(draw('t_shock',TOOL_LINES.shock));lastSayAt=performance.now();idleSaid=false}shk=null}};
 // --- 물총
-let wtr=null;
-function nozzleWorld(){const m=models.water;return m.localToWorld(m.userData.nozzle.clone())}
-XH.water={down(e){const h=hh(e);if(!h)return false;wtr={h,acc:0,hitT:0,sayT:0,snd:loopSnd('water'),n:0};toolAt=h.p.clone().addScaledVector(h.n,.0);say(draw('wt0',['어? 그거 물총이야?','쏘지 마 쏘지 마!','나 방금 머리 감았단 말이야!']));return true},
+let wtr=null;const poopMat=new THREE.MeshStandardMaterial({color:L('#6b3f14'),roughness:.12,metalness:0,emissive:L('#1a0c02')}),poopMat2=new THREE.MeshStandardMaterial({color:L('#8a5a24'),roughness:.2});
+function lipWorld(){const m=models.water;return m.localToWorld(m.userData.lip.clone())}
+XH.water={down(e){const h=hh(e);if(!h)return false;wtr={h,hitT:0,sayT:0,snd:loopSnd('water'),n:0,t:0};toolAt=h.p.clone();say(draw('wt0',['…그 바가지 뭐야? 냄새 뭐야?!','설마 그거 붓는 거 아니지?!','오지 마 오지 마!!']));return true},
   move(e){const h=hh(e);if(h)wtr.h=h},
-  up(){if(!wtr)return;wtr.snd&&wtr.snd.stop();if(wtr.n>6){say(draw('t_water',TOOL_LINES.water));lastSayAt=performance.now();idleSaid=false}wtr=null}};
-function stepWater(dt){if(!wtr)return;const h=wtr.h,tgt=h.p,noz=nozzleWorld();
-  for(let i=0;i<3;i++){const m=new THREE.Mesh(dropGeo,dropMat);m.scale.setScalar(rnd(.25,.45));m.position.copy(noz);scene.add(m);const d=tgt.clone().add(V(rnd(-.03,.03),rnd(-.03,.03),0)).sub(noz),T_=Math.max(.08,d.length()/7);
-    const v=d.multiplyScalar(1/T_);v.y+=6*T_/2;fxs.push({m,v,life:T_,kind:'spark'})}
-  wtr.hitT-=dt;if(wtr.hitT<=0){wtr.hitT=.11;wtr.n++;wetT=.45;
-    if(wtr.n%2===0)paint(h.uv,rnd(18,30),[[0,'rgba(150,175,205,.1)'],[1,'rgba(150,175,205,0)']]);
-    for(let i=0;i<4;i++){const m=new THREE.Mesh(dropGeo,dropMat);m.scale.setScalar(rnd(.2,.35));m.position.copy(tgt);scene.add(m);const v=h.n.clone().multiplyScalar(rnd(.6,1.2)).add(V(rnd(-.8,.8),rnd(0,.8),rnd(0,.4)));fxs.push({m,v,life:.35,kind:'spark'})}
-    if(wtr.n%3===0)drop(h.uv.x+rnd(-.01,.01),h.uv.y,h.uv.y-rnd(.12,.25),rnd(.9,1.5));
-    if(wtr.n%4===0){registerHit(.5,1);sound('splash');buzz(12)}
-    head.rotation.x-=.012;head.rotation.y+=rnd(-.015,.015)}
-  wtr.sayT+=dt;if(wtr.sayT>1.6){wtr.sayT=0;say(draw('t_water',TOOL_LINES.water))}}
+  up(){if(!wtr)return;wtr.snd&&wtr.snd.stop();if(wtr.n>6){say(draw('t_water',TOOL_LINES.water));lastSayAt=performance.now();idleSaid=false;
+      for(let i=0;i<3;i++)setTimeout(()=>spawnFly(),400+i*500)}wtr=null}};
+function spawnFly(){const f=new THREE.Group();f.add(mk(new THREE.SphereGeometry(.025,10,8),M('#1a1a1a'),0,0,0));[-1,1].forEach(k=>{const w=mk(new THREE.CircleGeometry(.03,10),new THREE.MeshBasicMaterial({color:0xddeeff,transparent:true,opacity:.6,side:THREE.DoubleSide}),k*.025,.015,0);w.rotation.x=-1.2;f.add(w)});
+  scene.add(f);const c=head.position.clone().add(V(rnd(-.3,.3),rnd(-.1,.4),.9)),ph=rnd(0,6);addFX({o:f,life:7,v:V(0,0,0),fly:{c,ph}})}
+function stepWater(dt){if(!wtr)return;wtr.t+=dt;const h=wtr.h,tgt=h.p,lip=lipWorld();
+  for(let i=0;i<9;i++){const m=new THREE.Mesh(dropGeo,Math.random()<.7?poopMat:poopMat2);m.scale.setScalar(rnd(.45,.95));m.position.copy(lip).add(V(rnd(-.03,.03),rnd(-.02,.02),rnd(-.03,.03)));scene.add(m);
+    const d=tgt.clone().add(V(rnd(-.09,.09),rnd(-.07,.07),0)).sub(m.position),T_=Math.max(.12,d.length()/4.5),v=d.multiplyScalar(1/T_);v.y+=6*T_/2;fxs.push({m,v,life:T_,kind:'spark'})}
+  wtr.hitT-=dt;if(wtr.hitT<=0){wtr.hitT=.08;wtr.n++;wetT=.45;
+    paint({x:h.uv.x+rnd(-.015,.015),y:h.uv.y+rnd(-.015,.015)},rnd(22,40),[[0,'rgba(110,70,30,.42)'],[.7,'rgba(120,80,35,.25)'],[1,'rgba(120,80,35,0)']]);
+    for(let i=0;i<6;i++){const m=new THREE.Mesh(dropGeo,poopMat);m.scale.setScalar(rnd(.3,.6));m.position.copy(tgt);scene.add(m);const v=h.n.clone().multiplyScalar(rnd(.6,1.4)).add(V(rnd(-1,1),rnd(0,.9),rnd(0,.5)));fxs.push({m,v,life:.4,kind:'spark'})}
+    if(wtr.n%2===0)drop(h.uv.x+rnd(-.02,.02),h.uv.y,h.uv.y-rnd(.15,.32),rnd(.9,1.6),poopMat);
+    if(wtr.n%5===0){registerHit(.6,1);sound('splash');buzz(14);puff(head.localToWorld(V(rnd(-.4,.4),rnd(0,.5),1.05)),V(rnd(-.1,.1),rnd(.25,.45),.1),'#9bc25a',.14,1.4)}
+    head.rotation.x-=.018;head.rotation.y+=rnd(-.02,.02)}
+  wtr.sayT+=dt;if(wtr.sayT>1.5){wtr.sayT=0;say(draw('t_water',TOOL_LINES.water))}}
 // --- 눈썹 왁싱
 let waxed=[0,0],waxStrip=[null,null],wx=null;
 function browPts(k){// k=0 left (smaller x), 1 right; texture px
@@ -1100,14 +1105,18 @@ function browPts(k){// k=0 left (smaller x), 1 right; texture px
 const browW=()=>rig?rig.D*.07:13;
 function skinA(a){const c=new THREE.Color(skin);return `rgba(${Math.round(c.r*255)},${Math.round(c.g*255)},${Math.round(c.b*255)},${a})`}
 function surfLocal(px,py){const u=px/W,v=1-py/H;let loc=onHead(u,v,1);head.updateMatrixWorld();const far=skull.localToWorld(loc.clone().multiplyScalar(3)),ctr=skull.localToWorld(V(0,0,0));const h2=new THREE.Raycaster(far,ctr.clone().sub(far).normalize()).intersectObject(headMesh)[0];if(h2)loc=skull.worldToLocal(h2.point.clone());return loc.multiplyScalar(1.02)}
-function placeStrip(k){const P=browPts(k);if(!P)return;const outer=Math.abs(P[0].x-512)>Math.abs(P[P.length-1].x-512)?P:P.slice().reverse();
+function placeStrip(k){const P=browPts(k);if(!P)return null;const outer=Math.abs(P[0].x-512)>Math.abs(P[P.length-1].x-512)?P:P.slice().reverse();
   const n=12,len=P.length-1,ext=1.3;const pts=[];for(let i=0;i<=n;i++){let t=(i/n)*(len)*ext-len*.08;const j=Math.max(0,Math.min(len-1,Math.floor(t))),f=t-j;const a=outer[j],b=outer[j+1];pts.push({x:a.x+(b.x-a.x)*f,y:a.y+(b.y-a.y)*f})}
-  const wdt=browW()*1.15,pos=[],col=[],nrm=[],idx=[];
-  pts.forEach((p,i)=>{for(const sg of [-1,1]){const l=surfLocal(p.x,p.y+sg*wdt);pos.push(l.x,l.y,l.z);const c=i/n>.78?[1,1,1]:[.92,.42,.58];col.push(...c)}if(i<n){const a=i*2;idx.push(a,a+1,a+2,a+1,a+3,a+2)}});
-  const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));geo.setAttribute('color',new THREE.Float32BufferAttribute(col,3));geo.setIndex(idx);geo.computeVertexNormals();
-  const mesh=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({vertexColors:true,roughness:.35,side:THREE.DoubleSide,transparent:true,opacity:.95,polygonOffset:true,polygonOffsetFactor:-2}));
-  // tab at inner end (where you grab)
-  skull.add(mesh);waxStrip[k]={mesh,base:pos.slice(),n,innerPx:pts[n]};}
+  const wdt=browW()*1.15,pos=[],col=[];
+  pts.forEach((p,i)=>{for(const sg of [-1,1]){const l=surfLocal(p.x,p.y+sg*wdt);pos.push(l.x,l.y,l.z);col.push(.93,.48,.62)}});
+  const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));geo.setAttribute('color',new THREE.Float32BufferAttribute(col,3));geo.setIndex([]);
+  const mesh=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({vertexColors:true,roughness:.18,metalness:.05,side:THREE.DoubleSide,transparent:true,opacity:.92,polygonOffset:true,polygonOffsetFactor:-2}));
+  skull.add(mesh);const S={mesh,base:pos.slice(),n,pts,cov:new Array(n+1).fill(0),ready:false};waxStrip[k]=S;return S}
+function stripCover(S,px){const r=rig?rig.D*.16:26;let ch=false;S.pts.forEach((p,i)=>{if(!S.cov[i]&&Math.hypot(p.x-px.x,p.y-px.y)<r){S.cov[i]=1;ch=true}});
+  if(!ch)return;const idx=[];for(let i=0;i<S.n;i++)if(S.cov[i]&&S.cov[i+1]){const a=i*2;idx.push(a,a+1,a+2,a+1,a+3,a+2)}S.mesh.geometry.setIndex(idx);S.mesh.geometry.computeVertexNormals();
+  if(Math.random()<.5)sound('wax');if(S.cov.every(v=>v))stripReady(S)}
+function stripReady(S){S.ready=true;const c=S.mesh.geometry.attributes.color;for(let i=0;i<=S.n;i++)for(let q=0;q<2;q++){const w=i/S.n>.8;c.setXYZ(i*2+q,w?1:.97,w?1:.95,w?1:.9)}c.needsUpdate=true;S.mesh.material.roughness=.7;S.mesh.material.opacity=1;
+  sound('press');buzz(15);waxFear=3;say(pick(['…붙었어. 이제 어쩔 건데','떼지 마… 제발 떼지 마','이거 뗄 때 엄청 아픈 거 알지?','손가락 왜 와? 오지 마!!']))}
 function waxCrop(k){if(!rig)return;const P=browPts(k),c=rig.crop.getContext('2d'),ox=rig.ox,oy=rig.oy,r=rig.D*.055;let seed=k*97+13;const rr=()=>{seed=(seed*9301+49297)%233280;return seed/233280};
   for(let i=0;i<P.length-1;i++)for(let j=0;j<8;j++){const f=j/8,x=P[i].x+(P[i+1].x-P[i].x)*f-ox,y=P[i].y+(P[i+1].y-P[i].y)*f-oy;if(rr()<.22)continue;
     for(const dy of [-r*.5,0,r*.5]){const g=c.createRadialGradient(x,y+dy,0,x,y+dy,r*(.8+rr()*.5));g.addColorStop(0,skinA(1));g.addColorStop(.6,skinA(.9));g.addColorStop(1,skinA(0));c.fillStyle=g;c.globalAlpha=.85;c.beginPath();c.arc(x,y+dy,r*1.3,0,7);c.fill()}}
@@ -1116,24 +1125,41 @@ function waxCartoon(){[0,1].forEach(k=>{if(!waxed[k])return;const P=browPts(k);i
   bx.fillStyle=skin;for(let i=0;i<14;i++){if(rr()<.25)continue;const x=P[0].x+(P[4].x-P[0].x)*i/13;bx.beginPath();bx.arc(x,P[2].y+rnd(-2,2),9+rr()*4,0,7);bx.fill()}})}
 function rednessBrow(k){const P=browPts(k);if(!P)return;P.forEach(p=>paint({x:p.x/W,y:1-p.y/H},rig?rig.D*.09:24,[[0,'rgba(240,80,90,.45)'],[1,'rgba(240,80,90,0)']],1.3,.8))}
 function nearBrow(px){let best=-1,bd=rig?rig.D*.55:60;[0,1].forEach(k=>{const P=browPts(k);if(!P)return;P.forEach(p=>{const d=Math.hypot(p.x-px.x,p.y-px.y);if(d<bd){bd=d;best=k}})});return best}
+// zoom + hand
+let wxMode=false,wxs=null;const wxCenter=V(0,0,0);
+const waxHand=(()=>{const g=new THREE.Group(),sk=M('#f0c2a0',{roughness:.6});const palm=mk(new THREE.SphereGeometry(1,20,14),sk,0,0,0);palm.scale.set(.1,.12,.055);g.add(palm);
+  const fing=(x,y,rz,l)=>{const f=new THREE.Group();f.position.set(x,y,0);f.rotation.z=rz;const c=mk(new THREE.CylinderGeometry(.026,.03,l,12),sk,0,-l/2,0);f.add(c);const tp=mk(new THREE.SphereGeometry(.027,12,10),sk,0,-l,0);f.add(tp);
+    const nail=mk(new THREE.SphereGeometry(.02,10,8),M('#ffd9d0',{roughness:.3}),0,-l+.006,.018);nail.scale.set(1,1.3,.4);f.add(nail);g.add(f);return f};
+  g.userData.idx=fing(-.05,-.08,.35,.16);g.userData.th=fing(.07,-.05,-.55,.12);[.0,.04].forEach((x,k)=>fing(x-.02,-.06,.1+k*.08,.11));g.visible=false;scene.add(g);return g})();
+function enterWax(){if(wxMode)return;wxMode=true;say(draw('wxin',['…눈썹은 왜 봐?','설마… 왁싱?!','내 눈썹 건드리지 마!']))}
+function exitWax(){if(!wxMode)return;wxMode=false;wxs=null;if(wx)XH.wax.up();waxHand.visible=false}
+function stepWax(dt){head.updateMatrixWorld();let c={x:512,y:478};const A=browPts(0),B=browPts(1);if(A&&B)c={x:(A[2].x+B[2].x)/2,y:(A[2].y+B[2].y)/2+12};
+  wxCenter.copy(surf(c.x/W,1-c.y/H,1.0));lookZoom.copy(head.localToWorld(wxCenter.clone()));camZoom.copy(lookZoom).add(V(0,.02,2.0));
+  if(wx&&waxStrip[wx.k]){const S=waxStrip[wx.k],a=S.mesh.geometry.attributes.position,tip=skull.localToWorld(V(a.getX(S.n*2),a.getY(S.n*2),a.getZ(S.n*2)));
+    waxHand.visible=true;waxHand.position.lerp(tip.clone().add(V(.06,.13,.08)),Math.min(1,dt*25));waxHand.rotation.set(-.2,0,.5+Math.min(.6,wx.pull/200));
+    const pin=Math.min(1,(wx.t+=dt)*5);waxHand.userData.idx.rotation.z=.35-pin*.25;waxHand.userData.th.rotation.z=-.55+pin*.3}
+  else if(!waxHand.visible);else{waxHand.position.y+=dt*1.2;if(waxHand.position.y>4)waxHand.visible=false}}
 XH.wax={down(e){if(fainted)return false;const h=hh(e);if(!h)return false;if(photo&&!rig){say('얼굴이 인식된 사진에서만 돼!');return false}
-    const k=nearBrow({x:h.uv.x*W,y:(1-h.uv.y)*H});if(k<0){say(pick(['눈썹에 붙여야지!','거기 눈썹 없거든?','눈썹은 눈 위에 있어…']));return false}
-    if(waxed[k]&&!waxStrip[k]){say(pick(['거긴 벌써 뜯었잖아ㅠㅠ','또?! 남은 게 없어!']));return false}
-    if(!waxStrip[k]){placeStrip(k);sound('wax');waxFear=2.5;buzz(10);say(draw('wx0',['앗 뜨거! 뭐 바른 거야?!','설마… 뜯을 거 아니지?','잠깐 대화로 하자 대화로!','이거 떼면 진짜 울 거야']));return false}
-    wx={k,x:e.clientX,y:e.clientY,pull:0};waxFear=3;say(pick(['안 돼 안 돼 안 돼','하나 둘 셋 하고 해 줘!!','천천히… 아니 빨리!!']));return true},
-  move(e){if(!wx)return;const S=waxStrip[wx.k];if(!S)return;const d=Math.hypot(e.clientX-wx.x,e.clientY-wx.y);wx.pull=d;waxFear=1;
-    const need=COARSE?70:90,a=S.mesh.geometry.attributes.position,b=S.base,lift=Math.min(1,d/need);
-    for(let i=0;i<=S.n;i++){const w=Math.max(0,(i/S.n-(1-lift))/Math.max(.05,lift))*lift*.12;for(let q=0;q<2;q++){const o=(i*2+q)*3,v=V(b[o],b[o+1],b[o+2]);const L_=v.length();a.setXYZ(i*2+q,b[o]*(1+w/L_),b[o+1]*(1+w/L_),b[o+2]*(1+w/L_))}}a.needsUpdate=true;
-    head.rotation.z+=(Math.random()-.5)*.01*lift;if(d>need)XH.wax.rip()},
-  rip(){const k=wx.k,S=waxStrip[k];wx=null;if(!S)return;waxStrip[k]=null;waxed[k]=1;sound('rip');buzz([40,30,60]);shake=.45;flinchT=1.3;waxFear=0;registerHit(2.5);
+    const px={x:h.uv.x*W,y:(1-h.uv.y)*H},k=nearBrow(px);if(k<0){say(pick(['눈썹에 발라야지!','거기 눈썹 없거든?','눈썹은 눈 위에 있어…']));return false}
+    const S=waxStrip[k];
+    if(S&&S.ready){wx={k,x:e.clientX,y:e.clientY,pull:0,t:0};toolObj.visible=false;waxFear=3;buzz(10);say(pick(['안 돼 안 돼 안 돼','하나 둘 셋 하고 해 줘!!','천천히… 아니 빨리!!','잡지 마!! 놔!!']));return true}
+    if(waxed[k]&&!S){say(pick(['거긴 벌써 뜯었잖아ㅠㅠ','또?! 남은 게 없어!']));return false}
+    const S2=S||placeStrip(k);if(!S2)return false;wxs={};stripCover(S2,px);toolAt=h.p.clone().addScaledVector(h.n,.03);waxFear=2;if(!S)say(draw('wx0',['앗 뜨거! 뭐 바르는 거야?!','끈적해!! 이거 왁스야?!','잠깐 대화로 하자 대화로!']));return true},
+  move(e){if(wxs){const h=hh(e);if(!h)return;toolAt=h.p.clone().addScaledVector(h.n,.03);const px={x:h.uv.x*W,y:(1-h.uv.y)*H},k=nearBrow(px);if(k>=0&&waxStrip[k]&&!waxStrip[k].ready)stripCover(waxStrip[k],px);else if(k>=0&&!waxStrip[k]&&!waxed[k]){stripCover(placeStrip(k),px)}return}
+    if(!wx)return;const S=waxStrip[wx.k];if(!S)return;const d=Math.hypot(e.clientX-wx.x,e.clientY-wx.y);wx.pull=d;waxFear=1;
+    const need=COARSE?80:100,a=S.mesh.geometry.attributes.position,b=S.base,lift=Math.min(1,d/need);
+    for(let i=0;i<=S.n;i++){const w=Math.max(0,(i/S.n-(1-lift))/Math.max(.05,lift))*lift*.1;for(let q=0;q<2;q++){const o=(i*2+q)*3,L_=Math.hypot(b[o],b[o+1],b[o+2]);a.setXYZ(i*2+q,b[o]*(1+w/L_),b[o+1]*(1+w/L_),b[o+2]*(1+w/L_))}}a.needsUpdate=true;
+    head.rotation.z+=(Math.random()-.5)*.012*lift;if(Math.random()<.15)buzz(6);if(d>need)XH.wax.rip()},
+  rip(){const k=wx.k,S=waxStrip[k],pull=wx.pull;wx=null;if(!S)return;waxStrip[k]=null;waxed[k]=1;sound('rip');buzz([40,30,60]);shake=.45;flinchT=1.4;waxFear=0;registerHit(2.5);
     {const g_=S.mesh.geometry;g_.computeBoundingBox();const c_=g_.boundingBox.getCenter(V(0,0,0));g_.translate(-c_.x,-c_.y,-c_.z);S.mesh.position.copy(c_)}
-    addFX({o:S.mesh,v:V(k?1.4:-1.4,1.6,.9),spin:V(rnd(-8,8),rnd(-8,8),rnd(-8,8)),g:2.5,life:1.3});
-    const P=browPts(k),mid=P[2];hairBits(skull.localToWorld(surfLocal(mid.x,mid.y)),null,10);
+    addFX({o:S.mesh,v:V(k?1.1:-1.1,2.2,.8),spin:V(rnd(-6,6),rnd(-6,6),rnd(-6,6)),g:2.2,life:1.4});
+    waxHand.position.add(V(k?.3:-.3,.4,.2));setTimeout(()=>{waxHand.visible=false;toolObj.visible=true},700);
+    const P=browPts(k),mid=P[2];hairBits(skull.localToWorld(surfLocal(mid.x,mid.y)),null,12);
     if(rig){waxCrop(k);refreshFace()}else drawBase();rednessBrow(k);
     for(let i=0;i<4;i++)setTimeout(()=>drop(tearU(k?1:-1),tearV(),tearV()-.19,1.1),i*220);
     say(draw('t_wax',TOOL_LINES.wax));lastSayAt=performance.now();idleSaid=false;if(waxed[0]&&waxed[1])setTimeout(()=>say('눈썹 둘 다 없어… 나 이제 무슨 표정 지어ㅠㅠ'),1800)},
-  up(){if(wx){const S=waxStrip[wx.k];if(S){S.mesh.geometry.attributes.position.array.set(S.base);S.mesh.geometry.attributes.position.needsUpdate=true}say(pick(['휴… 살았다','왜 안 떼? 더 무섭잖아','떼지 말고 그냥 두자 응?']));wx=null}}};
-function waxResetAll(){waxStrip.forEach(S=>S&&rmObj(S.mesh));waxStrip=[null,null];waxed=[0,0];wx=null}
+  up(){if(wxs){wxs=null;return}if(wx){const S=waxStrip[wx.k];if(S){S.mesh.geometry.attributes.position.array.set(S.base);S.mesh.geometry.attributes.position.needsUpdate=true}waxHand.visible=false;toolObj.visible=true;say(pick(['휴… 살았다','왜 안 떼? 더 무섭잖아','떼지 말고 그냥 두자 응?']));wx=null}}};
+function waxResetAll(){waxStrip.forEach(S=>S&&rmObj(S.mesh));waxStrip=[null,null];waxed=[0,0];wx=null;wxs=null;waxHand.visible=false}
 // --- 톱 (drag to saw)
 let sawS=null;
 XH.saw={down(e){const h=hh(e);if(!h)return false;sawS={last:h,len:0,path:[h],stuck:false,sndT:0};toolAt=h.p.clone().addScaledVector(h.n,.04);say(draw('saw0',['장난감 톱은 또 어디서 났어','그거 블록 자르는 거잖아!','뾱뾱 소리 나는 거 다 알아']));return true},
@@ -1162,9 +1188,10 @@ XH.knife={down(e){const q=localPx(e);kn={pts:[{...q,t:performance.now()}],hits:[
 function launchEgg(hit,uv,dir,n){const e=new THREE.Mesh(new THREE.SphereGeometry(.13,20,14),M('#fbf3e2',{roughness:.35}));e.scale.set(1,1.3,1);const from=camera.position.clone().add(V(.6,-.6,-.6));e.position.copy(from);scene.add(e);sound('eggthrow');
   addFX({o:e,from,to:hit.point.clone(),t:0,dur:.32,spin:true,done(){rmObj(e);sound('egg');buzz([20,20,40]);
     for(let i=0;i<9;i++){const s2=new THREE.Mesh(new THREE.CircleGeometry(rnd(.03,.06),3),M('#fbf3e2',{side:THREE.DoubleSide,roughness:.4}));s2.position.copy(hit.point);scene.add(s2);addFX({o:s2,v:n.clone().multiplyScalar(rnd(.5,1.2)).add(V(rnd(-.8,.8),rnd(0,.9),rnd(-.2,.3))),spin:V(rnd(-9,9),rnd(-9,9),rnd(-9,9)),g:3,life:1.3})}
-    paint(uv,70,[[0,'rgba(255,250,235,.55)'],[1,'rgba(255,250,235,0)']]);paint(uv,34,[[0,'rgba(255,170,10,.95)'],[.6,'rgba(255,200,40,.8)'],[1,'rgba(255,220,90,0)']]);
+    paint(uv,60,[[0,'rgba(255,248,225,.35)'],[1,'rgba(255,248,225,0)']]);paint(uv,22,[[0,'rgba(255,190,60,.35)'],[1,'rgba(255,210,90,0)']]);
+    for(let i=0;i<5;i++)setTimeout(()=>drop(uv.x+rnd(-.025,.025),uv.y+rnd(-.01,.01),uv.y-rnd(.15,.3),rnd(1.2,2),eggWhiteMat),i*160);
     const y=new THREE.Mesh(new THREE.SphereGeometry(.07,20,14,0,Math.PI*2,0,Math.PI/2),new THREE.MeshStandardMaterial({color:L('#ffb51a'),roughness:.15,emissive:L('#5a3000'),emissiveIntensity:.3}));
-    head.add(y);addFX({o:y,yolk:true,u:uv.x,v:uv.y,t:0});hv.x+=-dir.y*2;hv.y+=dir.x*2.5;squash=.6;registerHit(1.5);say(draw('t_egg',TOOL_LINES.egg));lastSayAt=performance.now();idleSaid=false}})}
+    head.add(y);addFX({o:y,yolk:true,u:uv.x,v:uv.y,t:0,falling:false});hv.x+=-dir.y*2;hv.y+=dir.x*2.5;squash=.6;registerHit(1.5);say(draw('t_egg',TOOL_LINES.egg));lastSayAt=performance.now();idleSaid=false}})}
 let wasT=-1;
 function mouthUV(){return mouthTex?{x:mouthTex.x/2048,y:1-mouthTex.y/1024}:{x:.25,y:.38}}
 function launchWasabi(){const b=new THREE.Mesh(new THREE.SphereGeometry(.06,16,12),M('#8bc34a',{roughness:.5}));const from=toolObj.position.clone();b.position.copy(from);scene.add(b);const mu=mouthUV();
@@ -1194,7 +1221,10 @@ function stepFX(dt,t){
     if(f.from){f.t+=dt;const k=Math.min(1,f.t/f.dur);f.o.position.lerpVectors(f.from,f.to,k);f.o.position.y+=Math.sin(k*Math.PI)*.4;if(f.spin)f.o.rotation.x+=dt*14;if(k>=1){fxObjs.splice(i,1);f.done&&f.done()}continue}
     if(f.pus){f.t+=dt;const k=Math.min(1,f.t/.35);const cnt=Math.floor(f.total*k/3)*3;f.o.geometry.setDrawRange(0,cnt);f.cap.position.copy(f.base).add(f.curve.getPoint(Math.max(.02,k)));
       if(f.t>.75){f.o.position.y-=dt*(f.t-.75)*2.2;f.cap.position.y-=dt*(f.t-.75)*2.2}if(f.t>1.6){rmObj(f.o);rmObj(f.cap);fxObjs.splice(i,1)}continue}
-    if(f.yolk){f.t+=dt;if(f.t<3){const v=f.v-Math.min(.09,f.t*.035);f.o.position.copy(surf(f.u,v,1.012));if(Math.random()<.2)paint({x:f.u,y:v},12,[[0,'rgba(255,180,20,.7)'],[1,'rgba(255,200,40,0)']])}continue}
+    if(f.fly){f.life-=dt;const tt=performance.now()/1000+f.fly.ph;f.o.position.set(f.fly.c.x+Math.sin(tt*3.1)*.35+Math.sin(tt*11)*.04,f.fly.c.y+Math.sin(tt*2.3)*.25+Math.sin(tt*13)*.03,f.fly.c.z+Math.cos(tt*2.7)*.2);f.o.children[1].rotation.x=-1.2+Math.sin(tt*90)*.6;f.o.children[2].rotation.x=-1.2-Math.sin(tt*90)*.6;if(f.life<=0){rmObj(f.o);fxObjs.splice(i,1)}continue}
+    if(f.yolk){f.t+=dt;if(!f.falling){const v=f.v-f.t*f.t*.06;f.o.position.copy(surf(f.u,v,1.012));f.o.scale.set(1+f.t*.25,1-f.t*.12,1+f.t*.15);if(Math.random()<.12)paint({x:f.u,y:v},8,[[0,'rgba(255,190,50,.22)'],[1,'rgba(255,200,60,0)']]);
+        if(v<.3||f.t>2.4){f.falling=true;const wp=f.o.getWorldPosition(V(0,0,0));head.remove(f.o);scene.add(f.o);f.o.position.copy(wp);f.vel=V(rnd(-.1,.1),-.3,.25);f.t=0}}
+      else{f.vel.y-=4*dt;f.o.position.addScaledVector(f.vel,dt);f.o.rotation.x+=dt*3;if(f.t>1.2){rmObj(f.o);fxObjs.splice(i,1)}}continue}
     if(f.life!=null){f.life-=dt;if(f.v){if(f.g)f.v.y-=f.g*dt;f.o.position.addScaledVector(f.v,dt)}if(f.spin&&f.spin.isVector3){f.o.rotation.x+=f.spin.x*dt;f.o.rotation.y+=f.spin.y*dt;f.o.rotation.z+=f.spin.z*dt}
       if(f.grow){f.o.scale.multiplyScalar(1+dt*1.2)}if(f.fade)f.o.material.opacity=Math.max(0,.8*f.life/f.life0);if(f.life<=0){rmObj(f.o);fxObjs.splice(i,1)}}}
   // slash trails
@@ -1346,7 +1376,7 @@ function loop(){
   // spring head
   hv.x+=(-60*hr.x-7*hv.x)*dt;hv.y+=(-60*hr.y-7*hv.y)*dt;hr.x+=hv.x*dt;hr.y+=hv.y*dt;
   faintK+=((fainted?1:0)-faintK)*Math.min(1,dt*(fainted?4:3));
-  head.rotation.set(hr.x-faintK*.35,hr.y+Math.sin(t*.8)*.06*(1-faintK)*((mkMode||fkMode)?0:1),faintK*.85);
+  head.rotation.set(hr.x-faintK*.35,hr.y+Math.sin(t*.8)*.06*(1-faintK)*((mkMode||fkMode||wxMode)?0:1),faintK*.85);
   head.position.x=s>=2&&!fainted&&!reduce?Math.sin(t*55)*(s===3?.018:.01):faintK*.12;head.position.y=.15-faintK*.2;
   if(doomT>0){doomT=(doomEnd-performance.now())/1000;$('doom').textContent=`${doomName} 기절까지 ${Math.ceil(doomT)}초`;if(doomT<=0)faint()}
   sealK+=((sealed?1:0)-sealK)*Math.min(1,dt*5);
@@ -1377,7 +1407,7 @@ function loop(){
   skull.scale.set((1+q)*(1+sq*.8)*(1-sx),(1.12-q*1.4)*(1-sq)*(1+sx*.45),(1+q)*(1+sq*.55)*(1+sx*.35));head.position.y-=.7*sq;if(bigW.visible)head.rotation.z+=bigW.position.x*.35*Math.max(0,sq);
   shake=Math.max(0,shake-dt*.9);
   flushInk();if(mkMode)stepMarker();if(fkMode)stepFlick(dt,t);
-  zoomK+=(((noseMode||pmMode||mkMode)?1:0)-zoomK)*Math.min(1,dt*4);if(noseMode)stepNose(dt,t);if(pmMode)stepPimple(dt,t);
+  if(wxMode)stepWax(dt);zoomK+=(((noseMode||pmMode||mkMode||wxMode)?1:0)-zoomK)*Math.min(1,dt*4);if(noseMode)stepNose(dt,t);if(pmMode)stepPimple(dt,t);
   camera.position.lerpVectors(camBase,camZoom,zoomK);camera.position.x+=(Math.random()-.5)*shake;camera.position.y+=(Math.random()-.5)*shake;
   tmp.copy(lookBase).lerp(lookZoom,zoomK);camera.lookAt(tmp);
   if(performance.now()-lastHitAt>1100&&!$('combo').hidden)$('combo').hidden=true;
@@ -1392,8 +1422,8 @@ function loop(){
   if(XH[tool.id]&&tool.id!=='pimple'&&tool.id!=='flick'){toolObj.scale.setScalar(tool.id==='flick'?.7:.8);const at=toolAt||hover;const tgt=at.clone();
     if(tool.id==='flick'&&fl)tgt.addScaledVector(fl.n,.05+fl.charge*.35);
     if(tool.id==='saw'&&sawS&&sawS.stuck)tgt.add(V((Math.random()-.5)*.05,(Math.random()-.5)*.05,0));
-    if(tool.id==='water'){const aim=at.clone();const pos=aim.clone().add(V(.55,-.25,.75));toolObj.position.lerp(pos,Math.min(1,dt*14));toolObj.lookAt(aim);toolObj.scale.setScalar(.9)}
-    else if(tool.id==='wax'){const p_=wx&&waxStrip[wx.k]?skull.localToWorld(V().fromArray(waxStrip[wx.k].mesh.geometry.attributes.position.array,waxStrip[wx.k].n*6)):tgt;toolObj.position.lerp(p_.clone().add(V(.05,.12,.12)),Math.min(1,dt*20));toolObj.rotation.set(-.3,.2,.5);toolObj.scale.setScalar(.7)}
+    if(tool.id==='water'){const aim=at.clone();const pour=wtr?1:0;const pos=aim.clone().add(V(.45,.45-pour*.05,.55));toolObj.position.lerp(pos,Math.min(1,dt*12));toolObj.rotation.set(0,0,THREE.MathUtils.lerp(toolObj.rotation.z,pour?1.55:.25,Math.min(1,dt*8)));toolObj.scale.setScalar(1)}
+    else if(tool.id==='wax'){toolObj.position.lerp(tgt.clone().add(V(.03,.2,.1)),Math.min(1,dt*25));toolObj.rotation.set(-.5,.1,wxs?.35+Math.sin(t*14)*.12:.35);toolObj.scale.setScalar(.6)}
     else{toolObj.position.lerp(tgt,Math.min(1,dt*(dragMode?30:18)));toolObj.rotation.set(-.15,.25,tool.id==='feather'?.3+Math.sin(t*9)*.25:.25)}}
   stepFX(dt,t);
   // drops
