@@ -234,7 +234,7 @@ input[type=range]{width:100%;accent-color:var(--red);min-height:30px}
       <div class="row sharebtns"><button class="btn kakao" id="shKakao">카카오톡 공유</button><button class="btn insta" id="shareImg">인스타그램 공유</button></div>
       <div class="row sharebtns"><button class="btn ghost" id="shareLink">🔗 링크 공유</button><button class="btn ghost" id="saveImg">💾 이미지 저장</button></div>
       <div class="row sharebtns"><button class="btn ghost" id="shX">X(트위터)</button><button class="btn ghost" id="shFb">페이스북</button><button class="btn ghost" id="copyShare">문구 복사</button></div>
-      <p class="note">인스타그램 공유를 누르면 공유 목록에서 인스타(스토리·피드·DM)를 고르면 돼. 목록에 없으면 이미지가 저장되니까 인스타에서 올려줘.<br>사진 얼굴은 결과 이미지에 안 들어가고 귀여운 캐릭터로 나가. 당사자한테 상처 될 수 있으니까!</p>
+      <p class="note">카톡·인스타 공유를 누르면 결과 이미지가 만들어지고 폰 공유 목록이 떠. 거기서 카카오톡이나 인스타(스토리·피드·DM)를 고르면 이미지랑 링크가 같이 가. 목록이 안 뜨면 이미지가 저장되니까 앱에서 올려줘.<br>사진 얼굴은 결과 이미지에 안 들어가고 귀여운 캐릭터로 나가. 당사자한테 상처 될 수 있으니까!</p>
     </div>
   </div>
 
@@ -1696,19 +1696,21 @@ const shareTxt=()=>`[소심한 응징] ${$('shareTitle').textContent}! ${$('shar
 function needHits(b,lbl){if(hits)return false;b.textContent='먼저 몇 대 때려봐';setTimeout(()=>b.textContent=lbl,1200);return true}
 async function showPrev(blob){const u=URL.createObjectURL(blob),im=$('cardPrev');im.src=u;im.hidden=false;return u}
 async function doShare(b,lbl){if(needHits(b,lbl))return;const blob=await makeCard();showPrev(blob);const file=new File([blob],'소심한응징.png',{type:'image/png'});
-  try{if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],text:shareTxt()+' '+siteUrl(),title:'소심한 응징'});return}
+  try{if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],text:'소심한 응징 👊 너도 해봐 '+siteUrl(),title:'소심한 응징'});return}
     if(navigator.share){await navigator.share({text:shareTxt(),url:siteUrl(),title:'소심한 응징'});return}}catch(e){if(e&&e.name==='AbortError')return}
-  dl(blob);b.textContent='저장됨! 인스타에서 올려줘';setTimeout(()=>b.textContent=lbl,1500)}
+  dl(blob);b.textContent='이미지 저장됨! 앱에서 올려줘';setTimeout(()=>b.textContent=lbl,1500)}
 function dl(blob){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='소심한응징.png';document.body.appendChild(a);a.click();a.remove()}
 const KAKAO_SRC='https://t1.kakaocdn.net/kakao_js_sdk/2.8.2/kakao.min.js',KAKAO_SRI='sha384-zt/G7/KfaRQ9dT/QIkS0ujMtzouJqzuSJcXVQu50x0rl/+mD1dc70AeOejVbMD9E';
 function loadKakao(){return new Promise((ok,no)=>{if(window.Kakao)return ok();const sc=document.createElement('script');sc.src=KAKAO_SRC;sc.integrity=KAKAO_SRI;sc.crossOrigin='anonymous';sc.onload=ok;sc.onerror=no;document.head.appendChild(sc)})}
 async function linkShare(bt,lbl){const u=siteUrl();try{if(navigator.share){await navigator.share({title:'소심한 응징',text:'스트레스 받을 때 소심하게 응징하기 👊',url:u});return}}catch(e){if(e&&e.name==='AbortError')return}
   try{await navigator.clipboard.writeText(u);bt.textContent='링크 복사됨! 카톡에 붙여넣기'}catch(e){bt.textContent=u}setTimeout(()=>bt.textContent=lbl,1800)}
-$('shKakao').addEventListener('click',async()=>{const bt=$('shKakao'),key=(window.SOSIM_KAKAO_KEY||'').trim(),u=siteUrl();
-  if(!key)return linkShare(bt,'카카오톡 공유');
-  try{await loadKakao();if(!Kakao.isInitialized())Kakao.init(key);
-    Kakao.Share.sendDefault({objectType:'feed',content:{title:'소심한 응징',description:'얼굴 올리고, 콩! 피는 안 나고 혹이 난다',imageUrl:'https://pettyrevenge.kr/og.png',imageWidth:1200,imageHeight:630,link:{mobileWebUrl:u,webUrl:u}},
-      buttons:[{title:'나도 응징하러 가기',link:{mobileWebUrl:u,webUrl:u}}]})}catch(e){linkShare(bt,'카카오톡 공유')}});
+$('shKakao').addEventListener('click',async()=>{const bt=$('shKakao'),lbl='카카오톡 공유',key=(window.SOSIM_KAKAO_KEY||'').trim(),u=siteUrl();
+  if(needHits(bt,lbl))return;
+  if(!key)return doShare(bt,lbl);
+  try{const blob=await makeCard();showPrev(blob);await loadKakao();if(!Kakao.isInitialized())Kakao.init(key);
+    const up=await Kakao.Share.uploadImage({file:[new File([blob],'card.png',{type:'image/png'})]});const img=up.infos.original.url;
+    Kakao.Share.sendDefault({objectType:'feed',content:{title:'소심한 응징',description:'나 오늘 소심하게 응징함 👊 너도 해봐',imageUrl:img,imageWidth:1080,imageHeight:1350,link:{mobileWebUrl:u,webUrl:u}},
+      buttons:[{title:'나도 응징하러 가기',link:{mobileWebUrl:u,webUrl:u}}]})}catch(e){doShare(bt,lbl)}});
 $('shareLink').addEventListener('click',async()=>{const bt=$('shareLink'),u=siteUrl();
   try{if(navigator.share){await navigator.share({title:'소심한 응징',text:'스트레스 받을 때 소심하게 응징하기 👊',url:u});return}}catch(e){if(e&&e.name==='AbortError')return}
   try{await navigator.clipboard.writeText(u);bt.textContent='링크 복사됨!'}catch(e){bt.textContent=u}setTimeout(()=>bt.textContent='🔗 사이트 링크 공유',1500)});
