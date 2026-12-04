@@ -193,7 +193,7 @@ input[type=range]{width:100%;accent-color:var(--red);min-height:30px}
   <div class="stage" id="stage">
     <canvas id="gl" aria-label="3D 머리, 눌러서 때리기"></canvas>
     <button class="hud sndBtn" id="sndBtn" aria-pressed="true">소리 켜짐</button>
-    <button class="hud shareHud" id="shareHud">📤 공유</button>
+    <button class="hud shareHud" id="shareHud">💾 저장</button>
     <button class="hud faceBtn" id="faceBtn" aria-controls="faceDrawer" aria-expanded="false"><span>📷</span>얼굴 입히기</button>
     <div class="hud pain" hidden><small>내 스트레스 <b id="myTxt">100%</b></small><div class="bar my"><i id="myBar" style="width:100%"></i></div><small style="margin-top:8px">상대 아픔</small><div class="bar"><i id="painBar"></i></div></div>
     <div class="combo" id="combo" hidden></div>
@@ -228,12 +228,10 @@ input[type=range]{width:100%;accent-color:var(--red);min-height:30px}
       <div class="row"><button class="btn ghost" id="heal">다 낫게 하고 처음부터</button></div>
           </div>
     <div class="card">
-      <h2>결과 공유</h2>
+      <h2>저장 · 링크 공유</h2>
       <div class="share" hidden><strong id="shareTitle">아직 시작 전</strong><p id="shareSub">얼굴 하나 골라서 시작해봐</p></div>
       <canvas id="cardCv" width="1080" height="1350" hidden></canvas><img id="cardPrev" alt="결과 카드 미리보기" hidden>
-      <div class="row sharebtns"><button class="btn kakao" id="shKakao">카카오톡</button><button class="btn line" id="shLine">라인</button><button class="btn insta" id="shareImg">인스타그램</button></div>
-      <div class="row sharebtns"><button class="btn ghost" id="shX">X(트위터)</button><button class="btn ghost" id="shFb">페이스북</button><button class="btn ghost" id="copyShare">문구 복사</button></div>
-      <div class="row sharebtns"><button class="btn ghost" id="shareLink">🔗 링크 공유</button><button class="btn ghost" id="saveImg">💾 내 폰에 저장</button></div>
+      <div class="row sharebtns"><button class="btn" id="saveImg">💾 내 폰에 저장</button><button class="btn ghost" id="shareLink">🔗 사이트 링크 공유</button></div>
     </div>
   </div>
 
@@ -1703,25 +1701,25 @@ const KAKAO_SRC='https://t1.kakaocdn.net/kakao_js_sdk/2.8.2/kakao.min.js',KAKAO_
 function loadKakao(){return new Promise((ok,no)=>{if(window.Kakao)return ok();const sc=document.createElement('script');sc.src=KAKAO_SRC;sc.integrity=KAKAO_SRI;sc.crossOrigin='anonymous';sc.onload=ok;sc.onerror=no;document.head.appendChild(sc)})}
 async function linkShare(bt,lbl){const u=siteUrl();try{if(navigator.share){await navigator.share({title:'소심한 응징',text:'스트레스 받을 때 소심하게 응징하기 👊',url:u});return}}catch(e){if(e&&e.name==='AbortError')return}
   try{await navigator.clipboard.writeText(u);bt.textContent='링크 복사됨! 카톡에 붙여넣기'}catch(e){bt.textContent=u}setTimeout(()=>bt.textContent=lbl,1800)}
-$('shKakao').addEventListener('click',async()=>{const bt=$('shKakao'),lbl='카카오톡',key=(window.SOSIM_KAKAO_KEY||'').trim(),u=siteUrl();
+$('shKakao')?.addEventListener('click',async()=>{const bt=$('shKakao'),lbl='카카오톡',key=(window.SOSIM_KAKAO_KEY||'').trim(),u=siteUrl();
   if(needHits(bt,lbl))return;
   if(!key)return doShare(bt,lbl);
   try{const blob=await makeCard();showPrev(blob);await loadKakao();if(!Kakao.isInitialized())Kakao.init(key);
     const up=await Kakao.Share.uploadImage({file:[new File([blob],'card.png',{type:'image/png'})]});const img=up.infos.original.url;
     Kakao.Share.sendDefault({objectType:'feed',content:{title:'소심한 응징',description:'나 오늘 소심하게 응징함 👊 너도 해봐',imageUrl:img,imageWidth:1080,imageHeight:1350,link:{mobileWebUrl:u,webUrl:u}},
       buttons:[{title:'나도 응징하러 가기',link:{mobileWebUrl:u,webUrl:u}}]})}catch(e){doShare(bt,lbl)}});
-$('shareLink').addEventListener('click',async()=>{const bt=$('shareLink'),u=siteUrl();
+$('shareLink')?.addEventListener('click',async()=>{const bt=$('shareLink'),u=siteUrl();
   try{if(navigator.share){await navigator.share({title:'소심한 응징',text:'스트레스 받을 때 소심하게 응징하기 👊',url:u});return}}catch(e){if(e&&e.name==='AbortError')return}
   try{await navigator.clipboard.writeText(u);bt.textContent='링크 복사됨!'}catch(e){bt.textContent=u}setTimeout(()=>bt.textContent='🔗 사이트 링크 공유',1500)});
-$('shareImg').addEventListener('click',()=>doShare($('shareImg'),'인스타그램'));
-$('shLine').addEventListener('click',async()=>{const bt=$('shLine'),lbl='라인';if(needHits(bt,lbl))return;const blob=await makeCard();showPrev(blob);const file=new File([blob],'소심한응징.png',{type:'image/png'});
+$('shareImg')?.addEventListener('click',()=>doShare($('shareImg'),'인스타그램'));
+$('shLine')?.addEventListener('click',async()=>{const bt=$('shLine'),lbl='라인';if(needHits(bt,lbl))return;const blob=await makeCard();showPrev(blob);const file=new File([blob],'소심한응징.png',{type:'image/png'});
   try{if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],text:'소심한 응징 👊 너도 해봐 '+siteUrl(),title:'소심한 응징'});return}}catch(e){if(e&&e.name==='AbortError')return}
   open('https://social-plugins.line.me/lineit/share?url='+encodeURIComponent(siteUrl())+'&text='+encodeURIComponent('소심한 응징 👊 너도 해봐'),'_blank','noopener')});
-$('shareHud').addEventListener('click',()=>{if(!hits){say('먼저 몇 대 때리고 공유해!');return}showPane('pMain');doShare($('shareImg'),'인스타그램')});
+$('shareHud').addEventListener('click',()=>{if(!hits){say('먼저 몇 대 때리고 저장해!');return}showPane('pMain');$('saveImg').click();setTimeout(()=>$('cardPrev').scrollIntoView({behavior:'smooth',block:'center'}),300)});
 $('saveImg').addEventListener('click',async()=>{const b=$('saveImg');if(needHits(b,'💾 내 폰에 저장'))return;const blob=await makeCard(true);showPrev(blob);dl(blob);b.textContent='저장됨!';setTimeout(()=>b.textContent='💾 내 폰에 저장',1500)});
-$('shX').addEventListener('click',()=>{if(needHits($('shX'),'X(트위터)'))return;open('https://twitter.com/intent/tweet?text='+encodeURIComponent(shareTxt())+'&url='+encodeURIComponent(siteUrl()),'_blank','noopener')});
-$('shFb').addEventListener('click',()=>{open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(siteUrl()),'_blank','noopener')});
-$('copyShare').addEventListener('click',async()=>{const b=$('copyShare');
+$('shX')?.addEventListener('click',()=>{if(needHits($('shX'),'X(트위터)'))return;open('https://twitter.com/intent/tweet?text='+encodeURIComponent(shareTxt())+'&url='+encodeURIComponent(siteUrl()),'_blank','noopener')});
+$('shFb')?.addEventListener('click',()=>{open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(siteUrl()),'_blank','noopener')});
+$('copyShare')?.addEventListener('click',async()=>{const b=$('copyShare');
   if(!hits){b.textContent='먼저 몇 대 때려봐';setTimeout(()=>b.textContent='문구 복사',1200);return}
   const txt='소심한 응징 👊 너도 해봐 '+siteUrl();
   try{await navigator.clipboard.writeText(txt);b.textContent='복사됨!'}catch(err){b.textContent='복사 안 됨'}
