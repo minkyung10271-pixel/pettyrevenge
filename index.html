@@ -289,6 +289,7 @@ const TOOLS=[
  {id:'press',name:'꾹 찌부',col:'#ffffff',pain:2,sfx:['뿌잉!','뽀잉!','띠요옹!']},
  {id:'flick',name:'딱밤',col:'#f2c6a6',pain:1.5,sfx:[]},
  {id:'swatter',name:'파리채',col:'#e85a8a',pain:1.2,sfx:[]},
+ {id:'hyoja',name:'효자손',col:'#c8a165',pain:1.2,sfx:[]},
  {id:'water',name:'똥물',col:'#8a5a2b',pain:1,sfx:[]},
  {id:'wax',name:'눈썹 왁싱',col:'#f48fb1',pain:2,sfx:[]},
  {id:'marker',name:'매직펜',col:'#1b1b1b',pain:.6,sfx:[]},
@@ -306,6 +307,7 @@ const BEG=[
  ['제발 용서해주세요ㅠㅠㅠ','한 번만 봐주세요 흑흑','제가 다 잘못했습니다!!','무릎 꿇을게요, 지금 꿇었어요','{me}… 저 이제 사람 됐어요','법인카드로 회식 쏠게요','주말 당직 제가 다 설게요','회의 이제 안 잡을게요 영원히','퇴근 10분 전 메일 다신 안 보낼게요','제 월급 1%… 아니 2% 드릴게요','살려만 주시면 뭐든지 할게요','엉엉 우리 엄마도 날 이렇게 안 때렸어','반성의 아이콘이 되겠습니다','{me} 만세! {me} 최고! 그러니까 제발…','오늘 일은 평생 기억할게요… 좋은 쪽으로…','제 인생 최대의 실수였습니다ㅠㅠ','{me}의 넓은 마음을 믿습니다…']
 ];
 const TOOL_LINES={
+ hyoja:['아야! 잘못했어요!','손바닥 불난다!!','호오… 호오…','다시는 안 그럴게요ㅠㅠ','선생님 그만요!!','손바닥 빨개졌잖아…','반성하고 있다고요!'],
  water:['우웩!!! 이게 뭐야!!','냄새… 냄새가…!!','입에 들어갔어 우에엑','나 방금 세수했단 말이야ㅠㅠ','파리 꼬인다고!!','이거 진짜 똥이야?!'],
  wax:['으아아아악 내 눈썹!!!','거울 보기 무서워…','짝짝이 됐잖아ㅠㅠ','다시 자라는 데 한 달 걸린다고!','눈썹 없으면 표정이 안 보이잖아!'],
  flick:['이마 불난다!','딱밤은 진짜 아프다고','손가락 힘 무슨 일이야','이마에 혹 났어ㅠ','튕기지 마 튕기지 마'],
@@ -657,6 +659,10 @@ function build(id){const g=new THREE.Group();
     const f=mk(new THREE.SphereGeometry(1,40,24),M('#eaf8f4',{roughness:.7}),0,-.4,.1);f.scale.set(.22,.52,.03);g.add(f);
     const st=mk(new THREE.TorusGeometry(.2,.06,14,30,Math.PI),M('#2a8f82',{roughness:.5}),0,-.2,.1);st.rotation.x=Math.PI/2;g.add(st)}
   if(id==='tweezers'){g.userData.arms=[];[-1,1].forEach(k=>{const a=mk(new THREE.BoxGeometry(.05,1.05,.025),metal,k*.05,-.5,0);a.rotation.z=k*.07;a.userData.k=k;g.add(a);g.userData.arms.push(a)});g.add(mk(new THREE.BoxGeometry(.1,.08,.04),metal,0,-1,0))}
+  if(id==='hyoja'){const wd=M('#c8a165',{roughness:.55}),wd2=M('#a8824a',{roughness:.6});const st=mk(new THREE.CylinderGeometry(.022,.026,1.15,12),wd,0,-.5,0);g.add(st);
+    [-.2,.1,.4].forEach(y=>g.add(mk(new THREE.TorusGeometry(.026,.007,6,14),wd2,0,-.5+y,0).rotateX(Math.PI/2)));
+    const hb=new THREE.Group();hb.position.set(0,.1,0);const pm=mk(new THREE.BoxGeometry(.1,.07,.025),wd,0,0,0);hb.add(pm);
+    for(let i=0;i<4;i++){const f=mk(new THREE.CylinderGeometry(.009,.011,.07,8),wd,-.036+i*.024,.05,.012);f.rotation.x=-.6;hb.add(f)}g.add(hb);g.add(mk(new THREE.SphereGeometry(.03,10,8),M('#b31b1b'),0,-1.07,0))}
   if(id==='water'){const bk=new THREE.Group();const wm=M('#c9ccd2',{metalness:.5,roughness:.35});
     const body=mk(new THREE.CylinderGeometry(.2,.15,.3,24,1,true),new THREE.MeshStandardMaterial({color:L('#c9ccd2'),metalness:.5,roughness:.35,side:THREE.DoubleSide}),0,0,0);bk.add(body);
     bk.add(mk(new THREE.CircleGeometry(.15,24),wm,0,-.15,0).rotateX(-Math.PI/2));
@@ -701,6 +707,7 @@ function build(id){const g=new THREE.Group();
       const nl=mk(new THREE.SphereGeometry(.045,12,8),M('#ffd9d0',{roughness:.3}),0,-.03,.04);nl.scale.set(1,1.2,.35);f.add(nl);f.position.x=k*.13;f.rotation.z=-k*.35;g.add(f);g.userData.tips.push(f)})}
   if(id==='wasabi'){g.add(mk(new THREE.CylinderGeometry(.09,.09,.55,20),M('#8bc34a',{roughness:.45}),0,-.35,0));g.add(mk(new THREE.CylinderGeometry(.03,.05,.1,16),M('#f4f4f4'),0,-.02,0));
     const lab=mk(new THREE.CylinderGeometry(.092,.092,.2,20),M('#e9f5d9'),0,-.32,0);g.add(lab)}
+  if(id==='hyoja'){g.traverse(o=>{o.castShadow=false});const root=new THREE.Group();root.add(g);root.visible=false;scene.add(root);return root}
   if(id==='water'){g.traverse(o=>{o.castShadow=false});const root=new THREE.Group();root.add(g);root.userData.lip=g.userData.lip;root.visible=false;scene.add(root);return root}
   if(id==='press'||id==='weight'){g.traverse(o=>{o.castShadow=false});const root=new THREE.Group();root.add(g);root.visible=false;scene.add(root);return root}
   g.traverse(o=>{o.castShadow=false});g.scale.setScalar(.9);g.rotation.set(-.6,0,.6);const root=new THREE.Group();root.add(g);root.visible=false;scene.add(root);return root}
@@ -712,7 +719,7 @@ const models={};TOOLS.forEach(t=>models[t.id]=build(t.id));
 let toolObj=models[tool.id];
 
 // dock
-const LOCKED=new Set(['water','wax','marker','feather','egg','clipper','shock','wasabi','pimple']);let unlocked=new Set();try{unlocked=new Set(JSON.parse(sessionStorage.getItem('unl')||'[]'))}catch(e){}
+const LOCKED=new Set(['hyoja','water','wax','marker','feather','egg','clipper','shock','wasabi','pimple']);let unlocked=new Set();try{unlocked=new Set(JSON.parse(sessionStorage.getItem('unl')||'[]'))}catch(e){}
 function renderDock(){$('dock').innerHTML=TOOLS.map(t=>{const lk=LOCKED.has(t.id)&&!unlocked.has(t.id);return `<button data-t="${t.id}" aria-pressed="${t===tool}"${lk?' data-lock="1"':''}><i style="background:${t.col}"></i>${t.name}${lk?'<em>광고</em>':''}</button>`}).join('')}
 renderDock();
 // Rewarded-ad hook: replace window.showRewardedAd with your ad SDK later (call onReward() when the ad finishes)
@@ -740,7 +747,7 @@ function askUnlock(id){const t=TOOLS.find(x=>x.id===id);$('adTool').textContent=
 $('dock').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.lock){askUnlock(b.dataset.t);return}fxReleaseTool();
   const was=toolObj.visible;toolObj.visible=false;tool=TOOLS.find(t=>t.id===b.dataset.t);toolObj=models[tool.id];toolObj.visible=was;
   document.querySelectorAll('#dock button').forEach(x=>x.setAttribute('aria-pressed',x===b));
-  if(tool.id==='tweezers'){if(!fainted)enterNose()}else exitNose();if(tool.id==='pimple')enterPimple();else exitPimple();if(tool.id==='marker')enterMarker();else exitMarker();if(tool.id==='wax')enterWax();else exitWax();if(tool.id==='flick')enterFlick();else exitFlick();bigW.visible=tool.id==='weight';if(tool.id==='weight'){wGoal.set(0,1.95,0);bigW.position.copy(wGoal)}});
+  if(tool.id==='tweezers'){if(!fainted)enterNose()}else exitNose();if(tool.id==='pimple')enterPimple();else exitPimple();if(tool.id==='marker')enterMarker();else exitMarker();if(tool.id==='wax')enterWax();else exitWax();if(tool.id==='hyoja')enterHyoja();else exitHyoja();if(tool.id==='flick')enterFlick();else exitFlick();bigW.visible=tool.id==='weight';if(tool.id==='weight'){wGoal.set(0,1.95,0);bigW.position.copy(wGoal)}});
 
 // pointer
 const ray=new THREE.Raycaster(),ndc=new THREE.Vector2(),plane=new THREE.Plane(new THREE.Vector3(0,0,1),-1.25);
@@ -792,6 +799,7 @@ const SFX={
   weight(t){osc('sine',90,32,t,.45,.9,.003);noise(t,.25,.6,'lowpass',600,.7,120);osc('square',60,30,t,.2,.15,.003)},
   boom(t){osc('sine',70,28,t,.6,.8,.004);noise(t,.4,.4,'lowpass',300,.7,60)},
   flickhit(t,x=1){noise(t,.012,.9,'highpass',4500);osc('triangle',2600,900,t,.02,.5,.0008);osc('sine',1400-x*120,500,t,.035,.45,.001);osc('sine',260+x*30,70,t+.004,.12,.35+x*.12,.002);noise(t+.003,.05,.25+x*.08,'bandpass',900,1.2,300)},
+  woosh(t){noise(t,.22,.35,'bandpass',300,.8,1800)},
   swatter(t){noise(t,.06,.9,'bandpass',2600,.8,1200);noise(t,.015,.6,'highpass',6000);osc('sine',130,60,t,.06,.35,.002)},
   marker(t){noise(t,.09,.12,'bandpass',rnd(3500,5500),6)},
   giggle(t){for(let i=0;i<4;i++)osc('triangle',rnd(500,700)+i*40,rnd(800,1000),t+i*.07,.05,.07,.005)},
@@ -998,7 +1006,7 @@ function stepNose(dt,t){
   if(nGrab)toolObj.position.copy(nPtr);else toolObj.position.lerp(target,Math.min(1,dt*18));
   toolObj.rotation.set(-.2,.3,.6)}
 // ================= extra tools =================
-const DRAGT=new Set(['pimple','press','weight','tweezers','saw','knife','water','wax','marker','clipper','shock','flick','feather']);
+const DRAGT=new Set(['hyoja','pimple','press','weight','tweezers','saw','knife','water','wax','marker','clipper','shock','flick','feather']);
 let toolAt=null;
 function hh(e){setNdc(e);const hit=ray.intersectObject(headMesh)[0];if(!hit)return null;const n=hit.face.normal.clone().transformDirection(headMesh.matrixWorld);
   return {p:hit.point.clone(),uv:hit.uv.clone(),n,dir:uvToLocal(hit.uv.x,hit.uv.y),local:skull.worldToLocal(hit.point.clone())}}
@@ -1103,6 +1111,36 @@ function stepWater(dt){if(!wtr)return;wtr.t+=dt;const h=wtr.h,tgt=h.p,lip=lipWor
     if(wtr.n%5===0){registerHit(.6,1);sound('splash');buzz(14);puff(head.localToWorld(V(rnd(-.4,.4),rnd(0,.5),1.05)),V(rnd(-.1,.1),rnd(.25,.45),.1),'#9bc25a',.14,1.4)}
     head.rotation.x-=.018;head.rotation.y+=rnd(-.02,.02)}
   wtr.sayT+=dt;if(wtr.sayT>1.5){wtr.sayT=0;say(draw('t_water',TOOL_LINES.water))}}
+// --- 효자손 (손바닥 때리기)
+const palm=(()=>{const g=new THREE.Group(),sk=new THREE.MeshStandardMaterial({color:L('#f0c2a0'),roughness:.55});const sl=M('#3a2a3a',{roughness:.8});
+  const arm=mk(new THREE.CylinderGeometry(.11,.13,1.2,16),sl,0,-.62,-.05);g.add(arm);const wr=mk(new THREE.CylinderGeometry(.085,.1,.18,14),sk,0,-.06,0);g.add(wr);
+  const hp=new THREE.Group();hp.position.y=.06;g.add(hp);const pl=mk(new THREE.SphereGeometry(1,22,16),sk,0,.1,0);pl.scale.set(.14,.15,.06);hp.add(pl);
+  [[-.09,.22,.13,.25],[-.03,.255,.15,.08],[.03,.255,.15,-.05],[.09,.235,.13,-.2]].forEach(([x,y,l,r])=>{const f=mk(new THREE.CylinderGeometry(.026,.03,l,10),sk,x,y+l/2,.005);f.rotation.z=r*.5;hp.add(f);const t=mk(new THREE.SphereGeometry(.026,10,8),sk,x-Math.sin(r*.5)*l,y+l,.005);hp.add(t)});
+  const th=mk(new THREE.CylinderGeometry(.028,.032,.13,10),sk,.15,.08,.02);th.rotation.z=-1.0;hp.add(th);
+  g.userData={hp,sk,stripes:[]};g.rotation.x=-1.35;g.scale.setScalar(1.3);g.visible=false;scene.add(g);return g})();
+let hyMode=false,hy={t:0,swing:-1,miss:false,red:0,dip:0,dipV:0,side:1,cnt:0,pull:0,show:0};
+function palmPos(){return head.position.clone().add(V(.18*hy.side,-.62,1.0))}
+function enterHyoja(){if(hyMode)return;hyMode=true;palm.visible=true;hy.show=0;say(draw('hy0',['…손 내밀라고? 왜?','손바닥 맞는 거야?! 초등학생도 아니고!','살살… 살살 해 주세요…']))}
+function exitHyoja(){hyMode=false;palm.visible=false;hy.swing=-1}
+function palmStripe(){const s=mk(new THREE.BoxGeometry(.2,.022,.004),new THREE.MeshBasicMaterial({color:0xe0303a,transparent:true,opacity:.55}),rnd(-.02,.02),rnd(.02,.2),.062);s.rotation.z=rnd(-.5,.5);palm.userData.hp.add(s);palm.userData.stripes.push(s)}
+XH.hyoja={down(e){if(fainted||!hyMode||hy.swing>=0)return false;hy.swing=0;hy.miss=hy.red>.15&&Math.random()<.22;return false},move(){},up(){}};
+function stepHyoja(dt,t){if(!hyMode)return;hy.show=Math.min(1,hy.show+dt*2.5);const base=palmPos();base.y-=(1-hy.show)*1.2;
+  hy.pull+=((hy.miss&&hy.swing>=0&&hy.swing<.5?1:0)-hy.pull)*Math.min(1,dt*(hy.pull<.5?30:6));
+  hy.dipV+=(-160*hy.dip-12*hy.dipV)*dt;hy.dip+=hy.dipV*dt;
+  palm.position.copy(base).add(V(0,-hy.pull*.45-hy.dip*.12,-hy.pull*.2));palm.position.x+=Math.sin(t*23)*.006*(1+hy.red*2);palm.rotation.z=hy.side*-.15+Math.sin(t*17)*.02;
+  const c=palm.userData.sk.color;c.copy(L('#f0c2a0')).lerp(L('#ff5a5a'),Math.min(.75,hy.red));
+  if(hy.red>0)hy.red=Math.max(0,hy.red-dt*.025);
+  if(tool.id==='hyoja'&&!fainted)waxFear=Math.max(waxFear,.2);
+  const st=toolObj;let a;if(hy.swing<0)a=0;else{hy.swing+=dt;const k=hy.swing;a=k<.12?-k/.12*.2:k<.22?-.2+(k-.12)/.1*1.2:1-Math.min(1,(k-.22)/.38);
+    if(k>=.22&&!hy.hitDone){hy.hitDone=true;if(hy.miss){sound('woosh');say(pick(['헤헤 안 맞았지롱~','피했다!!','어딜!']));buzz(8)}
+      else{sound('swatter');sound('slipper');buzz([30,20,30]);hy.red=Math.min(1,hy.red+.16);hy.dipV-=3.5;hy.cnt++;palmStripe();flinchT=.5;shake=.12;registerHit(1.2);
+        for(let i=0;i<3;i++)puff(palm.position.clone().add(V(rnd(-.08,.08),.12,rnd(-.05,.05))),V(rnd(-.2,.2),rnd(.3,.5),.1),'#ffd6d6',.06,.5);
+        if(hy.cnt%2===0||Math.random()<.4){say(draw('t_hyoja',TOOL_LINES.hyoja));lastSayAt=performance.now();idleSaid=false}
+        if(hy.cnt%6===0)setTimeout(()=>{hy.side*=-1;say('…이번엔 다른 손이에요ㅠ')},700)}}
+    if(k>.6){hy.swing=-1;hy.hitDone=false;hy.miss=false}}
+  const pc=palmPos();const H=pc.clone().add(V(.75,.8,.35)),dHit=pc.clone().add(V(0,.06,0)).sub(H).normalize(),dUp=V(-.35,.85,-.25).normalize();
+  const d=dUp.clone().lerp(dHit,a).normalize(),tip=H.clone().addScaledVector(d,1.12);
+  st.visible=true;st.scale.setScalar(1);st.position.copy(tip);st.quaternion.setFromUnitVectors(V(0,-1,0),H.clone().sub(tip).normalize())}
 // --- 눈썹 왁싱
 let waxed=[0,0],waxStrip=[null,null],wx=null;
 function browPts(k){// k=0 left (smaller x), 1 right; texture px
@@ -1310,7 +1348,7 @@ function update(){
   $('shareTitle').textContent=hits?`오늘 ${hits}대 응징, 스트레스 ${Math.round(100-myStress)}% 날림`:'아직 시작 전';
   $('shareSub').textContent=hits?`최애 도구는 ${fn}, 상대는 ${begs}번 빌었다`:'얼굴 하나 골라서 시작해봐';
 }
-function reset(){shaves.length=0;waxResetAll();fxReset();myStress=100;cleared=false;combo=0;sqTarget=0;if(weight){scene.remove(weight.g);weight=null}if(talMesh){skull.remove(talMesh);talMesh=null}sealed=0;if(fainted||doomT>0){fainted=0;doomT=0;$('doom').hidden=true;if(ghost){scene.remove(ghost);ghost=null}}hits=0;painVal=0;begs=0;used={};lastStage=0;off.fill(0);Dv.set(0,0,0);Dvel.set(0,0,0);Dtarget.set(0,0,0);applyDeform();if(noseMode){exitNose();if(tool.id==='tweezers')enterNose()}
+function reset(){shaves.length=0;hy.red=0;hy.cnt=0;palm.userData.stripes.splice(0).forEach(rmObj);waxResetAll();fxReset();myStress=100;cleared=false;combo=0;sqTarget=0;if(weight){scene.remove(weight.g);weight=null}if(talMesh){skull.remove(talMesh);talMesh=null}sealed=0;if(fainted||doomT>0){fainted=0;doomT=0;$('doom').hidden=true;if(ghost){scene.remove(ghost);ghost=null}}hits=0;painVal=0;begs=0;used={};lastStage=0;off.fill(0);Dv.set(0,0,0);Dvel.set(0,0,0);Dtarget.set(0,0,0);applyDeform();if(noseMode){exitNose();if(tool.id==='tweezers')enterNose()}
   mx.clearRect(0,0,W,H);extras.splice(0).forEach(m=>skull.remove(m));fxs.splice(0).forEach(f=>f.m.parent&&f.m.parent.remove(f.m));drawBase();update()}
 $('heal').addEventListener('click',reset);
 $('mkHud').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.id==='mkClear'){ix.clearRect(0,0,W,H);compose();say('휴… 지워졌다');return}
@@ -1416,19 +1454,19 @@ function loop(){
   skull.scale.set((1+q)*(1+sq*.8)*(1-sx),(1.12-q*1.4)*(1-sq)*(1+sx*.45),(1+q)*(1+sq*.55)*(1+sx*.35));head.position.y-=.7*sq;if(bigW.visible)head.rotation.z+=bigW.position.x*.35*Math.max(0,sq);
   shake=Math.max(0,shake-dt*.9);
   flushInk();if(mkMode)stepMarker();if(fkMode)stepFlick(dt,t);
-  if(wxMode)stepWax(dt);zoomK+=(((noseMode||pmMode||mkMode||wxMode)?1:0)-zoomK)*Math.min(1,dt*4);if(noseMode)stepNose(dt,t);if(pmMode)stepPimple(dt,t);
+  if(wxMode)stepWax(dt);stepHyoja(dt,t);zoomK+=(((noseMode||pmMode||mkMode||wxMode)?1:0)-zoomK)*Math.min(1,dt*4);if(noseMode)stepNose(dt,t);if(pmMode)stepPimple(dt,t);
   camera.position.lerpVectors(camBase,camZoom,zoomK);camera.position.x+=(Math.random()-.5)*shake;camera.position.y+=(Math.random()-.5)*shake;
   tmp.copy(lookBase).lerp(lookZoom,zoomK);camera.lookAt(tmp);
   if(performance.now()-lastHitAt>1100&&!$('combo').hidden)$('combo').hidden=true;
   if(hits&&!idleSaid&&!fainted&&!sealed&&!grab&&!wDrag&&!nGrab&&performance.now()-lastHitAt>5500){idleSaid=true;say(draw('idle'+(stageOf()>=2?1:0),IDLE[stageOf()>=2?1:0]).replace(/\{me\}/g,meName()))}
   // tool
   strikeT+=dt;const c=strikeT<.07?strikeT/.07:Math.max(0,1-(strikeT-.07)/.25);
-  if(!noseMode&&tool.id!=='press'&&tool.id!=='weight'&&tool.id!=='flick'&&tool.id!=='pimple'){tmp.copy(hover).add({x:.25,y:.25,z:.35});toolObj.position.lerpVectors(tmp,contact,c);
+  if(!noseMode&&tool.id!=='press'&&tool.id!=='weight'&&tool.id!=='flick'&&tool.id!=='pimple'&&tool.id!=='hyoja'){tmp.copy(hover).add({x:.25,y:.25,z:.35});toolObj.position.lerpVectors(tmp,contact,c);
   toolObj.rotation.set(-(1-c)*.5,(1-c)*.35,(1-c)*.45);}
   if(tool.id==='press'){toolObj.scale.setScalar(.42);const anchor=grab?grab.cur:(ring.visible?ring.position:hover);toolObj.position.lerp(anchor.clone().addScaledVector(camDir(),-.14).add(V(.1,-.08,0)),Math.min(1,dt*22));toolObj.rotation.set(1.25,0,.3)}else{ring.visible=false;if((tool.id!=='tweezers'||!noseMode)&&tool.id!=='pimple')toolObj.scale.setScalar(1)}
   if(!grab)ring.scale.setScalar(1);
   if(tool.id==='weight')toolObj.visible=false;
-  if(XH[tool.id]&&tool.id!=='pimple'&&tool.id!=='flick'){toolObj.scale.setScalar(tool.id==='flick'?.7:.8);const at=toolAt||hover;const tgt=at.clone();
+  if(XH[tool.id]&&tool.id!=='pimple'&&tool.id!=='flick'&&tool.id!=='hyoja'){toolObj.scale.setScalar(tool.id==='flick'?.7:.8);const at=toolAt||hover;const tgt=at.clone();
     if(tool.id==='flick'&&fl)tgt.addScaledVector(fl.n,.05+fl.charge*.35);
     if(tool.id==='saw'&&sawS&&sawS.stuck)tgt.add(V((Math.random()-.5)*.05,(Math.random()-.5)*.05,0));
     if(tool.id==='water'){const aim=at.clone();const pour=wtr?1:0;const pos=aim.clone().add(V(.45,.45-pour*.05,.55));toolObj.position.lerp(pos,Math.min(1,dt*12));toolObj.rotation.set(0,0,THREE.MathUtils.lerp(toolObj.rotation.z,pour?1.55:.25,Math.min(1,dt*8)));toolObj.scale.setScalar(1)}
