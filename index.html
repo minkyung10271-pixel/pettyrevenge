@@ -811,7 +811,7 @@ function stepPluck(dt){const P=pluck;P.t+=dt;const t=P.t;
     if(t>1.15)toolObj.position.addScaledVector(P.vel,dt*.25)}
   if(t>2.25){scene.remove(P.g);pluck=null;zoomK=0}}
 let sq=0,sqv=0,sqTarget=0,pressing=false,pressT=0,shake=0,combo=0,lastHitAt=0,myStress=100,cleared=false,weight=null;
-function confetti(n){const cols=['#ff4b3e','#ffd23a','#3fc1b0','#4a86e8','#ff8ad0','#ffffff'];
+function confetti(n){return;const cols=['#ff4b3e','#ffd23a','#3fc1b0','#4a86e8','#ff8ad0','#ffffff'];
   for(let i=0;i<n;i++){const d=document.createElement('i');d.className='cf';d.style.left=(Math.random()*100)+'%';d.style.background=pick(cols);
     d.style.setProperty('--dx',(Math.random()*160-80)+'px');d.style.setProperty('--r',(Math.random()*720-360)+'deg');d.style.animationDuration=(1.1+Math.random()*.9)+'s';
     stage.appendChild(d);setTimeout(()=>d.remove(),2100)}}
