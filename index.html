@@ -104,7 +104,8 @@ h1{font:400 clamp(44px,7vw,72px)/1 "East Sea Dokdo","Black Han Sans",sans-serif;
 .dock button i{width:22px;height:22px;border-radius:50%;box-shadow:inset -3px -4px 6px rgba(0,0,0,.25),inset 3px 3px 5px rgba(255,255,255,.6)}
 .dock button[aria-pressed=true]{background:#5a0a0f;color:#fff;box-shadow:inset 0 0 0 1px #b3121b,0 0 18px -4px rgba(209,21,31,.6)}
 button:focus-visible,input:focus-visible{outline:3px solid #ffcf3a;outline-offset:2px}
-.bubble{position:absolute;left:0;top:0;transform:translate(-10%,-100%);background:#efe6d8;color:#1a0f0c;border-radius:16px;padding:10px 16px;font:400 20px/1.25 "Black Han Sans",sans-serif;box-shadow:0 10px 24px -10px rgba(0,0,0,.35);opacity:0;transition:opacity .2s;pointer-events:none;width:max-content;max-width:min(260px,68vw);text-wrap:balance;z-index:5}
+.bubble{position:absolute;left:0;top:0;transform:translate(-10%,-100%);background:#efe6d8;color:#1a0f0c;border-radius:16px;padding:10px 16px;font:400 20px/1.25 "Black Han Sans",sans-serif;box-shadow:0 10px 24px -10px rgba(0,0,0,.35);opacity:0;transition:opacity .2s;pointer-events:none;width:max-content;max-width:min(260px,68vw);text-wrap:balance;z-index:2!important}
+.stage>.hud{z-index:3}
 @media(max-width:720px){.bubble{font-size:17px;padding:8px 13px}}
 .bubble.on{opacity:1}
 .bubble::after{content:"";position:absolute;left:24px;bottom:-12px;border:8px solid transparent;border-top:12px solid #efe6d8;border-bottom:0}
@@ -244,7 +245,7 @@ input[type=range]{width:100%;accent-color:var(--red);min-height:30px}
     <div class="hud noseHud mkHud" id="mkHud" hidden><button data-c="#141418" aria-pressed="true"><i style="background:#141418"></i></button><button data-c="#c8141e" aria-pressed="false"><i style="background:#c8141e"></i></button><button data-c="#1e46c8" aria-pressed="false"><i style="background:#1e46c8"></i></button><button data-c="#f4f4f4" aria-pressed="false"><i style="background:#f4f4f4"></i></button><span class="sep"></span><button data-w="4" aria-pressed="false">가늘게</button><button data-w="7" aria-pressed="true">보통</button><button data-w="14" aria-pressed="false">굵게</button><span class="sep"></span><button id="mkClear">다 지우기</button></div>
     <div class="hud noseHud" id="noseHud" hidden><span>남은 코털 <b id="nhN">0</b></span><button id="nhRe">다시 자라게</button><button id="nhOut">확대 끝</button></div>
     <div class="clear" id="clear" hidden>스트레스 0%<small>오늘 할 만큼 했다</small></div>
-    <div class="hud count"><small>응징</small><b id="hitN">0</b><small id="begN">0번 빎</small></div>
+    <div class="hud count" id="countBox"><small>응징</small><b id="hitN">0</b><small id="begN">0번 빎</small></div>
     <div class="bubble" id="bubble"></div>
     <div class="hud doom" id="doom" hidden></div>
     <div class="hud catBar" id="catBar" role="tablist" aria-label="도구 종류"></div>
@@ -1818,7 +1819,11 @@ function loop(){
   renderer.render(scene,camera);
   // bubble anchor
   tmp.set(.75,1.35,0);head.localToWorld(tmp);tmp.project(camera);
-  const b=$('bubble'),SW=stage.clientWidth,bw=b.offsetWidth,bh=b.offsetHeight;let bl=(tmp.x+1)/2*SW,bt=(1-tmp.y)/2*stage.clientHeight;bl=Math.max(8+bw*.1,Math.min(SW-8-bw*.9,bl));bt=Math.max(bh+10,bt);b.style.left=bl+'px';b.style.top=bt+'px';
+  const b=$('bubble'),SW=stage.clientWidth,bw=b.offsetWidth,bh=b.offsetHeight;let bl=(tmp.x+1)/2*SW,bt=(1-tmp.y)/2*stage.clientHeight;bl=Math.max(8+bw*.1,Math.min(SW-8-bw*.9,bl));bt=Math.max(bh+10,bt);
+  {const sr=stage.getBoundingClientRect();let guard=0,moved=true;while(moved&&guard++<4){moved=false;const x0=bl-bw*.1,x1=x0+bw,y0=bt-bh,y1=bt;
+    for(const id of ['sndBtn','faceBtn','shareHud','countBox']){const el=$(id);if(!el||el.hidden||!el.offsetParent)continue;const r=el.getBoundingClientRect(),rx0=r.left-sr.left-6,rx1=r.right-sr.left+6,ry0=r.top-sr.top-6,ry1=r.bottom-sr.top+6;
+      if(x0<rx1&&x1>rx0&&y0<ry1&&y1>ry0){bt=ry1+bh+4;moved=true}}}}
+  b.style.left=bl+'px';b.style.top=bt+'px';
   requestAnimationFrame(loop);
 }
 function makeGhost(){const g=new THREE.Group();
@@ -1863,7 +1868,7 @@ function newCurse(){const custom=$('tCustom').value.trim();talWho=$('tWho').valu
 
 $('tDraw').addEventListener('click',newCurse);
 $('tStick').addEventListener('click',()=>{if(!talCurse)newCurse();
-  if(!talMesh){talMesh=new THREE.Mesh(new THREE.PlaneGeometry(.44,.88),new THREE.MeshStandardMaterial({map:talTex,roughness:.75,side:THREE.DoubleSide}));talMesh.castShadow=true;skull.add(talMesh)}
+  if(!talMesh){talMesh=new THREE.Mesh(new THREE.PlaneGeometry(.44,.88),new THREE.MeshStandardMaterial({map:talTex,roughness:.75,side:THREE.DoubleSide,depthTest:false}));talMesh.renderOrder=20;talMesh.castShadow=true;skull.add(talMesh)}
   const top=onHead(.25,.66,1.1);talTo=top.clone().add(new THREE.Vector3(0,-.4,.05));talBaseRot=(Math.random()-.5)*.2;
   talMesh.rotation.set(-.12,0,talBaseRot);
   skull.updateMatrixWorld();talFrom=skull.worldToLocal(camera.position.clone().lerp(new THREE.Vector3(0,.4,0),.6));talFly=0;
