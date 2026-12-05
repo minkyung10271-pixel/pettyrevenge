@@ -104,7 +104,8 @@ h1{font:400 clamp(44px,7vw,72px)/1 "East Sea Dokdo","Black Han Sans",sans-serif;
 .dock button i{width:22px;height:22px;border-radius:50%;box-shadow:inset -3px -4px 6px rgba(0,0,0,.25),inset 3px 3px 5px rgba(255,255,255,.6)}
 .dock button[aria-pressed=true]{background:#5a0a0f;color:#fff;box-shadow:inset 0 0 0 1px #b3121b,0 0 18px -4px rgba(209,21,31,.6)}
 button:focus-visible,input:focus-visible{outline:3px solid #ffcf3a;outline-offset:2px}
-.bubble{position:absolute;left:0;top:0;transform:translate(-10%,-100%);background:#efe6d8;color:#1a0f0c;border-radius:16px;padding:10px 16px;font:400 20px/1.25 "Black Han Sans",sans-serif;box-shadow:0 10px 24px -10px rgba(0,0,0,.35);opacity:0;transition:opacity .2s;pointer-events:none;max-width:260px;text-wrap:balance}
+.bubble{position:absolute;left:0;top:0;transform:translate(-10%,-100%);background:#efe6d8;color:#1a0f0c;border-radius:16px;padding:10px 16px;font:400 20px/1.25 "Black Han Sans",sans-serif;box-shadow:0 10px 24px -10px rgba(0,0,0,.35);opacity:0;transition:opacity .2s;pointer-events:none;width:max-content;max-width:min(260px,68vw);text-wrap:balance;z-index:5}
+@media(max-width:720px){.bubble{font-size:17px;padding:8px 13px}}
 .bubble.on{opacity:1}
 .bubble::after{content:"";position:absolute;left:24px;bottom:-12px;border:8px solid transparent;border-top:12px solid #efe6d8;border-bottom:0}
 .fx{position:absolute;pointer-events:none;font:400 34px "Black Han Sans",sans-serif;color:#ffd23a;-webkit-text-stroke:2.5px #3a1d0c;paint-order:stroke;animation:fx .8s forwards;transform:translate(-50%,-50%);white-space:nowrap}
@@ -1817,7 +1818,7 @@ function loop(){
   renderer.render(scene,camera);
   // bubble anchor
   tmp.set(.75,1.35,0);head.localToWorld(tmp);tmp.project(camera);
-  const b=$('bubble');b.style.left=((tmp.x+1)/2*stage.clientWidth)+'px';b.style.top=((1-tmp.y)/2*stage.clientHeight)+'px';
+  const b=$('bubble'),SW=stage.clientWidth,bw=b.offsetWidth,bh=b.offsetHeight;let bl=(tmp.x+1)/2*SW,bt=(1-tmp.y)/2*stage.clientHeight;bl=Math.max(8+bw*.1,Math.min(SW-8-bw*.9,bl));bt=Math.max(bh+10,bt);b.style.left=bl+'px';b.style.top=bt+'px';
   requestAnimationFrame(loop);
 }
 function makeGhost(){const g=new THREE.Group();
@@ -1841,6 +1842,7 @@ const TCURSES={
 let tCat='all';
 const talC=document.createElement('canvas');talC.width=360;talC.height=720;$('talPaper').appendChild(talC);
 const talTex=new THREE.CanvasTexture(talC);talTex.encoding=THREE.sRGBEncoding;talTex.anisotropy=renderer.capabilities.getMaxAnisotropy();
+function wrapWords(c,txt,maxW){const ws=txt.split(/\s+/).filter(Boolean),out=[];let line='';for(const w of ws){const t=line?line+' '+w:w;if(c.measureText(t).width<=maxW)line=t;else{if(line)out.push(line);if(c.measureText(w).width>maxW){out.push(...wrapLines(c,w,maxW));line=out.pop()}else line=w}}if(line)out.push(line);return out}
 function wrapLines(c,txt,maxW){const out=[];let line='';for(const ch of txt){if(c.measureText(line+ch).width>maxW&&line){out.push(line);line=ch.trim()?ch:''}else line+=ch}if(line)out.push(line);return out}
 function drawTal(){const c=talC.getContext('2d'),W=360,H=720,red='#c8231b';
   const g=c.createLinearGradient(0,0,0,H);g.addColorStop(0,'#f7da55');g.addColorStop(1,'#e9bd2c');c.fillStyle=g;c.fillRect(0,0,W,H);
@@ -1849,9 +1851,10 @@ function drawTal(){const c=talC.getContext('2d'),W=360,H=720,red='#c8231b';
   c.fillStyle=red;c.textAlign='center';c.textBaseline='middle';c.font='400 64px "Black Han Sans",serif';
   ['勅','令'].forEach((ch,i)=>c.fillText(ch,W/2,96+i*72));
   c.lineWidth=5;c.strokeStyle=red;c.beginPath();c.moveTo(W/2,180);for(let y=180;y<250;y+=10)c.lineTo(W/2+(y%20?18:-18),y);c.stroke();
-  c.font='400 44px "Nanum Pen Script",cursive';c.fillStyle='#5a1208';c.fillText((talWho||'스트레스 주범')+'에게',W/2,290);
-  c.font='400 50px "Nanum Pen Script",cursive';c.fillStyle=red;const ls=wrapLines(c,talCurse||'부적 쓰기를 눌러라',W-90);
-  ls.slice(0,5).forEach((l,i)=>c.fillText(l,W/2,370+i*52-(Math.min(ls.length,5)-1)*20));
+  const maxW=W-84,who=(talWho||'스트레스 주범')+'에게';let fs=44;c.font=`400 ${fs}px "Nanum Pen Script",cursive`;while(c.measureText(who).width>maxW&&fs>20){fs-=2;c.font=`400 ${fs}px "Nanum Pen Script",cursive`}
+  c.fillStyle='#5a1208';c.fillText(who,W/2,290);
+  let cs=50,ls;for(;;){c.font=`400 ${cs}px "Nanum Pen Script",cursive`;ls=wrapWords(c,talCurse||'부적 쓰기를 눌러라',maxW);if((ls.length<=4&&ls.every(l=>c.measureText(l).width<=maxW))||cs<=24)break;cs-=2}
+  c.fillStyle=red;const lh=cs*1.12,n=Math.min(ls.length,5),y0=Math.max(290+fs*.6+cs*.7,440-(n-1)*lh/2);ls.slice(0,5).forEach((l,i)=>c.fillText(l,W/2,y0+i*lh));
   c.save();c.translate(W/2,H-110);c.rotate(-.12);c.strokeStyle=red;c.lineWidth=5;c.strokeRect(-48,-48,96,96);c.font='400 34px "Black Han Sans",sans-serif';c.fillStyle=red;c.fillText('소심',0,-16);c.fillText('응징',0,22);c.restore();
   talTex.needsUpdate=true}
 function newCurse(){const custom=$('tCustom').value.trim();talWho=$('tWho').value.trim()||'스트레스 주범';
