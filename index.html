@@ -917,10 +917,15 @@ let ac;
 // ---- haptics (Android: Vibration API / iOS 18+: switch-checkbox haptic trick)
 const hapSw=document.createElement('label');hapSw.style.cssText='position:fixed;left:-9999px;top:0;opacity:0';hapSw.innerHTML='<input type="checkbox" switch>';document.body.appendChild(hapSw);
 let hapOn=true;
-let inGesture=false;['pointerdown','pointerup','click','touchend'].forEach(ev=>document.addEventListener(ev,()=>{inGesture=true;setTimeout(()=>inGesture=false,0)},{capture:true}));
-const canVib=!!navigator.vibrate&&!/iPhone|iPad|iPod/.test(navigator.userAgent);
+let inGesture=false,hapPend=0;
+function hapClick(){try{const l=document.createElement('label');l.style.cssText='position:fixed;left:0;top:0;width:1px;height:1px;opacity:0;pointer-events:none;overflow:hidden';l.innerHTML='<input type="checkbox" switch style="all:initial;appearance:auto">';document.body.appendChild(l);l.click();l.remove()}catch(e){try{hapSw.click()}catch(_){}}}
+['pointerdown','pointerup','click','touchstart','touchend'].forEach(ev=>document.addEventListener(ev,()=>{inGesture=true;
+  if(hapPend&&(ev==='pointerup'||ev==='touchend'||ev==='click')&&performance.now()-hapPend<900){hapPend=0;if(hapOn&&!canVib0())hapClick()}
+  setTimeout(()=>inGesture=false,0)},{capture:true}));
+function canVib0(){return !!navigator.vibrate&&!/iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent)}
+const canVib=canVib0();
 function buzz(p){if(!hapOn)return;if(canVib){try{navigator.vibrate(p)}catch(e){}return}
-  if(inGesture){try{hapSw.click()}catch(e){}}}
+  if(inGesture){hapPend=0;hapClick()}else hapPend=performance.now()}
 let greeted=false;
 document.addEventListener('pointerdown',()=>{if(greeted)return;greeted=true;buzz([40,60,40,60,120])},{capture:true,once:false});
 // ---- cartoon SFX (Web Audio synth)
@@ -1677,7 +1682,18 @@ $('mkHud').addEventListener('click',e=>{const b=e.target.closest('button');if(!b
   if(b.dataset.c){mkCol=b.dataset.c;$('mkHud').querySelectorAll('[data-c]').forEach(x=>x.setAttribute('aria-pressed',x===b))}
   if(b.dataset.w){mkW=+b.dataset.w;$('mkHud').querySelectorAll('[data-w]').forEach(x=>x.setAttribute('aria-pressed',x===b))}});
 $('sndBtn').addEventListener('click',()=>{sfxOn=!sfxOn;const b=$('sndBtn');b.setAttribute('aria-pressed',sfxOn);b.textContent=sfxOn?'소리 켜짐':'소리 꺼짐';if(sfxOn)sound('hammer')});
-document.addEventListener('pointerdown',()=>{try{if(sfxOn)actx()}catch(e){}},{capture:true});
+// iOS: 무음 스위치 켜져 있어도 소리 나게 (playback 세션) + 제스처마다 오디오 잠금 해제
+try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}
+const silentAud=(()=>{const sr=8000,n=800,b=new ArrayBuffer(44+n*2),v=new DataView(b);const w=(o,str)=>{for(let i=0;i<str.length;i++)v.setUint8(o+i,str.charCodeAt(i))};
+  w(0,'RIFF');v.setUint32(4,36+n*2,true);w(8,'WAVE');w(12,'fmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,sr,true);v.setUint32(28,sr*2,true);v.setUint16(32,2,true);v.setUint16(34,16,true);w(36,'data');v.setUint32(40,n*2,true);
+  const a=new Audio(URL.createObjectURL(new Blob([b],{type:'audio/wav'})));a.loop=true;a.setAttribute('playsinline','');a.preload='auto';return a})();
+let audUnlocked=false;
+function unlockAudio(){if(!sfxOn)return;try{try{if(navigator.audioSession&&navigator.audioSession.type!=='playback')navigator.audioSession.type='playback'}catch(e){}
+  actx();if(ac.state!=='running')ac.resume();
+  if(!audUnlocked){const b=ac.createBuffer(1,1,22050),src=ac.createBufferSource();src.buffer=b;src.connect(ac.destination);src.start(0);
+    const pr=silentAud.play();if(pr&&pr.then)pr.then(()=>{audUnlocked=true}).catch(()=>{})}}catch(e){}}
+['pointerdown','touchstart','touchend','click','keydown'].forEach(ev=>document.addEventListener(ev,unlockAudio,{capture:true,passive:true}));
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&ac&&ac.state!=='running'&&sfxOn){try{ac.resume()}catch(e){}}});
 $('nhRe').addEventListener('click',()=>{if(!noseMode)return;spawnNose();say(draw('regrow',['어… 다시 자란다…','코털 부활!','왜 하필 지금 자라냐고']))});
 $('nhOut').addEventListener('click',()=>{const b=document.querySelector('#dock button[data-t="hammer"]');b&&b.click()});
 
