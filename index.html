@@ -933,7 +933,7 @@ let sfxOn=true,master=null,noiseBuf=null;
 function actx(){if(!ac){ac=new (window.AudioContext||window.webkitAudioContext)();const comp=ac.createDynamicsCompressor();comp.threshold.value=-14;comp.ratio.value=4;
   master=ac.createGain();master.gain.value=.9;master.connect(comp).connect(ac.destination);
   noiseBuf=ac.createBuffer(1,ac.sampleRate*.5,ac.sampleRate);const d=noiseBuf.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1}
-  if(ac.state==='suspended')ac.resume();return ac}
+  if(ac.state!=='running'){try{ac.resume()}catch(e){}}return ac}
 const rnd=(a,b)=>a+Math.random()*(b-a);
 function env(g,t,a,peak,dec){g.gain.setValueAtTime(0.0001,t);g.gain.exponentialRampToValueAtTime(peak,t+a);g.gain.exponentialRampToValueAtTime(0.0001,t+a+dec)}
 function osc(type,f0,f1,t,dur,peak,a=.004,dest=master){const o=ac.createOscillator(),g=ac.createGain();o.type=type;o.frequency.setValueAtTime(f0,t);if(f1)o.frequency.exponentialRampToValueAtTime(f1,t+dur);env(g,t,a,peak,dur);o.connect(g).connect(dest);o.start(t);o.stop(t+a+dur+.02);return o}
@@ -1681,7 +1681,7 @@ $('heal').addEventListener('click',reset);
 $('mkHud').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.id==='mkClear'){ix.clearRect(0,0,W,H);compose();say('휴… 지워졌다');return}
   if(b.dataset.c){mkCol=b.dataset.c;$('mkHud').querySelectorAll('[data-c]').forEach(x=>x.setAttribute('aria-pressed',x===b))}
   if(b.dataset.w){mkW=+b.dataset.w;$('mkHud').querySelectorAll('[data-w]').forEach(x=>x.setAttribute('aria-pressed',x===b))}});
-$('sndBtn').addEventListener('click',()=>{sfxOn=!sfxOn;const b=$('sndBtn');b.setAttribute('aria-pressed',sfxOn);b.textContent=sfxOn?'소리 켜짐':'소리 꺼짐';if(sfxOn)sound('hammer')});
+$('sndBtn').addEventListener('click',()=>{if(sfxOn&&ac&&ac.state!=='running'){audUnlocked=false;unlockAudio();setTimeout(()=>sound('hammer'),60);return}sfxOn=!sfxOn;const b=$('sndBtn');b.setAttribute('aria-pressed',sfxOn);b.textContent=sfxOn?'소리 켜짐':'소리 꺼짐';if(sfxOn){audUnlocked=false;unlockAudio();sound('hammer')}});
 // iOS: 무음 스위치 켜져 있어도 소리 나게 (playback 세션) + 제스처마다 오디오 잠금 해제
 try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}
 const silentAud=(()=>{const sr=8000,n=800,b=new ArrayBuffer(44+n*2),v=new DataView(b);const w=(o,str)=>{for(let i=0;i<str.length;i++)v.setUint8(o+i,str.charCodeAt(i))};
@@ -1693,6 +1693,7 @@ function unlockAudio(){if(!sfxOn)return;try{try{if(navigator.audioSession&&navig
   if(!audUnlocked){const b=ac.createBuffer(1,1,22050),src=ac.createBufferSource();src.buffer=b;src.connect(ac.destination);src.start(0);
     const pr=silentAud.play();if(pr&&pr.then)pr.then(()=>{audUnlocked=true}).catch(()=>{})}}catch(e){}}
 ['pointerdown','touchstart','touchend','click','keydown'].forEach(ev=>document.addEventListener(ev,unlockAudio,{capture:true,passive:true}));
+setInterval(()=>{const b=$('sndBtn');if(!b||!sfxOn||!ac)return;const off=ac.state!=='running';b.textContent=off?'🔇 눌러서 소리 켜기':'소리 켜짐';b.style.outline=off?'2px solid #ffcf3a':''},700);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&ac&&ac.state!=='running'&&sfxOn){try{ac.resume()}catch(e){}}});
 $('nhRe').addEventListener('click',()=>{if(!noseMode)return;spawnNose();say(draw('regrow',['어… 다시 자란다…','코털 부활!','왜 하필 지금 자라냐고']))});
 $('nhOut').addEventListener('click',()=>{const b=document.querySelector('#dock button[data-t="hammer"]');b&&b.click()});
