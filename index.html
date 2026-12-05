@@ -930,8 +930,8 @@ let greeted=false;
 document.addEventListener('pointerdown',()=>{if(greeted)return;greeted=true;buzz([40,60,40,60,120])},{capture:true,once:false});
 // ---- cartoon SFX (Web Audio synth)
 let sfxOn=true,master=null,noiseBuf=null;
-function actx(){if(!ac){ac=new (window.AudioContext||window.webkitAudioContext)();const comp=ac.createDynamicsCompressor();comp.threshold.value=-14;comp.ratio.value=4;
-  master=ac.createGain();master.gain.value=.9;master.connect(comp).connect(ac.destination);
+function actx(){if(!ac){ac=new (window.AudioContext||window.webkitAudioContext)();const comp=ac.createDynamicsCompressor();comp.threshold.value=-10;comp.ratio.value=3;
+  master=ac.createGain();master.gain.value=1.25;master.connect(comp).connect(ac.destination);
   noiseBuf=ac.createBuffer(1,ac.sampleRate*.5,ac.sampleRate);const d=noiseBuf.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1}
   if(ac.state!=='running'){try{ac.resume()}catch(e){}}return ac}
 const rnd=(a,b)=>a+Math.random()*(b-a);
@@ -1007,7 +1007,15 @@ function sound(k,x){if(!sfxOn)return;try{actx();const t=ac.currentTime+.005;(SFX
 // reactions
 const hv=new THREE.Vector2(),hr=new THREE.Vector2();let squash=0,bubbleT;
 let lastSayAt=0,idleSaid=true;
-function say(txt){const b=$('bubble');b.textContent=txt;b.classList.add('on');clearTimeout(bubbleT);bubbleT=setTimeout(()=>b.classList.remove('on'),Math.min(4200,1500+txt.length*70))}
+// ---- 사람 목소리 (TTS) — 도구 효과음보다 작게
+const TTS=window.speechSynthesis;let koVoice=null,lastSpeak=0,sayAt=0;
+function pickVoice(){if(!TTS)return;const vs=TTS.getVoices().filter(v=>/^ko/i.test(v.lang));koVoice=vs.find(v=>/yuna|유나|sora|google/i.test(v.name))||vs[0]||null}
+if(TTS){pickVoice();TTS.onvoiceschanged=pickVoice}
+function speak(txt,urgent){if(!TTS||!sfxOn)return;const t=String(txt).replace(/[\u{1F300}-\u{1FAFF}☀-➿]/gu,'').replace(/…+/g,', ').replace(/[~♡♥]/g,'').trim();if(!t)return;
+  const now=performance.now();if(!urgent&&TTS.speaking&&now-lastSpeak<500)return;
+  try{TTS.cancel();const u=new SpeechSynthesisUtterance(t.slice(0,60));u.lang='ko-KR';if(koVoice)u.voice=koVoice;u.volume=.55;u.rate=1.12;u.pitch=1.15+Math.random()*.25;TTS.speak(u);lastSpeak=now}catch(e){}}
+const OUCH=['으악!','아야!','악!','아파!','미안해!','잘못했어!','으아악!','아얏!','살려줘!','억!'];
+function say(txt){sayAt=performance.now();speak(txt);const b=$('bubble');b.textContent=txt;b.classList.add('on');clearTimeout(bubbleT);bubbleT=setTimeout(()=>b.classList.remove('on'),Math.min(4200,1500+txt.length*70))}
 let lastStage=0;
 let noseTex=null,pluck=null,zoomK=0;
 const camBase=new THREE.Vector3(0,.2,5.6),lookBase=new THREE.Vector3(0,.05,0),camZoom=new THREE.Vector3(),lookZoom=new THREE.Vector3();
@@ -1044,7 +1052,7 @@ function confetti(n){return;const cols=['#ff4b3e','#ffd23a','#3fc1b0','#4a86e8',
     stage.appendChild(d);setTimeout(()=>d.remove(),2100)}}
 const ONO=new Set(['뽁!','띠요옹!','콰직!!','쿵!!','콰앙!!']);
 function fxText(txt,x,y,cls){return;if(ONO.has(txt)||TOOLS.some(t=>t.sfx.includes(txt)))return;const f=document.createElement('div');f.className='fx'+(cls?' '+cls:'');f.textContent=txt;f.style.left=x+'px';f.style.top=y+'px';stage.appendChild(f);setTimeout(()=>f.remove(),900)}
-function registerHit(power,soft){const now=performance.now();if(rig&&!soft)flinchT=.22+Math.min(.2,power*.05);combo=now-lastHitAt<900?combo+1:1;lastHitAt=now;window._combo=combo;
+function registerHit(power,soft){const now=performance.now();if(!soft&&power>=.8){const h0=now;setTimeout(()=>{if(sayAt<h0&&performance.now()-lastSpeak>650)speak(OUCH[Math.random()*OUCH.length|0],1)},140)}if(rig&&!soft)flinchT=.22+Math.min(.2,power*.05);combo=now-lastHitAt<900?combo+1:1;lastHitAt=now;window._combo=combo;
   hits++;painVal+=tool.pain;used[tool.id]=(used[tool.id]||0)+1;shake=Math.min(.18,shake+power*.035);
   myStress=Math.max(0,myStress-power*(1.6+Math.min(combo,20)*.12));
   buzz(power>=4?[80,40,160]:power>=2.5?[50,30,70]:Math.min(60,14*power));if(combo>0&&combo%10===0)setTimeout(()=>buzz([30,40,30,40,30]),120)
@@ -1681,7 +1689,7 @@ $('heal').addEventListener('click',reset);
 $('mkHud').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.id==='mkClear'){ix.clearRect(0,0,W,H);compose();say('휴… 지워졌다');return}
   if(b.dataset.c){mkCol=b.dataset.c;$('mkHud').querySelectorAll('[data-c]').forEach(x=>x.setAttribute('aria-pressed',x===b))}
   if(b.dataset.w){mkW=+b.dataset.w;$('mkHud').querySelectorAll('[data-w]').forEach(x=>x.setAttribute('aria-pressed',x===b))}});
-$('sndBtn').addEventListener('click',()=>{if(sfxOn&&ac&&ac.state!=='running'){audUnlocked=false;unlockAudio();setTimeout(()=>sound('hammer'),60);return}sfxOn=!sfxOn;const b=$('sndBtn');b.setAttribute('aria-pressed',sfxOn);b.textContent=sfxOn?'소리 켜짐':'소리 꺼짐';if(sfxOn){audUnlocked=false;unlockAudio();sound('hammer')}});
+$('sndBtn').addEventListener('click',()=>{if(sfxOn&&ac&&ac.state!=='running'){audUnlocked=false;unlockAudio();setTimeout(()=>sound('hammer'),60);return}sfxOn=!sfxOn;if(!sfxOn&&TTS)TTS.cancel();const b=$('sndBtn');b.setAttribute('aria-pressed',sfxOn);b.textContent=sfxOn?'소리 켜짐':'소리 꺼짐';if(sfxOn){audUnlocked=false;unlockAudio();sound('hammer')}});
 // iOS: 무음 스위치 켜져 있어도 소리 나게 (playback 세션) + 제스처마다 오디오 잠금 해제
 try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}
 const silentAud=(()=>{const sr=8000,n=800,b=new ArrayBuffer(44+n*2),v=new DataView(b);const w=(o,str)=>{for(let i=0;i<str.length;i++)v.setUint8(o+i,str.charCodeAt(i))};
@@ -1690,6 +1698,7 @@ const silentAud=(()=>{const sr=8000,n=800,b=new ArrayBuffer(44+n*2),v=new DataVi
 let audUnlocked=false;
 function unlockAudio(){if(!sfxOn)return;try{try{if(navigator.audioSession&&navigator.audioSession.type!=='playback')navigator.audioSession.type='playback'}catch(e){}
   actx();if(ac.state!=='running')ac.resume();
+  if(TTS&&!window.__ttsU){window.__ttsU=1;try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;TTS.speak(u)}catch(e){}}
   if(!audUnlocked){const b=ac.createBuffer(1,1,22050),src=ac.createBufferSource();src.buffer=b;src.connect(ac.destination);src.start(0);
     const pr=silentAud.play();if(pr&&pr.then)pr.then(()=>{audUnlocked=true}).catch(()=>{})}}catch(e){}}
 ['pointerdown','touchstart','touchend','click','keydown'].forEach(ev=>document.addEventListener(ev,unlockAudio,{capture:true,passive:true}));
