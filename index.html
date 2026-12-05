@@ -1002,7 +1002,7 @@ function loopSnd(kind){if(!sfxOn)return null;try{actx();const t=ac.currentTime,g
   else{add('square',55);add('sawtooth',110);const n=ac.createBufferSource();n.buffer=noiseBuf;n.loop=true;const f=ac.createBiquadFilter();f.type='bandpass';f.frequency.value=4000;n.connect(f).connect(g);n.start();nodes.push(n);
     const tr=ac.createOscillator(),tg=ac.createGain();tr.type='square';tr.frequency.value=13;tg.gain.value=.12;tr.connect(tg).connect(g.gain);tr.start();nodes.push(tr)}
   return {stop(){const t2=ac.currentTime;g.gain.cancelScheduledValues(t2);g.gain.setValueAtTime(g.gain.value||.1,t2);g.gain.exponentialRampToValueAtTime(0.0001,t2+.08);nodes.forEach(o=>{try{o.stop(t2+.1)}catch(e){}})}}}catch(e){return null}}
-function sound(k,x){if(!sfxOn)return;try{actx();const t=ac.currentTime+.005;(SFX[k]||SFX.hammer)(t,x)}catch(e){}}
+function sound(k,x){if(!sfxOn)return;try{actx();const t=ac.currentTime+.005;(SFX[k]||SFX.hammer)(t,x);window.__sndN=(window.__sndN||0)+1}catch(e){window.__sndErr=k+': '+e}}
 
 // reactions
 const hv=new THREE.Vector2(),hr=new THREE.Vector2();let squash=0,bubbleT;
@@ -1694,6 +1694,15 @@ function unlockAudio(){if(!sfxOn)return;try{try{if(navigator.audioSession&&navig
     const pr=silentAud.play();if(pr&&pr.then)pr.then(()=>{audUnlocked=true}).catch(()=>{})}}catch(e){}}
 ['pointerdown','touchstart','touchend','click','keydown'].forEach(ev=>document.addEventListener(ev,unlockAudio,{capture:true,passive:true}));
 setInterval(()=>{const b=$('sndBtn');if(!b||!sfxOn||!ac)return;const off=ac.state!=='running';b.textContent=off?'🔇 눌러서 소리 켜기':'소리 켜짐';b.style.outline=off?'2px solid #ffcf3a':''},700);
+
+if(/[?&]debug/.test(location.search)){const d=document.createElement('div');d.style.cssText='position:fixed;left:6px;right:6px;bottom:6px;z-index:99999;background:rgba(0,0,0,.85);color:#7f7;font:12px/1.4 monospace;padding:8px;border-radius:8px;white-space:pre-wrap';
+  const bt=(txt,fn)=>{const b=document.createElement('button');b.textContent=txt;b.style.cssText='margin:4px 4px 0 0;font:13px sans-serif;padding:6px 8px';b.onclick=fn;return b};
+  const pre=document.createElement('div');d.appendChild(pre);
+  d.appendChild(bt('삐 (웹오디오)',()=>{try{actx();const o=ac.createOscillator(),g=ac.createGain();g.gain.value=.3;o.frequency.value=660;o.connect(g).connect(ac.destination);o.start();o.stop(ac.currentTime+.3)}catch(e){window.__sndErr='beep: '+e}}));
+  d.appendChild(bt('삐 (오디오태그)',()=>{const sr=22050,n=sr*.3|0,b=new ArrayBuffer(44+n*2),v=new DataView(b),w=(o,t)=>{for(let i=0;i<t.length;i++)v.setUint8(o+i,t.charCodeAt(i))};w(0,'RIFF');v.setUint32(4,36+n*2,true);w(8,'WAVE');w(12,'fmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,sr,true);v.setUint32(28,sr*2,true);v.setUint16(32,2,true);v.setUint16(34,16,true);w(36,'data');v.setUint32(40,n*2,true);for(let i=0;i<n;i++)v.setInt16(44+i*2,Math.sin(i/sr*2*Math.PI*660)*9000,true);
+    const a=new Audio(URL.createObjectURL(new Blob([b],{type:'audio/wav'})));a.play().then(()=>window.__tagOk='ok').catch(e=>window.__tagOk='err '+e)}));
+  d.appendChild(bt('닫기',()=>d.remove()));document.body.appendChild(d);
+  setInterval(()=>{pre.textContent=['ua: '+navigator.userAgent.replace(/.*(iPhone OS [\d_]+).*(Version\/[\d.]+)?.*/,'$1 $2'),'ac: '+(ac?ac.state+' '+ac.sampleRate+'Hz t='+ac.currentTime.toFixed(1):'없음'),'session: '+(navigator.audioSession?navigator.audioSession.type:'미지원'),'silentAud: '+(audUnlocked?'재생중':'안됨')+' paused='+silentAud.paused,'sfxOn: '+sfxOn+'  재생횟수: '+(window.__sndN||0),'에러: '+(window.__sndErr||'-'),'오디오태그: '+(window.__tagOk||'-')].join('\n')},300)}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&ac&&ac.state!=='running'&&sfxOn){try{ac.resume()}catch(e){}}});
 $('nhRe').addEventListener('click',()=>{if(!noseMode)return;spawnNose();say(draw('regrow',['어… 다시 자란다…','코털 부활!','왜 하필 지금 자라냐고']))});
 $('nhOut').addEventListener('click',()=>{const b=document.querySelector('#dock button[data-t="hammer"]');b&&b.click()});
