@@ -621,10 +621,12 @@ function rigDest(){const R=rig,S=R.src,d=S.map(p=>({x:p.x,y:p.y})),dn=R.dn,rt=R.
   // crease follows a little
   [68,69,70,71].forEach((ci,k)=>{const u=[37,38,43,44][k],l=[41,40,47,46][k];d[ci].x+=(S[l].x-S[u].x)*shut*.35;d[ci].y+=(S[l].y-S[u].y)*shut*.35});
   // brows: worry (inner up), angry (inner down)
-  const bw=e.worry*.07*D-e.angry*.04*D;[[21,1],[20,.6],[22,1],[23,.6]].forEach(([i,k])=>mv(i,-bw*k,0));[[17,1],[18,.5],[26,1],[25,.5]].forEach(([i,k])=>mv(i,e.worry*.02*D*k+e.angry*.01*D*k,0));
-  mv(21,0,(e.worry+e.angry)*.012*D);mv(22,0,-(e.worry+e.angry)*.012*D);
+  const bw=e.worry*.095*D-e.angry*.055*D;[[21,1],[20,.6],[22,1],[23,.6]].forEach(([i,k])=>mv(i,-bw*k,0));[[17,1],[18,.5],[26,1],[25,.5]].forEach(([i,k])=>mv(i,e.worry*.02*D*k+e.angry*.01*D*k,0));
+  mv(21,0,(e.worry*.6+e.angry+e.squint*.4)*.02*D);mv(22,0,-(e.worry*.6+e.angry+e.squint*.4)*.02*D);
+  // squint pushes cheeks up under eyes, nose wrinkles
+  {const q=Math.max(e.squint,e.close*.5);[[40,.04],[41,.04],[46,.04],[47,.04]].forEach(([i,k])=>mv(i,-q*k*D,0));[[31,.025],[35,.025],[32,.015],[34,.015]].forEach(([i,k])=>mv(i,-q*k*D*(1+e.frown*.6),0))}
   // mouth
-  const o=e.open*.13*D,c1=-e.frown*(.045*D+R.lift*1.1)+e.smile*.085*D;
+  const o=e.open*.15*D,c1=-e.frown*(.06*D+R.lift*1.1)+e.smile*.095*D;
   const shutM=Math.max(0,Math.min(1,e.frown*1.3-e.open*2.5));if(R.gap>2&&shutM>0){[[65,61],[66,62],[67,63]].forEach(([l,u])=>toward(l,u,shutM*.85));[[56,.6],[57,.7],[58,.6]].forEach(([i,k])=>mv(i,-R.gap*shutM*k,0))}
   [[55,.6],[56,.9],[57,1],[58,.9],[59,.6],[65,.9],[66,1],[67,.9]].forEach(([i,k])=>mv(i,o*k,0));[[61,.25],[62,.3],[63,.25]].forEach(([i,k])=>mv(i,-o*k*.4,0));
   [[6,.3],[7,.6],[8,.8],[9,.6],[10,.3]].forEach(([i,k])=>mv(i,o*k*.55,0));
@@ -646,14 +648,46 @@ function drawFaceWarp(){const R=rig;if(!R)return;const d=rigDest();const cr=R.cr
     const g=bx.createLinearGradient(0,d[62].y,0,d[66].y);g.addColorStop(0,'#1c0505');g.addColorStop(1,'#5a1414');bx.fillStyle=g;bx.globalAlpha=Math.min(1,(EXr.open+EXr.oh)*2.2);bx.fill();
     if(EXr.smile>.3){bx.clip();bx.globalAlpha=Math.min(1,(EXr.smile-.3)*2);const ty=Math.min(d[61].y,d[62].y,d[63].y),th=Math.max(6,(d[66].y-d[62].y)*.32);bx.fillStyle='#f4efe6';bx.fillRect(d[60].x-5,ty-4,d[64].x-d[60].x+10,th+4);bx.strokeStyle='rgba(120,100,90,.35)';bx.lineWidth=1.5;for(let i=1;i<6;i++){const x=d[60].x+(d[64].x-d[60].x)*i/6;bx.beginPath();bx.moveTo(x,ty);bx.lineTo(x,ty+th);bx.stroke()}
       bx.fillStyle='rgba(225,110,110,.9)';bx.beginPath();bx.ellipse((d[60].x+d[64].x)/2,d[66].y-2,(d[64].x-d[60].x)*.28,Math.max(4,(d[66].y-d[62].y)*.22),0,0,7);bx.fill()}
-    bx.restore()}}
-function refreshFace(){if(!rig)return;const R=rig,rw=R.crop.width,rh=R.crop.height;bx.save();bx.beginPath();bx.rect(R.ox,R.oy,rw,rh);bx.clip();bx.fillStyle=skin;bx.fillRect(R.ox,R.oy,rw,rh);if(skinNoise)bx.drawImage(skinNoise,R.ox,R.oy,rw,rh,R.ox,R.oy,rw,rh);bx.restore();drawFaceWarp();
+    bx.restore()}
+  return d}
+// 주름·홍조·광택: 랜드마크 기준으로 그려서 표정을 사실적으로
+function drawWrinkles(d){const R=rig,e=EX,D=R.D,dn=R.dn,rt=R.rt;if(!d)return;
+  const P=(i,a=0,b=0)=>({x:d[i].x+dn.x*a*D+rt.x*b*D,y:d[i].y+dn.y*a*D+rt.y*b*D});
+  const line=(pts,a,w=1)=>{if(a<.03)return;bx.save();bx.lineCap='round';bx.lineJoin='round';
+    const path=(ox,oy)=>{bx.beginPath();bx.moveTo(pts[0].x+ox,pts[0].y+oy);for(let i=1;i<pts.length-1;i++){const mx=(pts[i].x+pts[i+1].x)/2,my=(pts[i].y+pts[i+1].y)/2;bx.quadraticCurveTo(pts[i].x+ox,pts[i].y+oy,mx+ox,my+oy)}const L=pts[pts.length-1];bx.lineTo(L.x+ox,L.y+oy)};
+    bx.globalCompositeOperation='multiply';bx.filter=`blur(${Math.max(1.5,D*.012)}px)`;bx.strokeStyle=`rgba(150,95,75,${Math.min(.55,a*.55)})`;bx.lineWidth=Math.max(3,D*.024*w);path(0,0);bx.stroke();
+    bx.globalCompositeOperation='screen';bx.strokeStyle=`rgba(255,235,220,${Math.min(.25,a*.25)})`;bx.lineWidth=Math.max(2,D*.016*w);path(dn.x*D*.018,dn.y*D*.018);bx.stroke();bx.restore()};
+  const worry=e.worry,ang=Math.max(e.angry,e.frown*.7),sq=Math.max(e.squint,e.close*.6),st=stageOf();
+  // 이마 가로 주름 (걱정)
+  for(let k=0;k<3;k++){const up=-(.14+k*.075),bend=.03*worry;line([P(18,up+bend*.2),P(20,up-bend),P(21,up-bend*1.3),P(22,up-bend*1.3),P(23,up-bend),P(25,up+bend*.2)],(worry-.15-k*.12)*1.4,1-k*.15)}
+  // 미간 세로 주름 (찡그림)
+  {const c={x:(d[21].x+d[22].x)/2,y:(d[21].y+d[22].y)/2},Q=(a,b)=>({x:c.x+dn.x*a*D+rt.x*b*D,y:c.y+dn.y*a*D+rt.y*b*D});
+   [-1,1].forEach(sg=>line([Q(.03,sg*.022),Q(-.02,sg*.03),Q(-.07,sg*.026)],(ang-.15)*1.3,.9))}
+  // 눈가 주름 (찡긋)
+  [[36,-1],[45,1]].forEach(([i,sg])=>{for(let k=-1;k<=1;k++)line([P(i,k*.025,sg*.03),P(i,k*.045,sg*.085)],(sq-.25)*1.3,.7)});
+  // 눈 밑 주름
+  [[41,40],[47,46]].forEach(([a,b])=>line([P(a,.05,-.01),P(a,.065,.01),P(b,.065,0),P(b,.05,.015)],(sq-.3)*1.2,.7));
+  // 코 옆 팔자 주름
+  const nl=Math.max(sq*.8,e.frown*.8,e.smile*.9,e.oh*.5);[[31,48,-1],[35,54,1]].forEach(([n,m,sg])=>line([P(n,-.01,sg*.05),P(n,.06,sg*.085),P(m,-.02,sg*.06),P(m,.04,sg*.05)],(nl-.15)*1.3,1.1));
+  // 콧등 주름
+  line([P(27,.1,-.03),P(27,.11,.03)],(sq-.45)*1.3,.6);
+  // 턱 주름 (입 삐죽)
+  line([P(57,.06,-.05),P(57,.08,0),P(57,.06,.05)],(e.frown-.4)*1.2,.7);
+  // 홍조: 단계·찡그림 따라 볼·코·눈가가 붉어짐
+  const fl=Math.min(1,st*.22+ang*.25+sq*.2+(wetT>0?.2:0));if(fl>.05){bx.save();bx.globalCompositeOperation='multiply';
+    [[P(1,.02,.1),.28],[P(15,.02,-.1),.28],[P(30,0,0),.12],[P(39,-.02,0),.1],[P(42,-.02,0),.1]].forEach(([c,r])=>{const g=bx.createRadialGradient(c.x,c.y,0,c.x,c.y,D*r);g.addColorStop(0,`rgba(235,120,115,${.45*fl})`);g.addColorStop(1,'rgba(235,120,115,0)');bx.fillStyle=g;bx.beginPath();bx.arc(c.x,c.y,D*r,0,7);bx.fill()});bx.restore()}
+  // 눈가 촉촉 (울먹)
+  if(st>=2||wetT>0){const a=Math.min(.7,(st-1)*.3+(wetT>0?.3:0));bx.save();bx.globalCompositeOperation='screen';[[41,40],[47,46]].forEach(([i,j])=>{const c={x:(d[i].x+d[j].x)/2,y:(d[i].y+d[j].y)/2};const g=bx.createRadialGradient(c.x,c.y,0,c.x,c.y,D*.06);g.addColorStop(0,`rgba(220,235,255,${a})`);g.addColorStop(1,'rgba(220,235,255,0)');bx.fillStyle=g;bx.beginPath();bx.ellipse(c.x,c.y,D*.07,D*.025,Math.atan2(rt.y,rt.x),0,7);bx.fill()});bx.restore()}
+  // 식은땀 (단계 3)
+  if(st>=3){bx.save();const t=performance.now()/1000;[[19,-.2,.0],[24,-.24,.02]].forEach(([i,a,b],k)=>{const c=P(i,a+((t*.15+k*.4)%1)*.08,b);const g=bx.createRadialGradient(c.x-D*.004,c.y-D*.006,0,c.x,c.y,D*.018);g.addColorStop(0,'rgba(255,255,255,.95)');g.addColorStop(.5,'rgba(200,225,255,.55)');g.addColorStop(1,'rgba(160,200,240,0)');bx.fillStyle=g;bx.beginPath();bx.ellipse(c.x,c.y,D*.013,D*.019,0,0,7);bx.fill()});bx.restore()}
+}
+function refreshFace(){if(!rig)return;const R=rig,rw=R.crop.width,rh=R.crop.height;bx.save();bx.beginPath();bx.rect(R.ox,R.oy,rw,rh);bx.clip();bx.fillStyle=skin;bx.fillRect(R.ox,R.oy,rw,rh);if(skinNoise)bx.drawImage(skinNoise,R.ox,R.oy,rw,rh,R.ox,R.oy,rw,rh);bx.restore();{const d_=drawFaceWarp();try{drawWrinkles(d_)}catch(_){}}
   if(fainted&&eyeTex){bx.strokeStyle='#1b1714';bx.lineWidth=11;bx.lineCap='round';
     eyeTex.forEach(E=>{const ex=E.x,ey=E.y;bx.beginPath();bx.moveTo(ex-24,ey-24);bx.lineTo(ex+24,ey+24);bx.moveTo(ex+24,ey-24);bx.lineTo(ex-24,ey+24);bx.stroke()})}
   composeRegion(rig.ox,rig.oy,rig.crop.width,rig.crop.height)}
 function composeRegion(x,y,w,h){tx.save();tx.beginPath();tx.rect(x,y,w,h);tx.clip();tx.globalCompositeOperation='source-over';tx.drawImage(base,x,y,w,h,x,y,w,h);tx.globalCompositeOperation='multiply';tx.drawImage(marks,x,y,w,h,x,y,w,h);tx.globalCompositeOperation='source-over';tx.drawImage(ink,x,y,w,h,x,y,w,h);tx.restore();texture.needsUpdate=true}
 function exTargets(dt){const s=stageOf(),T={close:0,squint:0,worry:0,angry:0,open:0,frown:0,smile:0,oh:0};
-  const base=[{},{worry:.45,frown:.4,squint:.12},{worry:.85,frown:.7,squint:.4,open:.3},{worry:1,frown:.85,squint:.6,open:.55}][Math.min(3,s)];Object.assign(T,base);
+  const base=[{},{worry:.6,frown:.5,squint:.2},{worry:.9,frown:.8,squint:.5,open:.3},{worry:1,frown:.95,squint:.7,open:.55}][Math.min(3,s)];Object.assign(T,base);
   if(typeof tk!=='undefined'&&tk>.25){const k=Math.min(1,tk*1.2),ha=Math.abs(Math.sin(performance.now()/1000*11));Object.assign(T,{smile:k,open:.25+.4*k*ha,squint:.92*k,close:0,worry:.15*k,angry:0,frown:0,oh:0})}
   if(typeof shk!=='undefined'&&shk){Object.assign(T,{open:.75,oh:.6,close:0,squint:0,worry:.6})}
   if(typeof wasT!=='undefined'&&wasT>0&&wasT<5){Object.assign(T,{squint:.95,open:.5,worry:.9,frown:.6})}
@@ -669,7 +703,7 @@ function exTargets(dt){const s=stageOf(),T={close:0,squint:0,worry:0,angry:0,ope
   if(flinchT>0){flinchT-=dt;T.close=1;T.angry=.8;T.worry=0;T.frown=Math.max(T.frown,.6)}
   return T}
 function stepExpr(dt){if(!rig)return;const T=exTargets(dt);let diff=0;for(const k in EXr){const fast=(k==='close');const r=fast?Math.min(1,dt*30):Math.min(1,dt*7);EXr[k]+=(T[k]-EXr[k])*r;diff=Math.max(diff,Math.abs(EXr[k]-EX[k]))}
-  const now=performance.now();if(diff>(COARSE?.06:.035)&&now-exLast>(COARSE?95:45)){exLast=now;Object.assign(EX,EXr);refreshFace()}}
+  const now=performance.now();if((diff>(COARSE?.06:.035)||(stageOf()>=3&&now-exLast>160))&&now-exLast>(COARSE?95:45)){exLast=now;Object.assign(EX,EXr);refreshFace()}}
 function drawBase(){
   bx.fillStyle=skin;bx.fillRect(0,0,W,H);
   if(!skinNoise){skinNoise=document.createElement('canvas');skinNoise.width=W;skinNoise.height=H;const nx=skinNoise.getContext('2d');
@@ -693,7 +727,7 @@ function drawBase(){
       for(let i=0;i<a.length;i+=4){for(let ch=0;ch<3;ch++){const o_=a[i+ch],v=o_+(o_-S_[i+ch])*.85+(sk_[ch]-bb[i+ch])*.5;a[i+ch]=v<0?0:v>255?255:v}}
       c.putImageData(A,x0,y0)}
     const m=mkC(),k=m.getContext('2d');k.filter='blur(34px)';k.save();T(k);k.beginPath();(fit.maskPoly||fit.poly).forEach((p,i)=>i?k.lineTo(p.x,p.y):k.moveTo(p.x,p.y));k.closePath();k.fillStyle='#000';k.fill();k.restore();
-    c.globalCompositeOperation='destination-in';c.drawImage(m,0,0);buildRig(t,fit.pts.map(toT));drawFaceWarp();
+    c.globalCompositeOperation='destination-in';c.drawImage(m,0,0);buildRig(t,fit.pts.map(toT));{const d_=drawFaceWarp();try{drawWrinkles(d_)}catch(_){}}
   }else if(photo){rig=null;eyeTex=null;mouthTex=null;hairline=null;faceHole=null;noseTex=null;buildRelief(null);
     const S=512*(+$('zoom').value/100),t=document.createElement('canvas');t.width=t.height=Math.round(S);const c=t.getContext('2d');
     const r=Math.max(S/photo.width,S/photo.height);c.drawImage(photo,(S-photo.width*r)/2,(S-photo.height*r)/2,photo.width*r,photo.height*r);
