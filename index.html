@@ -6,7 +6,7 @@
 <title>소심한 응징 · Petty Revenge</title>
 <meta name="description" content="얼굴 사진을 3D 머리에 입히고 뿅망치, 슬리퍼, 코털 뽑기, 여드름 짜기로 소심하게 응징하는 스트레스 해소 놀이. 사진은 서버로 가지 않아요.">
 <meta property="og:title" content="소심한 응징 · Petty Revenge">
-<meta property="og:description" content="지하 고문실에서 소심하게 응징하자. 피는 안 나고 혹이 난다.">
+<meta property="og:description" content="오늘도 참았다. 그러니까 여기서 푼다. 피는 안 나고 혹만 나는 스트레스 해소 놀이.">
 <meta property="og:url" content="https://pettyrevenge.kr/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://pettyrevenge.kr/og.png">
@@ -870,7 +870,7 @@ const models={};TOOLS.forEach(t=>models[t.id]=build(t.id));
 let toolObj=models[tool.id];
 
 // dock
-const LOCKED=new Set(['pigeon','mosq','lemon','pepper','hyoja','water','wax','marker','feather','egg','clipper','shock','wasabi','pimple']);let unlocked=new Set();try{unlocked=new Set(JSON.parse(sessionStorage.getItem('unl')||'[]'))}catch(e){}
+const LOCKED=new Set([]);let unlocked=new Set();try{unlocked=new Set(JSON.parse(sessionStorage.getItem('unl')||'[]'))}catch(e){}
 const CATS=[['all','전체'],['hit','👋 때리기'],['prank','😜 장난'],['dirty','🤢 더럽게'],['pain','😖 맵고 따끔']];
 const CAT_OF={slipper:'hit',hammer:'hit',flick:'hit',swatter:'hit',slap:'hit',hyoja:'hit',press:'hit',tweezers:'prank',feather:'prank',marker:'prank',clipper:'prank',wax:'prank',pimple:'prank',water:'dirty',egg:'dirty',pigeon:'dirty',shock:'pain',wasabi:'pain',lemon:'pain',pepper:'pain',mosq:'pain'};
 let catSel='all';try{catSel=sessionStorage.getItem('cat')||'all'}catch(e){}
@@ -2044,7 +2044,7 @@ function showPane(id){document.querySelectorAll('.ptabs button').forEach(x=>x.se
 document.querySelectorAll('.ptabs button').forEach(b=>b.addEventListener('click',()=>showPane(b.dataset.p)));
 document.querySelectorAll('#topnav button').forEach(b=>b.addEventListener('click',()=>{const id=b.dataset.go;showPane(id);
   const el=id==='pMain'?stage:document.getElementById(id);const y=el.getBoundingClientRect().top+scrollY-(id==='pMain'?70:66);scrollTo({top:y,behavior:'smooth'})}));
-drawBase();update();loop();
+drawBase();update();loop();try{applyBG('office')}catch(e){}
 
 // --- 결과 카드 이미지 (사진 얼굴은 절대 안 넣음)
 function rrect(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}
