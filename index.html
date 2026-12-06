@@ -754,7 +754,19 @@ function drawBase(){
     bx.save();bx.clip();bx.fillStyle='#fbf6ee';bx.fillRect(cx-70,cy+98,140,24);bx.fillStyle='#ff7f7a';bx.beginPath();bx.ellipse(cx,cy+186,34,22,0,0,7);bx.fill();bx.restore();
     bx.strokeStyle='rgba(120,60,40,.35)';bx.lineWidth=5;[-1,1].forEach(k=>{bx.beginPath();bx.arc(cx+k*80,cy+112,18,k<0?Math.PI*.6:Math.PI*-.1,k<0?Math.PI*1.1:Math.PI*.4);bx.stroke()});
   }else{rig=null;eyeTex=null;mouthTex=null;hairline=null;faceHole=null;noseTex=null;if(relief[0]!==undefined&&relief.some(v=>v))buildRelief(null);
-    drawRealToon(cx,cy,stageOf());
+    const s=stageOf();
+    bx.fillStyle='rgba(255,120,120,.28)';[-1,1].forEach(k=>{bx.beginPath();bx.ellipse(cx+k*118,cy+95,46,26,0,0,7);bx.fill()});
+    [-1,1].forEach(k=>{const ex=cx+k*72,ey=cy+18;
+      bx.fillStyle='#fff';bx.beginPath();bx.ellipse(ex,ey,30,s>=2?24:36,0,0,7);bx.fill();
+      bx.fillStyle='#2b1a12';bx.beginPath();bx.arc(ex+(s>=2?0:k*-3),ey+3,s>=2?13:17,0,7);bx.fill();
+      bx.fillStyle='#fff';bx.beginPath();bx.arc(ex-5,ey-5,5,0,7);bx.fill();
+      bx.strokeStyle='#3b2618';bx.lineWidth=12;bx.lineCap='round';bx.beginPath();
+      const tilt=s===0?-6:s===1?6:18;bx.moveTo(ex-k*28,ey-52+tilt*k*-0+ (s?-tilt:0));bx.lineTo(ex+k*26,ey-52-(s?0:tilt));bx.stroke()});
+    bx.strokeStyle='#c98a6a';bx.lineWidth=7;bx.beginPath();bx.arc(cx,cy+70,14,.3,2.8);bx.stroke();
+    bx.lineWidth=9;bx.strokeStyle='#7a2a1c';
+    if(s===0){bx.beginPath();bx.arc(cx,cy+105,40,.25,2.9);bx.stroke()}
+    else if(s===1){bx.beginPath();bx.moveTo(cx-38,cy+135);for(let i=0;i<=4;i++)bx.lineTo(cx-38+i*19,cy+135+(i%2?-8:6));bx.stroke()}
+    else{bx.fillStyle='#7a2a1c';bx.beginPath();bx.ellipse(cx,cy+140,s===3?40:30,s===3?34:24,0,0,7);bx.fill();bx.fillStyle='#ff8a80';bx.beginPath();bx.ellipse(cx,cy+156,s===3?24:16,10,0,0,7);bx.fill()}
   }
   if(!photo&&typeof waxed!=='undefined')waxCartoon();
   if(fainted){const ey0=cy+18;bx.strokeStyle='#1b1714';bx.lineWidth=fit?11:13;bx.lineCap='round';
@@ -762,84 +774,6 @@ function drawBase(){
   compose();drawHair();
 }
 
-// ---- 만화 얼굴(사실풍): 단계별 표정 + 주름·홍조·눈물·땀
-function drawRealToon(cx,cy,s){const c=bx;c.save();c.lineCap='round';c.lineJoin='round';
-  const soft=(f)=>{c.save();c.filter='blur(6px)';f();c.restore()};
-  const rg=(x,y,r,c0,c1='rgba(0,0,0,0)')=>{const g=c.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,c0);g.addColorStop(1,c1);return g};
-  // 얼굴 음영: 눈두덩·볼 아래·턱 그림자
-  c.globalCompositeOperation='multiply';
-  [-1,1].forEach(k=>{c.fillStyle=rg(cx+k*72,cy+4,62,'rgba(170,110,90,.35)');c.beginPath();c.arc(cx+k*72,cy+4,62,0,7);c.fill();
-    c.fillStyle=rg(cx+k*120,cy+150,80,'rgba(170,110,90,.25)');c.beginPath();c.arc(cx+k*120,cy+150,80,0,7);c.fill()});
-  c.fillStyle=rg(cx,cy+235,110,'rgba(150,95,80,.3)');c.beginPath();c.arc(cx,cy+235,110,0,7);c.fill();
-  // 홍조
-  const fl=[.25,.4,.6,.85][s];[-1,1].forEach(k=>{c.fillStyle=rg(cx+k*118,cy+92,70,`rgba(240,110,110,${fl})`);c.beginPath();c.arc(cx+k*118,cy+92,70,0,7);c.fill()});
-  if(s>=2){c.fillStyle=rg(cx,cy+72,34,`rgba(235,100,100,${.25*s})`);c.beginPath();c.arc(cx,cy+72,34,0,7);c.fill()}
-  c.globalCompositeOperation='source-over';
-  // 주름
-  const wr=(pts,a,w=5)=>{c.save();c.globalCompositeOperation='multiply';c.filter='blur(2.5px)';c.strokeStyle=`rgba(150,90,70,${a})`;c.lineWidth=w;c.beginPath();c.moveTo(pts[0][0],pts[0][1]);for(let i=1;i<pts.length;i++)c.lineTo(pts[i][0],pts[i][1]);c.stroke();
-    c.globalCompositeOperation='screen';c.strokeStyle=`rgba(255,235,220,${a*.5})`;c.lineWidth=w*.7;c.beginPath();c.moveTo(pts[0][0],pts[0][1]+4);for(let i=1;i<pts.length;i++)c.lineTo(pts[i][0],pts[i][1]+4);c.stroke();c.restore()};
-  if(s>=1)for(let i=0;i<Math.min(3,s+1);i++){const y=cy-70-i*22;wr([[cx-70,y+6],[cx-30,y-4],[cx,y-8],[cx+30,y-4],[cx+70,y+6]],.35+.1*s,5)}
-  if(s>=2){wr([[cx-12,cy-12],[cx-15,cy-44]],.45,5);wr([[cx+12,cy-12],[cx+15,cy-44]],.45,5)}
-  if(s>=1)[-1,1].forEach(k=>wr([[cx+k*26,cy+60],[cx+k*48,cy+96],[cx+k*58,cy+128]],.25+.1*s,6));
-  if(s>=2)[-1,1].forEach(k=>{for(let i=-1;i<=1;i++)wr([[cx+k*108,cy+18+i*10],[cx+k*128,cy+14+i*18]],.35,4)});
-  // 눈
-  const open=[1,.85,.55,.75][s],look=[0,0,-2,-6][s];
-  [-1,1].forEach(k=>{const ex=cx+k*72,ey=cy+20,rx=34,ry=24*open;
-    // 흰자
-    c.save();c.beginPath();c.ellipse(ex,ey,rx,ry,0,0,7);c.clip();c.fillStyle='#fbf8f4';c.fillRect(ex-rx,ey-ry,rx*2,ry*2);
-    c.fillStyle=rg(ex,ey-ry,rx*1.2,'rgba(120,80,70,.35)','rgba(120,80,70,0)');c.fillRect(ex-rx,ey-ry,rx*2,ry*2);
-    // 홍채
-    const ix=ex-k*2,iy=ey+look+2,ir=16;const g=c.createRadialGradient(ix,iy,2,ix,iy,ir);g.addColorStop(0,'#2a1a10');g.addColorStop(.35,'#5a3a22');g.addColorStop(.85,'#3a2414');g.addColorStop(1,'#1a0e08');
-    c.fillStyle=g;c.beginPath();c.arc(ix,iy,ir,0,7);c.fill();c.fillStyle='#0c0705';c.beginPath();c.arc(ix,iy,7,0,7);c.fill();
-    c.fillStyle='rgba(255,255,255,.95)';c.beginPath();c.arc(ix-6,iy-6,4.5,0,7);c.fill();c.fillStyle='rgba(255,255,255,.6)';c.beginPath();c.arc(ix+5,iy+5,2,0,7);c.fill();
-    // 윗눈꺼풀 그림자
-    c.fillStyle='rgba(60,30,20,.25)';c.fillRect(ex-rx,ey-ry,rx*2,ry*.45);c.restore();
-    // 눈물 고임
-    if(s>=2){c.fillStyle='rgba(200,225,255,.55)';c.beginPath();c.ellipse(ex,ey+ry-2,rx*.85,5,0,0,Math.PI);c.fill();c.fillStyle='rgba(255,255,255,.8)';c.beginPath();c.ellipse(ex-k*8,ey+ry-1,7,2,0,0,7);c.fill()}
-    // 윗눈꺼풀 라인 + 속눈썹
-    c.strokeStyle='#2b1a12';c.lineWidth=6;c.beginPath();c.ellipse(ex,ey,rx,ry,0,Math.PI*1.02,Math.PI*1.98);c.stroke();
-    c.lineWidth=3;for(let i=0;i<4;i++){const a=Math.PI*(1.55+k*.12+k*i*.07),px=ex+Math.cos(a)*rx,py=ey+Math.sin(a)*ry;c.beginPath();c.moveTo(px,py);c.lineTo(px+k*7+Math.cos(a)*3,py-6);c.stroke()}
-    // 쌍꺼풀 + 아래눈꺼풀
-    c.strokeStyle='rgba(120,70,55,.55)';c.lineWidth=3;c.beginPath();c.ellipse(ex,ey-4,rx+3,ry+8,0,Math.PI*1.1,Math.PI*1.9);c.stroke();
-    c.strokeStyle='rgba(140,80,65,.45)';c.lineWidth=3;c.beginPath();c.ellipse(ex,ey+2,rx-2,ry,0,Math.PI*.15,Math.PI*.85);c.stroke();
-    if(s>=1){c.strokeStyle='rgba(140,80,65,.3)';c.beginPath();c.ellipse(ex,ey+10,rx-4,ry+4,0,Math.PI*.25,Math.PI*.75);c.stroke()}
-    // 눈썹 (안쪽 끝이 걱정하면 올라감)
-    const inner=[-2,-14,-24,-28][s],outer=[0,6,10,12][s],by=ey-ry-24;
-    const bp=t=>({x:ex-k*32+k*66*t,y:by+inner*(1-t)+outer*t-Math.sin(t*Math.PI)*7});const th=t=>7-t*4;
-    c.fillStyle='#3b2618';c.beginPath();for(let i=0;i<=12;i++){const t=i/12,q=bp(t);i?c.lineTo(q.x,q.y-th(t)):c.moveTo(q.x,q.y-th(t))}for(let i=12;i>=0;i--){const t=i/12,q=bp(t);c.lineTo(q.x,q.y+th(t))}c.closePath();c.fill();
-    c.strokeStyle='rgba(30,18,10,.8)';c.lineWidth=2;for(let i=0;i<14;i++){const t=i/13,q=bp(t);c.beginPath();c.moveTo(q.x-k*2,q.y+th(t)*.8);c.lineTo(q.x+k*5,q.y-th(t)*.9);c.stroke()}
-  });
-  // 코
-  soft(()=>{c.fillStyle='rgba(160,100,85,.35)';c.beginPath();c.ellipse(cx-16,cy+58,8,30,.1,0,7);c.fill()});
-  c.fillStyle='rgba(255,240,230,.5)';c.beginPath();c.ellipse(cx+4,cy+50,6,26,0,0,7);c.fill();
-  c.fillStyle='#8a4a3a';[-1,1].forEach(k=>{c.beginPath();c.ellipse(cx+k*12,cy+86,7,4.5,k*.3,0,7);c.fill()});
-  c.strokeStyle='rgba(150,90,70,.6)';c.lineWidth=4;[-1,1].forEach(k=>{c.beginPath();c.arc(cx+k*14,cy+80,12,k<0?Math.PI*.55:-Math.PI*.15,k<0?Math.PI*1.15:Math.PI*.45);c.stroke()});
-  // 입
-  const my=cy+132;c.save();c.translate(cx,my);c.scale(1.45,1.35);c.translate(-cx,-my);
-  if(s===0){// 얄미운 미소
-    c.fillStyle='#c25a55';c.beginPath();c.moveTo(cx-42,my);c.quadraticCurveTo(cx,my-12,cx+42,my-6);c.quadraticCurveTo(cx,my+18,cx-42,my);c.fill();
-    c.strokeStyle='#6e2a22';c.lineWidth=4;c.beginPath();c.moveTo(cx-42,my);c.quadraticCurveTo(cx,my+4,cx+42,my-6);c.stroke();
-    c.fillStyle='rgba(255,255,255,.35)';c.beginPath();c.ellipse(cx+6,my+8,12,3,0,0,7);c.fill()}
-  else if(s===1){// 입술 꾹 + 삐죽
-    c.fillStyle='#c0605a';c.beginPath();c.moveTo(cx-38,my+8);c.quadraticCurveTo(cx-10,my-6,cx,my-2);c.quadraticCurveTo(cx+10,my-6,cx+38,my+8);c.quadraticCurveTo(cx,my+22,cx-38,my+8);c.fill();
-    c.strokeStyle='#6e2a22';c.lineWidth=4;c.beginPath();c.moveTo(cx-38,my+8);c.quadraticCurveTo(cx-12,my+4,cx,my+6);c.quadraticCurveTo(cx+12,my+4,cx+38,my+8);c.stroke();
-    wr([[cx-14,my+38],[cx,my+42],[cx+14,my+38]],.35,4)}
-  else{// 우는 입 (벌어짐)
-    const w=s===3?52:42,h=s===3?44:32;
-    c.fillStyle='#c0605a';c.beginPath();c.moveTo(cx-w-4,my+6);c.quadraticCurveTo(cx,my-h*.55,cx+w+4,my+6);c.quadraticCurveTo(cx,my+h*1.25,cx-w-4,my+6);c.fill();
-    c.save();c.beginPath();c.moveTo(cx-w,my+6);c.quadraticCurveTo(cx,my-h*.4,cx+w,my+6);c.quadraticCurveTo(cx,my+h*1.05,cx-w,my+6);c.clip();
-    c.fillStyle='#3a0c0a';c.fillRect(cx-w,my-h,w*2,h*2.4);c.fillStyle='#f6f1e8';c.beginPath();c.moveTo(cx-w,my-h);c.lineTo(cx+w,my-h);c.lineTo(cx+w*.8,my+2);c.quadraticCurveTo(cx,my-2,cx-w*.8,my+2);c.fill();
-    c.strokeStyle='rgba(150,130,120,.5)';c.lineWidth=1.5;for(let i=-2;i<=2;i++){c.beginPath();c.moveTo(cx+i*13,my-h*.4);c.lineTo(cx+i*13,my);c.stroke()}
-    c.fillStyle='#d9605a';c.beginPath();c.ellipse(cx,my+h*.9,w*.55,h*.35,0,0,7);c.fill();c.restore();
-    c.fillStyle='rgba(255,255,255,.35)';c.beginPath();c.ellipse(cx+8,my+h*1.05,14,3,0,0,7);c.fill();
-    [-1,1].forEach(k=>wr([[cx+k*(w+4),my+6],[cx+k*(w+10),my+22]],.4,4))}
-  c.restore();
-  // 눈물 줄기
-  if(s>=2)[-1,1].forEach(k=>{const x=cx+k*80,y0=cy+40;const g=c.createLinearGradient(0,y0,0,y0+120);g.addColorStop(0,'rgba(210,230,255,.75)');g.addColorStop(1,'rgba(210,230,255,0)');c.strokeStyle=g;c.lineWidth=7;c.beginPath();c.moveTo(x,y0);c.quadraticCurveTo(x+k*6,y0+60,x+k*2,y0+120);c.stroke();
-    c.strokeStyle='rgba(255,255,255,.7)';c.lineWidth=2;c.beginPath();c.moveTo(x-2,y0+5);c.quadraticCurveTo(x+k*4,y0+50,x,y0+90);c.stroke()});
-  // 식은땀
-  if(s>=3)[[cx-118,cy-80],[cx+130,cy-60],[cx+96,cy-110]].forEach(([x,y])=>{c.fillStyle=rg(x-3,y-4,14,'rgba(255,255,255,.95)','rgba(190,220,255,.2)');c.beginPath();c.moveTo(x,y-16);c.quadraticCurveTo(x+11,y,x,y+10);c.quadraticCurveTo(x-11,y,x,y-16);c.fill()});
-  c.restore()}
 function compose(){tx.globalCompositeOperation='source-over';tx.drawImage(base,0,0);tx.globalCompositeOperation='multiply';tx.drawImage(marks,0,0);tx.globalCompositeOperation='source-over';tx.drawImage(ink,0,0);texture.needsUpdate=true}
 function paint(uv,r,stops,sx=1,sy=1){
   const px=uv.x*W,py=(1-uv.y)*H,t=(1-uv.y)*Math.PI,k=1/Math.max(.35,Math.sin(t));
