@@ -1,0 +1,78 @@
+@@en
+TITLE: Terms of Service — Petty Revenge
+DESC: Petty Revenge Terms of Service: what the service is, cautions when using photos, prohibited conduct and limitation of liability.
+<h1>Terms of Service</h1>
+<p class="soft">Effective date: December 4, 2026</p>
+<h3>1. Nature of the service</h3>
+<p>Petty Revenge (the "Service") is an entertainment web service where you put a photo you choose on a 3D character and interact with it using cartoonish tools to relieve stress. Everything depicted in the Service (hitting, curses, the Death Notebook, etc.) is fictional and has no real effect.</p>
+<h3>2. Photo processing</h3>
+<p>Photos you choose are processed only on your own device; the operator does not access or store them. See the <a href="privacy.html">Privacy Policy</a> for details.</p>
+<h3>3. User responsibilities and prohibited conduct</h3>
+<p>You must not:</p>
+<ul>
+<li>Capture or record screens made with another person's photo and send them to that person or third parties, or post them publicly, to insult, mock or harass anyone</li>
+<li>Use photos of minors without consent</li>
+<li>Use the Service to create or deliver content that could be taken as a threat or intimidation toward a specific person</li>
+<li>Use the Service abnormally or click ads fraudulently</li>
+</ul>
+<p>Legal responsibility arising from the use of another person's photo, such as violations of portrait rights or defamation, lies with the user who used and spread that photo.</p>
+<h3>4. Advertising</h3>
+<p>The Service is free and displays ads to cover operating costs. Ads appear only in designated places on the screen, and we never encourage or force you to click them.</p>
+<h3>5. Limitation of liability</h3>
+<p>The Service is provided as is. The operator makes no guarantees about service interruptions, device compatibility, or the accuracy of face detection. The Service is not a substitute for professional psychological counseling or treatment.</p>
+<h3>6. Changes to these terms</h3>
+<p>These terms may change when necessary; any changes will be posted on this page with their effective date.</p>
+<h3>7. Contact</h3>
+<p><a href="mailto:minkyung10271@gmail.com">minkyung10271@gmail.com</a></p>
+@@ja
+TITLE: 利用規約 — ささやかな仕返し
+DESC: 「ささやかな仕返し」利用規約：サービスの性格、写真を使う際の注意、禁止行為、責任の限界。
+<h1>利用規約</h1>
+<p class="soft">施行日：2026年12月4日</p>
+<h3>1. サービスの性格</h3>
+<p>「ささやかな仕返し」（以下「本サービス」）は、利用者が選んだ写真を3Dキャラクターにかぶせ、マンガのような道具で遊びながらストレスを発散する娯楽用のWebサービスです。本サービス内のすべての表現（叩く、呪い、あの世の手帳など）はフィクションであり、実際の効果はありません。</p>
+<h3>2. 写真の処理</h3>
+<p>利用者が選んだ写真は利用者の端末の中だけで処理され、運営者が写真にアクセスしたり保存したりすることはありません。詳しくは<a href="privacy.html">プライバシーポリシー</a>に従います。</p>
+<h3>3. 利用者の責任と禁止行為</h3>
+<p>利用者は次の行為をしてはなりません。</p>
+<ul>
+<li>他人の写真で作った画面をキャプチャまたは録画して本人や第三者に送ったり、公開の場に投稿したりして、侮辱・嘲笑・いじめを行う行為</li>
+<li>未成年者の写真を同意なく使用する行為</li>
+<li>本サービスを利用して、特定の人への脅迫や威嚇と受け取られうる内容を作成・伝達する行為</li>
+<li>本サービスを不正に利用したり、広告を不正にクリックしたりする行為</li>
+</ul>
+<p>他人の写真を使用して生じた肖像権侵害、名誉毀損などの法的責任は、その写真を使用し広めた利用者にあります。</p>
+<h3>4. 広告</h3>
+<p>本サービスは無料で提供され、運営費のために広告を表示します。広告は画面の決められた場所にのみ表示され、広告のクリックを誘導・強制することはありません。</p>
+<h3>5. 責任の限界</h3>
+<p>本サービスは現状のまま提供されます。運営者は、サービスの中断、端末の互換性の問題、顔認識結果の正確さについて保証しません。本サービスは専門的な心理カウンセリングや治療に代わるものではありません。</p>
+<h3>6. 規約の変更</h3>
+<p>規約は必要に応じて変更されることがあり、変更時はこのページに施行日とともに掲載します。</p>
+<h3>7. お問い合わせ</h3>
+<p><a href="mailto:minkyung10271@gmail.com">minkyung10271@gmail.com</a></p>
+@@zh
+TITLE: 服务条款 — 小小报复
+DESC: "小小报复"服务条款：服务性质、使用照片的注意事项、禁止行为、责任限制。
+<h1>服务条款</h1>
+<p class="soft">生效日期：2026年12月4日</p>
+<h3>1. 服务性质</h3>
+<p>"小小报复"（以下简称"本服务"）是一项娱乐性网页服务：用户把自己选择的照片贴到3D角色上，用卡通道具互动来释放压力。本服务中的所有内容（打、诅咒、阴间笔记本等）均为虚构，没有任何实际效果。</p>
+<h3>2. 照片处理</h3>
+<p>用户选择的照片只在用户的设备上处理，运营者不会访问或保存照片。详情请参阅<a href="privacy.html">隐私政策</a>。</p>
+<h3>3. 用户责任与禁止行为</h3>
+<p>用户不得进行以下行为：</p>
+<ul>
+<li>截取或录制用他人照片制作的画面，发送给本人或第三方，或发布到公开场合，以侮辱、嘲笑、霸凌他人</li>
+<li>未经同意使用未成年人的照片</li>
+<li>利用本服务制作或传递可能被视为对特定人进行威胁、恐吓的内容</li>
+<li>以不正当方式使用本服务或恶意点击广告</li>
+</ul>
+<p>因使用他人照片而产生的肖像权侵权、诽谤等法律责任，由使用并传播该照片的用户承担。</p>
+<h3>4. 广告</h3>
+<p>本服务免费提供，为支付运营费用会显示广告。广告只出现在页面的固定位置，不会诱导或强迫用户点击广告。</p>
+<h3>5. 责任限制</h3>
+<p>本服务按现状提供。运营者不对服务中断、设备兼容性问题以及人脸识别结果的准确性作任何保证。本服务不能替代专业的心理咨询或治疗。</p>
+<h3>6. 条款变更</h3>
+<p>条款可能在必要时变更，变更时会在本页面公布并注明生效日期。</p>
+<h3>7. 联系方式</h3>
+<p><a href="mailto:minkyung10271@gmail.com">minkyung10271@gmail.com</a></p>

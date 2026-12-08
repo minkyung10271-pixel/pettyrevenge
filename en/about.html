@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About — Petty Revenge</title>
+<meta name="description" content="Petty Revenge is a web toy that puts a face photo on a squishy 3D head so you can tap away your stress with toy tools.">
+<link rel="canonical" href="https://pettyrevenge.kr/en/about.html">
+<meta property="og:title" content="About — Petty Revenge"><meta property="og:description" content="Petty Revenge is a web toy that puts a face photo on a squishy 3D head so you can tap away your stress with toy tools."><meta property="og:type" content="article">
+<style>
+:root{color-scheme:dark;--bg:#0c0908;--panel:#17110f;--panel2:#1f1714;--ink:#efe4d6;--soft:#a8968a;--line:#2e2420;--red:#d0242c;--red2:#ff4a52;--green:#3ccf7a;--gold:#ffd23a}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% -10%,rgba(160,20,28,.25),transparent 55%),var(--bg);color:var(--ink);font:16px/1.8 "Noto Sans KR",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+header.top{position:sticky;top:0;z-index:10;background:rgba(12,9,8,.85);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.top div{max-width:860px;margin:0 auto;padding:12px 20px;display:flex;flex-wrap:nowrap;gap:16px;align-items:center;overflow-x:auto;scrollbar-width:none}header.top div::-webkit-scrollbar{display:none}header.top a{white-space:nowrap}
+@media(max-width:480px){header.top div{gap:12px;padding:11px 16px}header.top a{font-size:13px}header.top .logo{font-size:17px}}
+header.top .logo{font-weight:900;color:var(--red2);text-decoration:none;font-size:19px;margin-right:auto;letter-spacing:-.02em}
+header.top a{color:var(--ink);text-decoration:none;font-size:14px;opacity:.85}header.top a:hover{opacity:1;color:var(--red2)}
+main{max-width:860px;margin:0 auto;padding:30px 20px 60px}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.25;margin:0 0 8px;letter-spacing:-.02em}
+h2{font-size:22px;margin:44px 0 12px;line-height:1.4;display:flex;align-items:center;gap:10px;letter-spacing:-.01em}
+h2 .n{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--red);color:#fff;font-size:17px;flex:none}
+h3{font-size:17px;margin:22px 0 4px}
+p{margin:0 0 12px}.soft{color:var(--soft);font-size:15px}a{color:var(--red2)}
+ul{padding-left:1.2em}li{margin:4px 0}b{color:#fff}
+.cta{display:inline-block;margin:20px 0 0;padding:14px 26px;border-radius:14px;background:var(--red);color:#fff!important;text-decoration:none;font-weight:800;box-shadow:0 10px 30px -10px rgba(208,36,44,.7)}
+.cta:hover{background:#e02b34}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:24px;align-items:center;margin-bottom:10px}
+.hero img{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;border-radius:20px;border:1px solid var(--line);box-shadow:0 20px 50px -20px #000}
+@media(max-width:700px){.hero{grid-template-columns:1fr}}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px 16px}
+.step .e{font-size:30px;line-height:1}.step b{display:block;margin:8px 0 2px;font-size:17px}.step span{color:var(--soft);font-size:14px;line-height:1.6}
+@media(max-width:600px){.steps{grid-template-columns:1fr}}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px 20px;margin:12px 0}
+.tip{background:linear-gradient(135deg,rgba(60,207,122,.10),rgba(60,207,122,.03));border:1px solid rgba(60,207,122,.3);border-radius:14px;padding:12px 16px;font-size:15px;margin:12px 0}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin:16px 0}
+.tool{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px;transition:transform .15s,border-color .15s}
+.tool:hover{transform:translateY(-2px);border-color:#4a3a33}
+.tool .th{display:flex;align-items:center;gap:10px;margin-bottom:6px}.tool .ic{font-size:26px;width:44px;height:44px;display:grid;place-items:center;border-radius:12px;background:var(--panel2)}
+.tool h3{margin:0;font-size:17px}.tool p{margin:0;font-size:14px;line-height:1.65;color:#d8cabd}
+.tag{display:inline-block;font-size:11px;font-weight:800;padding:2px 8px;border-radius:99px;margin-left:auto}
+.tag.free{background:rgba(60,207,122,.15);color:var(--green)}.tag.ad{background:rgba(208,36,44,.18);color:var(--red2)}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.toc a{padding:7px 13px;border-radius:99px;background:var(--panel);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:14px}
+.toc a:hover{border-color:var(--red)}
+.list a{display:block;padding:16px 18px;margin:10px 0;border-radius:16px;background:var(--panel);border:1px solid var(--line);text-decoration:none;color:var(--ink)}.list a b{display:block;font-size:17px;margin-bottom:2px}.list a span{color:var(--soft);font-size:14px}
+.list a:hover{border-color:var(--red)}
+h3+p{color:#d8cabd}
+footer{max-width:860px;margin:0 auto;padding:24px 20px 40px;border-top:1px solid var(--line);font-size:13px;color:var(--soft)}footer a{color:inherit}
+</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4380247693181950" crossorigin="anonymous"></script>
+
+<link rel="alternate" hreflang="ko" href="https://pettyrevenge.kr/about.html">
+<link rel="alternate" hreflang="en" href="https://pettyrevenge.kr/en/about.html">
+<link rel="alternate" hreflang="ja" href="https://pettyrevenge.kr/ja/about.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://pettyrevenge.kr/zh/about.html">
+<link rel="alternate" hreflang="x-default" href="https://pettyrevenge.kr/about.html">
+<style id="i18n-css">.langsel{font:inherit;font-size:13px;color:var(--ink,#efe4d6);background:transparent;border:1px solid #4a3a33;border-radius:8px;padding:2px 4px;flex:none}.langsel option{color:#000}</style>
+</head>
+<body>
+<header class="top"><div><a class="logo" href="/?lang=en">Petty Revenge</a><a href="guide.html">How to use</a><a href="blog/">Stress Stories</a><a href="faq.html">FAQ</a><a href="about.html">About</a><select class="langsel" aria-label="Language" onchange="var v=this.value.split('|');try{localStorage.setItem('lang',v[0])}catch(e){}location.href=v[1]"><option value="ko|https://pettyrevenge.kr/about.html">한국어</option><option value="en|https://pettyrevenge.kr/en/about.html" selected>English</option><option value="ja|https://pettyrevenge.kr/ja/about.html">日本語</option><option value="zh|https://pettyrevenge.kr/zh/about.html">中文</option></select></div></header>
+<main>
+<h1>So what is Petty Revenge?</h1>
+<p class="soft">No blood. Just bumps.</p>
+<p>Everyone has moments when they can't get openly angry. The person who stole your idea in a meeting, the friend who's always late, the situation that never changes no matter how often you bring it up. You know holding it in is the grown-up thing to do, but inside you're still simmering. Petty Revenge is a small web toy made to shake off that simmer <b>in a way that hurts no one</b>.</p>
+<p>Pick a photo and it finds the eyes, nose and mouth and wraps them onto a squishy 3D head. Then just tap away with cartoonish tools like a slipper, a squeaky hammer, tweezers, a bucket of poop water, eyebrow wax or a feather. With each hit the head wobbles, bumps swell up, bandages appear, the face scrunches, and eventually they start begging for forgiveness. Tickle them and they'll giggle, too.</p>
+
+<h2>Why I made it</h2>
+<p>Stress that piles up tends to burst out in the wrong places. You snap at people close to you, sleep badly, or can't focus. But actually unloading on someone damages the relationship and leaves you with regret. Somewhere in between, I wondered: what if you could make <b>"revenge that stays in your head"</b> visible? Write the words you never said in the Death Notebook, make a charm and stick it on, give them ten boinks with a squeaky hammer — and strangely, the anger starts to feel a little silly.</p>
+
+<h2>How it's built</h2>
+<ul>
+<li><b>Everything happens on your device.</b> Face detection, 3D rendering and even the sound effects all run inside your browser. Your photo is never sent to a server or stored anywhere.</li>
+<li><b>Not cruel.</b> There's no blood, no wounds, no weapons. Getting hit means bumps, bandages and a few tears — that's it.</li>
+<li><b>No install.</b> It works right in your phone or PC browser. On phones it's designed around pressing and rubbing with your finger.</li>
+</ul>
+
+<h2>Please keep this in mind</h2>
+<p>Petty Revenge is for laughing things off on your own. Please don't send an image made from someone's photo to that person, or post it in group chats or on social media to make fun of them. A joke can turn into harassment in an instant. That's why there's no feature to send photos to social media: saving goes only to your own device, and sharing is limited to the site link. See the <a href="terms.html">Terms of Service</a> for details.</p>
+
+<h2>Who it's for</h2>
+<ul>
+<li>Office workers who swallowed what they wanted to say in a meeting and want to shake it off on the way home</li>
+<li>People who felt hurt by a friend or family member but don't want a fight</li>
+<li>People who know they'd regret getting angry, and want to let it out somewhere safe first</li>
+<li>Anyone who just enjoys tapping a squishy head</li>
+</ul>
+<h2>Other ways to handle stress, too</h2>
+<p>A toy is just a brief breather. That's why I regularly post articles in <a href="blog/">Stress Stories</a> on getting through the first few minutes of anger, sorting out hurtful words, and habits for sleepless nights. If the same person keeps wearing you down, a conversation, some distance or help from people around you may matter more than a toy.</p>
+
+<h2>Who made it</h2>
+<p>I'm a solo developer building this as a side project while working a day job. Send bugs, ideas and tool suggestions anytime to <a href="mailto:minkyung10271@gmail.com">minkyung10271@gmail.com</a>. Several suggestions I received (tickling, pimple popping, the forehead flick) actually became tools.</p>
+<a class="cta" href="/?lang=en">Go get your petty revenge now</a>
+</main>
+<footer><a href="about.html">About</a> · <a href="terms.html">Terms of Service</a> · <a href="privacy.html">Privacy Policy</a> · <a href="mailto:minkyung10271@gmail.com">Contact minkyung10271@gmail.com</a><br>© 2026 Petty Revenge. Stress relief with no blood.</footer>
+</body>
+</html>

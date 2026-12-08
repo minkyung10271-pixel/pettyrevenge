@@ -1,0 +1,102 @@
+@@en
+TITLE: About — Petty Revenge
+DESC: Petty Revenge is a web toy that puts a face photo on a squishy 3D head so you can tap away your stress with toy tools.
+<h1>So what is Petty Revenge?</h1>
+<p class="soft">No blood. Just bumps.</p>
+<p>Everyone has moments when they can't get openly angry. The person who stole your idea in a meeting, the friend who's always late, the situation that never changes no matter how often you bring it up. You know holding it in is the grown-up thing to do, but inside you're still simmering. Petty Revenge is a small web toy made to shake off that simmer <b>in a way that hurts no one</b>.</p>
+<p>Pick a photo and it finds the eyes, nose and mouth and wraps them onto a squishy 3D head. Then just tap away with cartoonish tools like a slipper, a squeaky hammer, tweezers, a bucket of poop water, eyebrow wax or a feather. With each hit the head wobbles, bumps swell up, bandages appear, the face scrunches, and eventually they start begging for forgiveness. Tickle them and they'll giggle, too.</p>
+
+<h2>Why I made it</h2>
+<p>Stress that piles up tends to burst out in the wrong places. You snap at people close to you, sleep badly, or can't focus. But actually unloading on someone damages the relationship and leaves you with regret. Somewhere in between, I wondered: what if you could make <b>"revenge that stays in your head"</b> visible? Write the words you never said in the Death Notebook, make a charm and stick it on, give them ten boinks with a squeaky hammer — and strangely, the anger starts to feel a little silly.</p>
+
+<h2>How it's built</h2>
+<ul>
+<li><b>Everything happens on your device.</b> Face detection, 3D rendering and even the sound effects all run inside your browser. Your photo is never sent to a server or stored anywhere.</li>
+<li><b>Not cruel.</b> There's no blood, no wounds, no weapons. Getting hit means bumps, bandages and a few tears — that's it.</li>
+<li><b>No install.</b> It works right in your phone or PC browser. On phones it's designed around pressing and rubbing with your finger.</li>
+</ul>
+
+<h2>Please keep this in mind</h2>
+<p>Petty Revenge is for laughing things off on your own. Please don't send an image made from someone's photo to that person, or post it in group chats or on social media to make fun of them. A joke can turn into harassment in an instant. That's why there's no feature to send photos to social media: saving goes only to your own device, and sharing is limited to the site link. See the <a href="terms.html">Terms of Service</a> for details.</p>
+
+<h2>Who it's for</h2>
+<ul>
+<li>Office workers who swallowed what they wanted to say in a meeting and want to shake it off on the way home</li>
+<li>People who felt hurt by a friend or family member but don't want a fight</li>
+<li>People who know they'd regret getting angry, and want to let it out somewhere safe first</li>
+<li>Anyone who just enjoys tapping a squishy head</li>
+</ul>
+<h2>Other ways to handle stress, too</h2>
+<p>A toy is just a brief breather. That's why I regularly post articles in <a href="blog/">Stress Stories</a> on getting through the first few minutes of anger, sorting out hurtful words, and habits for sleepless nights. If the same person keeps wearing you down, a conversation, some distance or help from people around you may matter more than a toy.</p>
+
+<h2>Who made it</h2>
+<p>I'm a solo developer building this as a side project while working a day job. Send bugs, ideas and tool suggestions anytime to <a href="mailto:minkyung10271@gmail.com">minkyung10271@gmail.com</a>. Several suggestions I received (tickling, pimple popping, the forehead flick) actually became tools.</p>
+<a class="cta" href="./">Go get your petty revenge now</a>
+@@ja
+TITLE: サービス紹介 — ささやかな仕返し
+DESC: 「ささやかな仕返し」は、顔写真をぷにぷにの3D頭にかぶせて、おもちゃの道具でポコポコ叩いてストレスを発散するWebゲームです。
+<h1>「ささやかな仕返し」とは</h1>
+<p class="soft">血は出ません。たんこぶができるだけです。</p>
+<p>誰にでも、面と向かって怒れない瞬間があります。会議で自分のアイデアを横取りした人、毎回約束の時間に遅れる友だち、何度言っても変わらない状況。ガマンするのが大人だとわかっていても、心の中はグツグツ煮えたぎりますよね。「ささやかな仕返し」は、そのグツグツを<b>誰も傷つけないやり方で</b>吹き飛ばすために作った小さなWebゲームです。</p>
+<p>写真を1枚選ぶと、顔の目・鼻・口を見つけてぷにぷにの3D頭にかぶせてくれます。あとはスリッパ、ピコピコハンマー、ピンセット、汚水バケツ、眉毛ワックス、羽根のようなマンガっぽい道具でポコポコ叩くだけ。叩くたびに頭がぷるんと揺れ、たんこぶがふくらみ、絆創膏が貼られ、顔がしかめっ面になり、最後にはごめんなさいと謝り始めます。くすぐるとケラケラ笑うことも。</p>
+
+<h2>作った理由</h2>
+<p>ストレスはためこむと、思わぬところで爆発します。身近な人に八つ当たりしたり、眠れなかったり、集中できなかったり。かといって実際に誰かに怒りをぶつけると、関係も壊れて後悔だけが残ります。その間のどこかで、<b>「心の中だけの仕返し」</b>を目に見える形にしたらどうだろう、という思いから始まりました。言えなかった一言をあの世の手帳に書き、お札を作って貼り、ピコピコハンマーで10発くらい叩くと、不思議と怒りが少しおかしく思えてきます。</p>
+
+<h2>こんなふうに作りました</h2>
+<ul>
+<li><b>処理はすべてあなたの端末で。</b> 写真の顔認識、3D描画、効果音まで、全部ブラウザの中で動きます。写真はサーバーに送られず、どこにも保存されません。</li>
+<li><b>残酷にしない。</b> 血や傷、武器の表現は入れていません。叩かれるとたんこぶと絆創膏、涙くらいが全部です。</li>
+<li><b>インストール不要。</b> スマホでもPCでもブラウザですぐ遊べます。スマホでは指で押したりこすったりする操作に合わせて作りました。</li>
+</ul>
+
+<h2>必ず守ってください</h2>
+<p>「ささやかな仕返し」は、ひとりで笑って吹っ切るためのものです。他人の写真で作った画面をその人に送ったり、グループチャットやSNSに投稿してからかったりするのには使わないでください。いたずらがいじめに変わるのは一瞬です。そのため、写真をSNSに送る機能はなく、保存は自分の端末だけ、共有はサイトのURLだけにしてあります。詳しくは<a href="terms.html">利用規約</a>をご覧ください。</p>
+
+<h2>こんな人におすすめ</h2>
+<ul>
+<li>会議で言いたいことを飲み込んだ日、帰り道にちょっと発散したい会社員</li>
+<li>友だちや家族に傷ついたけど、ケンカはしたくない人</li>
+<li>怒ったら後悔するとわかっていて、まず安全な場所で発散してみたい人</li>
+<li>ただぷにぷにの頭をポコポコ叩くのが楽しい人</li>
+</ul>
+<h2>ストレスと付き合うほかの方法も</h2>
+<p>ゲームはほんの一息つくための場所です。だから<a href="blog/">ストレスのはなし</a>では、怒りの最初の数分を乗り切る方法、傷ついた言葉の整理のしかた、眠れない夜のための習慣などの記事を続けて載せています。同じ人のせいでずっとつらいなら、ゲームよりも話し合いや距離を置くこと、周りの助けがもっと必要かもしれません。</p>
+
+<h2>作った人</h2>
+<p>会社勤めをしながらサイドプロジェクトとして作っている個人開発者です。バグ、アイデア、新しい道具の提案はいつでも<a href="mailto:minkyung10271@gmail.com">minkyung10271@gmail.com</a>へ送ってください。実際にいただいた提案のいくつか（くすぐり、ニキビつぶし、デコピン）が道具になりました。</p>
+<a class="cta" href="./">今すぐささやかに仕返ししに行く</a>
+@@zh
+TITLE: 关于我们 — 小小报复
+DESC: "小小报复"是一款网页小游戏：把脸部照片贴到软软的3D头上，用玩具道具咚咚敲，释放压力。
+<h1>"小小报复"是什么？</h1>
+<p class="soft">不流血，只起包。</p>
+<p>谁都有不能当面发火的时候。会上抢了你点子的人、每次都迟到的朋友、怎么说都不会改变的处境。明知道忍住才是成熟，心里却还是火冒三丈。"小小报复"就是为了<b>用不伤害任何人的方式</b>把这股火发泄出去而做的小小网页游戏。</p>
+<p>选一张照片，它会找到眼睛、鼻子、嘴，贴到软软的3D头上。然后用拖鞋、玩具锤、镊子、一桶脏水、眉毛蜜蜡、羽毛这类卡通道具咚咚敲就行。每打一下，头会晃动、鼓包、贴上创可贴、表情皱成一团，最后开始求饶。挠痒痒的话还会咯咯笑。</p>
+
+<h2>为什么做这个</h2>
+<p>压力积攒久了，就会在意想不到的地方爆发。会对亲近的人乱发脾气、睡不好、无法集中。可真把火撒到别人身上，既伤关系，事后也只剩后悔。在这两者之间，我想：如果能把<b>"只在心里进行的复仇"</b>变得看得见，会怎么样？把没说出口的话写进阴间笔记本，做一张符贴上去，用玩具锤敲上十来下，神奇的是，怒气就变得有点好笑了。</p>
+
+<h2>我们是这样做的</h2>
+<ul>
+<li><b>所有处理都在你的设备上。</b> 照片里的人脸识别、3D渲染、连音效都在浏览器里运行。照片不会发送到服务器，也不会保存在任何地方。</li>
+<li><b>不残忍。</b> 没有血、伤口或武器。挨打后只会有包、创可贴和眼泪。</li>
+<li><b>无需安装。</b> 手机和电脑浏览器都能直接玩。手机端专门针对用手指按压和搓动的操作设计。</li>
+</ul>
+
+<h2>请务必遵守</h2>
+<p>"小小报复"是用来自己笑一笑、释放一下的。请不要把用别人照片做的画面发给本人，也不要发到群聊或社交媒体上取笑别人。玩笑变成霸凌只在一瞬间。所以我们没有把照片发到社交媒体的功能，保存只能存到自己的设备，分享只能分享网站链接。详情请见<a href="terms.html">服务条款</a>。</p>
+
+<h2>推荐给这些人</h2>
+<ul>
+<li>开会时把想说的话咽了回去，下班路上想稍微发泄一下的上班族</li>
+<li>对朋友或家人感到委屈，但又不想吵架的人</li>
+<li>知道发火会后悔，想先在安全的地方释放一下的人</li>
+<li>单纯觉得咚咚敲软软的头很好玩的人</li>
+</ul>
+<h2>还有其他应对压力的方法</h2>
+<p>游戏只是暂时喘口气的地方。所以我们在<a href="blog/">压力小故事</a>里持续发布文章：如何熬过生气的最初几分钟、如何整理伤人的话、适合失眠夜晚的习惯等。如果总是因为同一个人而痛苦，比起游戏，或许更需要沟通、保持距离或身边人的帮助。</p>
+
+<h2>开发者</h2>
+<p>我是一边上班一边做副业项目的个人开发者。发现bug、有想法或想推荐新道具，随时发邮件到<a href="mailto:minkyung10271@gmail.com">minkyung10271@gmail.com</a>。收到的建议里有好几个（挠痒痒、挤痘痘、弹脑门）真的变成了道具。</p>
+<a class="cta" href="./">现在就去小小报复一下</a>
