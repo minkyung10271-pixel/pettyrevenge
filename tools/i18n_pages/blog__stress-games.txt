@@ -1,0 +1,54 @@
+@@en
+TITLE: Stress-Relief Games: 5 Principles for Playing Them Healthily — Petty Revenge
+DESC: Principles worth remembering when you blow off steam with games about hitting and smashing.
+<p><a href="./">← Stress Stories</a></p><h1>Stress-Relief Games: 5 Principles for Playing Them Healthily</h1><p class="soft">Petty Revenge · December 2026</p>
+<p>Punching a pillow, playing a smashing game, screaming. These are common things people do when angry. But these outlets don't always help. Depending on how you do them, you may feel better — or end up even angrier. Here are the principles I thought about while making Petty Revenge.</p>
+<h2>1. There should be laughter in it</h2>
+<p>Recreating your anger as is and hitting harder and harder can be closer to practicing anger. The more you rage, the more used to raging you get. But when the results are ridiculous, it's a different story. Seeing a bump boing up on someone's head, their nose hairs plucked, or them giggling from a tickle turns anger into laughter. That's why Petty Revenge has only cartoonish reactions instead of blood or wounds.</p>
+<h2>2. Keep it short, with an end</h2>
+<p>Stress-relief play is best kept short and then finished. Shake it off for about 10 minutes, then wrap up with "that's it for today." Play that goes on endlessly easily turns from relief into avoidance.</p>
+<h2>3. Don't let it reach real people</h2>
+<p>This is the most important principle. On-screen play should end on screen. The moment you send the result screen to the person or post it in a group chat where many people see it, it stops being stress relief and becomes harassment. Even if it was a joke to you, the person receiving it may feel threatened or insulted. That's why Petty Revenge's share feature sends only numbers, without the photo.</p>
+<h2>4. Move your body, too</h2>
+<p>Tapping the screen is fine, but when you can, pair it with activities that move your body more. Exercise that makes you sweat a little — brisk walking, climbing stairs, jumping rope — is effective at using up energy built up by stress. Think of the game as the start button and exercise as the finish.</p>
+<h2>5. If it keeps happening, look at the cause</h2>
+<p>If you're uploading the same person's photo every day, it's time to think seriously about that relationship or situation. Play is only a brief breather; it doesn't solve the problem. Consider whether it's something you can talk through, a relationship you need distance from, or a situation where you should ask for help. If it's too much to handle alone, getting help from people around you or a counseling service is a brave choice.</p>
+<h2>In short</h2>
+<p>Good stress relief leaves you feeling lighter afterward, hurts no one, and brings no regrets the next day. Petty, silly and short. That's plenty.</p>
+<a class="cta" href="../">Try Petty Revenge</a>
+@@ja
+TITLE: ストレス解消ゲーム、健康的に楽しむための5つの原則 — ささやかな仕返し
+DESC: 叩いたり壊したりするゲームでストレスを発散する時に覚えておきたい原則。
+<p><a href="./">← ストレスのはなし</a></p><h1>ストレス解消ゲーム、健康的に楽しむための5つの原則</h1><p class="soft">ささやかな仕返し · 2026年12月</p>
+<p>枕を叩く、壊すゲームをする、叫ぶ。腹が立った時によくする行動ですよね。でも、こうした発散方法がいつも役に立つとは限りません。やり方しだいで気分が晴れることもあれば、かえって怒りが大きくなることもあります。「ささやかな仕返し」を作りながら考えた原則をまとめてみました。</p>
+<h2>1. 笑いが混ざっていること</h2>
+<p>怒りをそのまま再現して、もっと強く叩くやり方は、怒りを練習することに近いかもしれません。怒るほど怒ることに慣れてしまうんです。一方、結果がこっけいなら話は別です。頭にたんこぶがポコッとでき、鼻毛が抜かれ、くすぐられてケラケラ笑う姿を見ると、怒りが笑いに変わります。だから「ささやかな仕返し」には、血や傷のかわりにマンガのような反応だけを入れました。</p>
+<h2>2. 短く、終わりがあること</h2>
+<p>ストレス解消のための遊びは、短くやって終えるのがいいです。10分くらい吹き飛ばしたら「今日はここまで」と締めくくる。終わりなく続く遊びは、発散ではなく逃避になりがちです。</p>
+<h2>3. 実在の人に届かないこと</h2>
+<p>いちばん大事な原則です。画面の中の遊びは画面の中で終わらせること。結果画面を本人に送ったり、大勢が見るグループチャットに投稿したりした瞬間、それはストレス解消ではなくいじめになります。自分は冗談のつもりでも、受け取る人には脅しや侮辱に感じられるかもしれないからです。「ささやかな仕返し」の共有機能が、写真なしで数字だけを送る理由です。</p>
+<h2>4. 体も一緒に動かすこと</h2>
+<p>画面を叩くのもいいですが、できれば体を大きく動かす活動と組み合わせましょう。速歩き、階段のぼり、縄跳びのように少し汗をかく運動は、ストレスでたまったエネルギーを使うのに効果的です。ゲームはスタートボタン、運動は仕上げと考えてもいいですね。</p>
+<h2>5. くり返されるなら原因を見ること</h2>
+<p>毎日同じ人の写真を上げているなら、その関係や状況について真剣に考える時です。遊びはほんの一息つくためのもので、問題を解決してはくれません。話し合いで解決できることなのか、距離を置くべき関係なのか、助けを求めるべき状況なのかを見てみましょう。ひとりで抱えきれないなら、周りの人や相談機関の助けを借りるのも勇気ある選択です。</p>
+<h2>まとめ</h2>
+<p>いいストレス解消とは、終わったあとに気分が軽くなり、誰も傷つかず、翌日に後悔がないものです。ささやかに、こっけいに、短く。それで十分です。</p>
+<a class="cta" href="../">ささやかな仕返しをやってみる</a>
+@@zh
+TITLE: 解压游戏，健康享受的5个原则 — 小小报复
+DESC: 用打打砸砸的游戏解压时值得记住的原则。
+<p><a href="./">← 压力小故事</a></p><h1>解压游戏，健康享受的5个原则</h1><p class="soft">小小报复 · 2026年12月</p>
+<p>打枕头、玩砸东西的游戏、大喊大叫。这些都是生气时常做的事。可是这类发泄方式并不总是有帮助。做法不同，有时心情会变好，有时反而更生气。这里整理了我在做"小小报复"时思考过的几条原则。</p>
+<h2>1. 要带点笑</h2>
+<p>原封不动地重现怒气、越打越狠，可能更接近于在练习生气。越发火，就越习惯发火。但如果结果很滑稽，就不一样了。看到头上"噗"地鼓起包、鼻毛被拔、被挠得咯咯笑的样子，怒气就会变成笑。所以"小小报复"里没有血和伤口，只有卡通式的反应。</p>
+<h2>2. 要短，要有结束</h2>
+<p>解压的游戏最好玩一会儿就结束。发泄10分钟左右，然后说一句"今天就到这儿"收尾。没完没了的游戏，很容易从发泄变成逃避。</p>
+<h2>3. 不要波及真实的人</h2>
+<p>这是最重要的原则。屏幕里的游戏要在屏幕里结束。一旦把结果画面发给本人，或者发到很多人能看到的群里，那就不再是解压，而是霸凌了。就算你只是开玩笑，对方也可能感到被威胁或侮辱。这也是"小小报复"的分享功能只发送数字、不带照片的原因。</p>
+<h2>4. 身体也要动起来</h2>
+<p>敲屏幕也不错，但可以的话，搭配一些让身体大幅活动的事。快走、爬楼梯、跳绳这类能出点汗的运动，能有效消耗压力积攒的能量。可以把游戏当作开始键，把运动当作收尾。</p>
+<h2>5. 反复发生就要看原因</h2>
+<p>如果你每天都在上传同一个人的照片，那就该认真想想这段关系或处境了。游戏只是暂时的喘息，不能解决问题。看看这是能通过沟通解决的事、需要保持距离的关系，还是该寻求帮助的情况。一个人扛不住的话，寻求身边人或咨询机构的帮助，也是勇敢的选择。</p>
+<h2>总结</h2>
+<p>好的解压方式，是结束后心情变轻松、没有人受伤、第二天不会后悔。小小地、滑稽地、短短地。这样就足够了。</p>
+<a class="cta" href="../">试试小小报复</a>

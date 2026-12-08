@@ -1,0 +1,75 @@
+@@en
+TITLE: An Emotion Journal: Lighter Just by Writing — Petty Revenge
+DESC: Five minutes a day to put feelings into words. An easy way to start an emotion journal.
+<p><a href="./">← Stress Stories</a></p><h1>An Emotion Journal: Lighter Just by Writing</h1><p class="soft">Petty Revenge · December 2026</p>
+<p>Thoughts that spin around in your head strangely sort themselves out once you write them down. When there's no one to talk to, or when it's something you can't tell anyone, an <b>emotion journal</b> can be a good outlet.</p>
+<h2>Why writing makes it lighter</h2>
+<p>Feelings seem bigger than they are while they're in your head. To put them into words you have to choose words and decide on an order, and in that process you gain a little distance from the feeling. When you read it back, sometimes you think "that's not such a big deal after all," and sometimes you discover the reason: "Oh, so that's why I was struggling."</p>
+<h2>A 5-minute emotion journal template</h2>
+<ol>
+<li><b>What happened today</b> — Just the facts, a line or two. "My opinion got brushed off in the meeting."</li>
+<li><b>What I felt then</b> — More specific than "annoyed." "Felt ignored, wronged, a little embarrassed."</li>
+<li><b>How my body reacted</b> — "My face felt hot and my shoulders tensed up."</li>
+<li><b>What I want</b> — "I wish they'd hear my opinion out to the end."</li>
+<li><b>One small thing I can do tomorrow</b> — "Before the next meeting, try sending my manager a separate summary."</li>
+</ol>
+<h2>Tips for writing</h2>
+<ul>
+<li>Don't worry about spelling or style. No one will read it.</li>
+<li>Swearing is fine. A journal is a safe place to pour out your feelings.</li>
+<li>You don't have to write every day. Just writing on the messy days is enough.</li>
+<li>Write a line about something good, too. It'll give you strength when you read it later.</li>
+</ul>
+<h2>Petty Revenge's Death Notebook</h2>
+<p>Petty Revenge has a playful "Death Notebook" where you write a name and a story. If a serious journal feels like too much, it's fine to get things out first in a light, funny way like this. If you can snicker after writing it, you're already halfway there.</p>
+<a class="cta" href="../">Try Petty Revenge</a>
+@@ja
+TITLE: 書くだけで心が軽くなる感情日記 — ささやかな仕返し
+DESC: 1日5分、感情を文字にする習慣。気軽に始める感情日記の書き方。
+<p><a href="./">← ストレスのはなし</a></p><h1>書くだけで心が軽くなる感情日記</h1><p class="soft">ささやかな仕返し · 2026年12月</p>
+<p>頭の中でぐるぐる回っていた考えも、文字にすると不思議と整理されます。話を聞いてくれる人がいない時、あるいは誰にも言いにくいことの時、<b>感情日記</b>はいい出口になってくれます。</p>
+<h2>なぜ書くと軽くなるのか</h2>
+<p>感情は頭の中にある時、実際より大きく感じられます。文字にするには言葉を選び、順番を決めなければなりませんが、その過程で感情と少し距離ができるんです。書き終えて読み返すと「思ったよりたいしたことないな」と感じることもあれば、「ああ、これのせいでつらかったんだ」と理由に気づくこともあります。</p>
+<h2>5分でできる感情日記のテンプレート</h2>
+<ol>
+<li><b>今日あったこと</b> — 事実だけを1〜2行。「会議でわたしの意見がスルーされた。」</li>
+<li><b>その時感じた気持ち</b> — 「イライラ」より具体的に。「無視された感じ、悔しさ、ちょっと恥ずかしさ。」</li>
+<li><b>体の反応</b> — 「顔がカッと熱くなって、肩がこわばった。」</li>
+<li><b>わたしが望むこと</b> — 「わたしの意見も最後まで聞いてほしい。」</li>
+<li><b>明日できる小さなこと</b> — 「次の会議の前に、チーム長に別途まとめて送ってみる。」</li>
+</ol>
+<h2>上手に書くコツ</h2>
+<ul>
+<li>誤字や文章力は気にしないで。誰も見ません。</li>
+<li>悪口を書いても大丈夫。日記帳は感情を安全に吐き出す場所ですから。</li>
+<li>毎日書かなくてもいいんです。心がごちゃごちゃな日だけでも十分です。</li>
+<li>よかったことも1行ずつ書いてみましょう。あとで読む時に力になります。</li>
+</ul>
+<h2>「ささやかな仕返し」のあの世の手帳</h2>
+<p>「ささやかな仕返し」には、名前とエピソードを書くお遊びの「あの世の手帳」があります。真面目な日記が重く感じるなら、こんなふうに軽くて笑える方法でまず吐き出してみるのもいいですよ。書いたあとにフッと笑えたら、それで半分はほぐれています。</p>
+<a class="cta" href="../">ささやかな仕返しをやってみる</a>
+@@zh
+TITLE: 光是写下来心就变轻的情绪日记 — 小小报复
+DESC: 每天5分钟，把情绪写成文字的习惯。轻松开始写情绪日记的方法。
+<p><a href="./">← 压力小故事</a></p><h1>光是写下来心就变轻的情绪日记</h1><p class="soft">小小报复 · 2026年12月</p>
+<p>在脑子里打转的念头，一旦写下来就会奇妙地变得有条理。没人可以倾诉的时候，或者是难以对任何人开口的事情时，<b>情绪日记</b>会是一个很好的出口。</p>
+<h2>为什么写下来就会变轻</h2>
+<p>情绪待在脑子里时，会感觉比实际更大。要把它写成文字，就得挑选词语、安排顺序，在这个过程中，你和情绪之间就拉开了一点距离。写完再读一遍，有时会觉得"其实没那么严重"，有时也会发现原因："啊，原来我是因为这个才难受。"</p>
+<h2>5分钟情绪日记模板</h2>
+<ol>
+<li><b>今天发生的事</b> — 只写事实，一两行。"开会时我的意见被无视了。"</li>
+<li><b>当时的感受</b> — 比"烦"更具体。"被忽视的感觉、委屈、有点丢脸。"</li>
+<li><b>身体的反应</b> — "脸发烫，肩膀僵住了。"</li>
+<li><b>我希望的是</b> — "希望大家能把我的意见听完。"</li>
+<li><b>明天能做的一件小事</b> — "下次开会前，单独整理好发给组长。"</li>
+</ol>
+<h2>写好的诀窍</h2>
+<ul>
+<li>别在意错别字和文笔。没人会看。</li>
+<li>骂人也没关系。日记本就是安全倾倒情绪的地方。</li>
+<li>不用每天都写。心里乱的时候写就够了。</li>
+<li>也写一行好事。以后读的时候会给你力量。</li>
+</ul>
+<h2>"小小报复"的阴间笔记本</h2>
+<p>"小小报复"里有一本写名字和事由的恶搞"阴间笔记本"。如果正经写日记让你有压力，不妨先用这种轻松好笑的方式倒出来。写完能扑哧一笑的话，就已经释放了一半。</p>
+<a class="cta" href="../">试试小小报复</a>

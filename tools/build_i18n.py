@@ -81,9 +81,9 @@ def head_common(s, lang, path):
 def header(lang, path, prefix):
     logo, g, b, f, a = NAV[lang]
     home = prefix + './' if lang == 'ko' else f'/?lang={lang}'
-    return (f'<header class="top"><div><a class="logo" href="{home}">{logo}</a><a href="{prefix}guide.html">{g}</a>'
-            f'<a href="{prefix}blog/">{b}</a><a href="{prefix}faq.html">{f}</a><a href="{prefix}about.html">{a}</a>'
-            f'{switcher(lang, path)}</div></header>')
+    return (f'<header class="top"><div><a class="logo" href="{home}">{logo}</a>{switcher(lang, path)}'
+            f'<a href="{prefix}guide.html">{g}</a><a href="{prefix}blog/">{b}</a><a href="{prefix}faq.html">{f}</a>'
+            f'<a href="{prefix}about.html">{a}</a></div></header>')
 
 
 def build_ko(path):

@@ -1,0 +1,63 @@
+@@en
+TITLE: Why Laughter Reduces Stress — Petty Revenge
+DESC: That feeling of lightness after snickering at a silly prank. Laughter and stress, explained in everyday language.
+<p><a href="./">← Stress Stories</a></p><h1>Why Laughter Reduces Stress</h1><p class="soft">Petty Revenge · December 2026</p>
+<p>Even when you're furious, sometimes someone makes an off-the-wall joke and you burst out laughing. And afterward, strangely, your anger has shrunk a little. Laughter doesn't solve stress, but it changes how you face it.</p>
+<h2>Laughing loosens your body first</h2>
+<p>A big laugh makes you breathe deeply, and when it's over, your body feels less tense. Shoulders and jaw that stiffened under stress can loosen on their own the moment you laugh. That's why you feel lighter after a good laugh.</p>
+<h2>Laughter creates distance</h2>
+<p>Being able to see something as funny means you've gained a little distance from it. When a situation that was tormenting you starts to look ridiculous, it loses some of its power. Like how someone who made you angry feels far less intimidating when you picture them with a bump on their head, begging, "I'm sorry…"</p>
+<h2>Laughing together connects us</h2>
+<p>Laughing with a friend about the same thing gives you the feeling of "it's not just me." When something you were struggling with alone becomes a story you can laugh about together, it's much more bearable. But if the joke is about a real person, keep to the line of not hurting them behind their back.</p>
+<h2>Ways to add more laughter to everyday life</h2>
+<ul>
+<li>Keep a list of favorite comedy videos and watch one when you're worn out</li>
+<li>Stay in touch often with friends who laugh easily</li>
+<li>Rewrite absurd things that happened to you as funny stories</li>
+<li>Don't be embarrassed by silly games</li>
+</ul>
+<h2>In short</h2>
+<p>Laughter doesn't make problems disappear, but it gives you room to breathe in front of them. That's also why Petty Revenge uses bumps instead of blood and a squeaky hammer instead of weapons — so you can snicker and let it go instead of feeding the anger.</p>
+<a class="cta" href="../">Try Petty Revenge</a>
+@@ja
+TITLE: 笑いがストレスを減らしてくれる理由 — ささやかな仕返し
+DESC: くだらないいたずらにフッと笑うと心が軽くなる経験。笑いとストレスの関係を日常の言葉でまとめました。
+<p><a href="./">← ストレスのはなし</a></p><h1>笑いがストレスを減らしてくれる理由</h1><p class="soft">ささやかな仕返し · 2026年12月</p>
+<p>すごく腹が立っている時でも、誰かがとんちんかんな冗談を言うと思わず吹き出してしまうことがあります。そして笑ったあと、不思議と怒りが少し小さくなっていますよね。笑いはストレスを解決してはくれませんが、ストレスへの向き合い方を変えてくれます。</p>
+<h2>笑うと体が先にほぐれる</h2>
+<p>大笑いすると深く息をするようになり、笑い終わったあとに体の緊張がほどける感じがします。ストレスでこわばっていた肩やあごが、笑った瞬間に自然とゆるむことも。だからひとしきり笑うと体が軽くなったと感じるんです。</p>
+<h2>笑いは距離をつくる</h2>
+<p>何かをおかしく見られるということは、そのことから少し距離を置けるようになったということです。自分を苦しめていた状況がこっけいに見え始めると、その状況が持っていた力も弱まります。腹を立てさせた人が、頭にたんこぶを作って「ごめんなさい…」と謝っている姿を想像すると、威圧感がぐっと減るように。</p>
+<h2>一緒に笑うとつながる</h2>
+<p>友だちと同じことで笑うと「わたしだけじゃないんだ」と感じます。ひとりで抱えていたことが一緒に笑える話に変わると、ずっと耐えやすくなりますよね。ただ、笑いの対象が実在の人なら、その人のいないところでその人を傷つけない線は守りましょう。</p>
+<h2>日常で笑いを増やす方法</h2>
+<ul>
+<li>好きなお笑い動画のリストを作っておき、疲れた時にひとつずつ見る</li>
+<li>よく笑う友だちとこまめに連絡をとる</li>
+<li>自分に起きたとんでもない出来事を、おもしろい話に書き換えてみる</li>
+<li>くだらない遊びを恥ずかしがらない</li>
+</ul>
+<h2>まとめ</h2>
+<p>笑いは問題を消してはくれませんが、問題の前で息をつく余裕をつくってくれます。「ささやかな仕返し」が血のかわりにたんこぶを、武器のかわりにピコピコハンマーを使うのも同じ理由です。怒りを大きくするかわりに、フッと笑って流せるように。</p>
+<a class="cta" href="../">ささやかな仕返しをやってみる</a>
+@@zh
+TITLE: 为什么笑能减轻压力 — 小小报复
+DESC: 被幼稚的恶作剧逗得扑哧一笑后心情变轻松的经历。用日常语言讲讲笑和压力的关系。
+<p><a href="./">← 压力小故事</a></p><h1>为什么笑能减轻压力</h1><p class="soft">小小报复 · 2026年12月</p>
+<p>即使气得不行，有时有人讲了个莫名其妙的笑话，也会忍不住笑出来。笑完之后，奇怪的是火气也小了一点。笑不能解决压力，但能改变面对压力的姿态。</p>
+<h2>一笑，身体先放松</h2>
+<p>大笑时会深呼吸，笑完后身体的紧张感会消散。压力下僵硬的肩膀和下巴，在笑的瞬间也会自己放松下来。所以痛快地笑一场后，会觉得身体变轻了。</p>
+<h2>笑能拉开距离</h2>
+<p>能把一件事看得好笑，意味着你能和它保持一点距离了。折磨你的情况一旦开始显得滑稽，它的力量也会减弱。就像想象惹你生气的人头上顶着个包、说着"我错了……"求饶的样子，压迫感一下子就小了。</p>
+<h2>一起笑会让人联结</h2>
+<p>和朋友为同一件事发笑，会有"原来不只是我"的感觉。一个人默默承受的事，变成可以一起笑着聊的故事，就好熬多了。不过，如果笑的对象是真实的人，要守住不在背后伤害对方的底线。</p>
+<h2>在日常中增加笑声的方法</h2>
+<ul>
+<li>整理一份喜欢的喜剧视频清单，累了就看一个</li>
+<li>多和爱笑的朋友联系</li>
+<li>把发生在自己身上的荒唐事改写成好笑的故事</li>
+<li>别为幼稚的游戏感到难为情</li>
+</ul>
+<h2>总结</h2>
+<p>笑不会让问题消失，但能让你在问题面前有喘口气的空间。"小小报复"用包代替血、用玩具锤代替武器，也是同样的道理——为了让你不是助长怒火，而是扑哧一笑就过去。</p>
+<a class="cta" href="../">试试小小报复</a>

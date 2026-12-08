@@ -1,0 +1,54 @@
+@@en
+TITLE: When You've Left Work but Your Head Hasn't — Petty Revenge
+DESC: If work thoughts won't switch off at home, here are small habits that put a door between work and rest.
+<p><a href="./">← Stress Stories</a></p><h1>When You've Left Work but Your Head Hasn't</h1><p class="soft">Petty Revenge · December 2026</p>
+<p>On the bus home, over dinner, even lying in bed, tomorrow's tasks and today's mistakes keep popping up. Your body is home but your head is still sitting at the office. If you can't really rest during your downtime, you're more worn out the next day — and that becomes more stress, a vicious cycle.</p>
+<h2>1. Five minutes before leaving, write tomorrow's tasks</h2>
+<p>Right before you leave, jot down just three lines of tomorrow's tasks. You're setting down on paper what you've been carrying around in your head. When something you kept recalling for fear of forgetting becomes "it's written down, so that's handled," your thoughts get much quieter.</p>
+<h2>2. Turn off work app notifications</h2>
+<p>If work messenger notifications keep buzzing after hours, you're not resting — you're on standby. Unless it's truly urgent, turn notifications off, or make a separate work profile and hide it after work.</p>
+<h2>3. Create a "transition ritual"</h2>
+<p>Pick a small ritual you do after work. Shower as soon as you change, walk around the block, listen to one favorite song. Repeating the same action every day teaches your body that it means "work's over." Shaking off today's irritation with ten boinks of the squeaky hammer can be a ritual too.</p>
+<h2>4. Have a hobby that keeps your hands busy</h2>
+<p>Activities that use your hands — cooking, drawing, puzzles, knitting — naturally bring your thoughts to the here and now. With busy hands, there's less room for your mind to drift back to work.</p>
+<h2>5. If thoughts keep coming, change the question</h2>
+<p>The question "Why did I do that?" keeps you circling the same scene endlessly. Instead, try "What's one thing I can do tomorrow?" If there's something, write it down; if not, leave it to tomorrow's you.</p>
+<h2>In short</h2>
+<p>Without a door between work and rest, work follows you home. Write down tomorrow's tasks, turn off notifications, and create the same transition ritual every day. Leave today's office at the door today.</p>
+<a class="cta" href="../">Try Petty Revenge</a>
+@@ja
+TITLE: 退勤したのに頭はまだ会社にある時 — ささやかな仕返し
+DESC: 家に帰っても仕事のことが頭から離れないなら。仕事と休みの間にドアをひとつ作る小さな習慣。
+<p><a href="./">← ストレスのはなし</a></p><h1>退勤したのに頭はまだ会社にある時</h1><p class="soft">ささやかな仕返し · 2026年12月</p>
+<p>帰りのバスでも、夕飯を食べながらも、ベッドに横になっても、明日やることと今日のミスが次々浮かんできます。体は家にいるのに、頭はまだオフィスに座っている感じ。休む時間にちゃんと休めないと翌日もっと疲れ、それがまたストレスになる悪循環が生まれます。</p>
+<h2>1. 退勤前の5分で明日やることを書く</h2>
+<p>退勤する直前に、明日やることを3行だけ書いておきましょう。頭の中で持ち歩いていたものを紙に下ろすんです。忘れるのが心配でずっと思い出していたことが「書いたから大丈夫」に変わると、考えがぐっと静かになります。</p>
+<h2>2. 仕事アプリの通知を切る</h2>
+<p>退勤後も仕事のメッセンジャーの通知が鳴ると、休んでいるのではなく待機している状態になります。本当に急ぎでなければ通知を切るか、仕事用のプロフィールを別に作って退勤後は隠しておきましょう。</p>
+<h2>3. 「切り替えの儀式」を作る</h2>
+<p>退勤後にする小さな儀式を決めてみましょう。着替えたらすぐシャワー、近所を一周歩く、好きな曲を1曲聴く。毎日同じ行動をくり返すと、体が「もう仕事終わり」の合図として受け取ります。今日たまったイライラをピコピコハンマーで10発吹き飛ばして終えるのも、ひとつの儀式になります。</p>
+<h2>4. 手が忙しい趣味を持つ</h2>
+<p>料理、お絵かき、パズル、編み物のように手を使う活動は、考えを自然と「今ここ」に連れてきます。手が忙しいと、頭が仕事に戻るすきが減ります。</p>
+<h2>5. 考えが浮かび続けるなら質問を変える</h2>
+<p>「なんであんなことしたんだろう？」という質問は、同じ場面を延々とぐるぐるさせます。そのかわり「明日できることはひとつ何だろう？」に変えてみましょう。できることがあればメモしておき、なければ明日の自分にまかせればいいんです。</p>
+<h2>まとめ</h2>
+<p>仕事と休みの間にドアがないと、仕事が家までついてきます。明日やることを書き、通知を切り、毎日同じ切り替えの儀式を作ってみてください。今日の会社は、今日のうちに玄関の前に置いてから入るんです。</p>
+<a class="cta" href="../">ささやかな仕返しをやってみる</a>
+@@zh
+TITLE: 下班了，脑子却还在公司 — 小小报复
+DESC: 回到家工作的念头还关不掉的话，这些小习惯能在工作和休息之间装一扇门。
+<p><a href="./">← 压力小故事</a></p><h1>下班了，脑子却还在公司</h1><p class="soft">小小报复 · 2026年12月</p>
+<p>下班的公交上、吃晚饭时、躺在床上，明天要做的事和今天的失误不停地冒出来。身体在家，脑子却好像还坐在办公室。休息时间没好好休息，第二天会更累，这又变成新的压力，形成恶性循环。</p>
+<h2>1. 下班前5分钟，写下明天要做的事</h2>
+<p>下班前，把明天要做的事写三行就好。把一直装在脑子里的东西放到纸上。原本怕忘记而反复想起的事，变成"已经写下来了，没事了"，思绪就会安静许多。</p>
+<h2>2. 关掉工作软件的提醒</h2>
+<p>下班后工作消息还在响，你就不是在休息，而是在待命。如果不是真的紧急，就关掉提醒，或者单独建一个工作用的账号，下班后隐藏起来。</p>
+<h2>3. 打造一个"切换仪式"</h2>
+<p>给下班后定一个小仪式。换完衣服马上洗澡、在小区里走一圈、听一首喜欢的歌。每天重复同样的动作，身体就会把它当作"工作结束了"的信号。用玩具锤把今天的烦躁敲上十下再结束，也可以是一种仪式。</p>
+<h2>4. 培养一个让手忙起来的爱好</h2>
+<p>做饭、画画、拼图、织毛衣这些用手的活动，会自然地把思绪带回此时此地。手一忙，大脑就少了回到工作的空隙。</p>
+<h2>5. 念头一直冒出来，就换个问题</h2>
+<p>"我为什么那样做？"这个问题会让你在同一个场面里无尽地打转。换成"明天我能做的一件事是什么？"试试。有能做的就写下来，没有的话就交给明天的自己。</p>
+<h2>总结</h2>
+<p>工作和休息之间没有门，工作就会一路跟到家里。写下明天的事、关掉提醒、每天做同样的切换仪式。今天的公司，今天就留在家门外。</p>
+<a class="cta" href="../">试试小小报复</a>

@@ -1,0 +1,54 @@
+@@en
+TITLE: Nights When Stress Keeps You Awake — Petty Revenge
+DESC: Nights when the day's events replay one by one as soon as you lie down. Everyday habits to quiet your mind before sleep.
+<p><a href="./">← Stress Stories</a></p><h1>Nights When Stress Keeps You Awake</h1><p class="soft">Petty Revenge · December 2026</p>
+<p>Your body is tired, but the moment you lie down your mind snaps awake. Things people said during the day, what you have to do tomorrow, mistakes already behind you — they line up one after another. Every time you look at the clock, the thought "I need to fall asleep fast" piles on, and sleep slips further away. Stress and sleep affect each other, so a bad night can also make you more sensitive to stress the next day.</p>
+<h2>1. A "worry note" before bed</h2>
+<p>An hour or two before bed, write down what's worrying you right now. Then next to each one, write one line of "what I can do tomorrow." If there's nothing to do, just write "nothing I can do right now." Getting worries out of your head and onto paper means they come up less when you lie down.</p>
+<h2>2. Turn down the screen</h2>
+<p>Looking at your phone right up until sleep keeps your brain switched on. It's especially good not to open work messengers or chats where there was an argument before bed. Putting your phone out of reach of your bed is another option.</p>
+<h2>3. Release tension in your body</h2>
+<p>Lying down, tense and release your muscles in order from your toes to your head. Stress often lingers in the body, so loosening your body first helps your thoughts loosen too. Pair it with breathing where the exhale is long.</p>
+<h2>4. If you can't sleep, get up for a bit</h2>
+<p>If you still can't sleep after 20 to 30 minutes, get up briefly and do something quiet instead of forcing yourself to lie there. Reading a paper book under dim light is about right. The idea is for your bed to be remembered as "the place for sleeping," not "the place for tossing and turning."</p>
+<h2>5. Shake off daytime stress during the day</h2>
+<p>Most thoughts that surface at night are feelings you didn't resolve during the day. If you shake them off in the evening — a light walk, a chat with a friend, a short game — less of it follows you into the night.</p>
+<h2>If it still continues</h2>
+<p>If you've had trouble falling asleep for more than a few weeks, wake up often, or are so tired during the day that daily life is hard, don't try to solve it alone — talk to a doctor or a professional. Sleep problems often get better with help.</p>
+<a class="cta" href="../">Try Petty Revenge</a>
+@@ja
+TITLE: ストレスで眠れない夜 — ささやかな仕返し
+DESC: 横になると今日あったことが次々に浮かんでくる夜。寝る前に頭を静かにする生活習慣。
+<p><a href="./">← ストレスのはなし</a></p><h1>ストレスで眠れない夜</h1><p class="soft">ささやかな仕返し · 2026年12月</p>
+<p>体は疲れているのに、横になったとたん頭がさえてくる。昼間に言われたこと、明日やらなきゃいけないこと、もう過ぎたミスが次々と浮かんできますよね。時計を見るたびに「早く寝なきゃ」という考えが加わって、眠りはどんどん遠ざかります。ストレスと睡眠は互いに影響し合うので、眠れないと翌日ストレスにより敏感になることもあります。</p>
+<h2>1. 寝る前の「心配メモ」</h2>
+<p>寝る1〜2時間前に、今心配なことを紙に書き出してみましょう。そしてそれぞれの横に「明日できること」を1行ずつ書きます。やることがなければ「今はできることなし」と書けばOK。頭の中の心配を外に出しておくと、横になった時に浮かびにくくなります。</p>
+<h2>2. 画面の明るさを落とす</h2>
+<p>寝る直前までスマホを見ていると、頭がずっと起きた状態になります。特に仕事のメッセンジャーや言い争いがあったトークルームは、寝る前には開かないほうがいいです。スマホをベッドから手の届かない場所に置くのもひとつの方法です。</p>
+<h2>3. 体の緊張をほぐす</h2>
+<p>横になったまま、つま先から頭まで順番に力を入れてはゆるめてみましょう。ストレスは体に残っていることが多いので、体を先にほぐすと考えもつられてゆるみます。吐く息を長くする呼吸も一緒にするといいですよ。</p>
+<h2>4. 眠れなければいったん起きる</h2>
+<p>20〜30分たっても眠れなければ、無理に横になっているより、いったん起きて静かなことをしましょう。暗めの照明の下で紙の本を読むくらいがちょうどいいです。ベッドを「寝返りを打つ場所」ではなく「眠る場所」として覚えさせるんです。</p>
+<h2>5. 昼間のストレスは昼間に吹き飛ばす</h2>
+<p>夜に浮かぶ考えのほとんどは、昼間に解消できなかった感情です。夕方に軽く歩いたり、友だちと話したり、短い遊びで吹き飛ばしておいたりすれば、夜まで引きずる量が減ります。</p>
+<h2>それでも続くなら</h2>
+<p>何週間も寝つけない、よく目が覚める、昼間に日常生活がつらいほど疲れているなら、ひとりで解決しようとせず、病院や専門家に相談してみてください。睡眠の問題は助けを借りると良くなることが多いです。</p>
+<a class="cta" href="../">ささやかな仕返しをやってみる</a>
+@@zh
+TITLE: 因为压力睡不着的夜晚 — 小小报复
+DESC: 一躺下今天发生的事就一件件浮现的夜晚。睡前让大脑安静下来的生活习惯。
+<p><a href="./">← 压力小故事</a></p><h1>因为压力睡不着的夜晚</h1><p class="soft">小小报复 · 2026年12月</p>
+<p>身体很累，可一躺下脑子就清醒了。白天听到的话、明天要做的事、早已过去的失误，一个接一个地浮现。每看一次钟，"得赶紧睡了"的念头就多一层，睡意离得越来越远。压力和睡眠会互相影响，睡不好的话，第二天对压力也会更敏感。</p>
+<h2>1. 睡前写"担忧便条"</h2>
+<p>睡前一两个小时，把现在担心的事写在纸上。然后在每一条旁边写一行"明天能做的事"。没什么能做的，就写"现在没什么能做的"。把脑子里的担忧拿出来放在外面，躺下时就不那么容易想起了。</p>
+<h2>2. 调暗屏幕</h2>
+<p>一直看手机到入睡前，大脑会一直处于清醒状态。尤其是工作消息或吵过架的聊天，睡前最好别打开。把手机放在床上够不着的地方也是个办法。</p>
+<h2>3. 放松身体的紧张</h2>
+<p>躺着从脚尖到头顶，依次绷紧再放松肌肉。压力常常残留在身体里，先放松身体，思绪也会跟着松下来。配合延长呼气的呼吸法效果更好。</p>
+<h2>4. 睡不着就先起来一下</h2>
+<p>过了20到30分钟还睡不着，与其硬躺着，不如起来做点安静的事。在昏暗的灯光下读读纸质书就很好。目的是让床被记住为"睡觉的地方"，而不是"辗转反侧的地方"。</p>
+<h2>5. 白天的压力在白天释放</h2>
+<p>夜里冒出来的念头，大多是白天没消化掉的情绪。傍晚轻松地走走、和朋友聊聊、玩个小游戏发泄一下，带到夜里的量就会变少。</p>
+<h2>如果还是持续</h2>
+<p>如果好几周都难以入睡、经常醒来，或者白天累到影响日常生活，别想着自己解决，去医院或找专业人士咨询吧。睡眠问题在得到帮助后，很多都能好转。</p>
+<a class="cta" href="../">试试小小报复</a>
