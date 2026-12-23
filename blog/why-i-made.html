@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>나의 소심한 복수: 상사 말이 맴돌아 잠이 안 오던 밤에 — 소심한 응징</title>
+<meta name="description" content="퇴근하고 누웠는데 직장 상사가 한 말이 계속 떠오르는 밤이 있습니다. 회사 다니는 개발자가 소심한 응징을 만든 이유입니다.">
+<link rel="canonical" href="https://pettyrevenge.kr/blog/why-i-made.html">
+<meta property="og:title" content="나의 소심한 복수: 상사 말이 맴돌아 잠이 안 오던 밤에 — 소심한 응징"><meta property="og:description" content="퇴근하고 누웠는데 직장 상사가 한 말이 계속 떠오르는 밤이 있습니다. 회사 다니는 개발자가 소심한 응징을 만든 이유입니다."><meta property="og:type" content="article">
+<style>
+:root{color-scheme:dark;--bg:#0c0908;--panel:#17110f;--panel2:#1f1714;--ink:#efe4d6;--soft:#a8968a;--line:#2e2420;--red:#d0242c;--red2:#ff4a52;--green:#3ccf7a;--gold:#ffd23a}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% -10%,rgba(160,20,28,.25),transparent 55%),var(--bg);color:var(--ink);font:16px/1.8 "Noto Sans KR",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+header.top{position:sticky;top:0;z-index:10;background:rgba(12,9,8,.85);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.top div{max-width:860px;margin:0 auto;padding:12px 20px;display:flex;flex-wrap:nowrap;gap:16px;align-items:center;overflow-x:auto;scrollbar-width:none}header.top div::-webkit-scrollbar{display:none}header.top a{white-space:nowrap}
+@media(max-width:480px){header.top div{gap:12px;padding:11px 16px}header.top a{font-size:13px}header.top .logo{font-size:17px}}
+header.top .logo{font-weight:900;color:var(--red2);text-decoration:none;font-size:19px;margin-right:auto;letter-spacing:-.02em}
+header.top a{color:var(--ink);text-decoration:none;font-size:14px;opacity:.85}header.top a:hover{opacity:1;color:var(--red2)}
+main{max-width:860px;margin:0 auto;padding:30px 20px 60px}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.25;margin:0 0 8px;letter-spacing:-.02em}
+h2{font-size:22px;margin:44px 0 12px;line-height:1.4;display:flex;align-items:center;gap:10px;letter-spacing:-.01em}
+h2 .n{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--red);color:#fff;font-size:17px;flex:none}
+h3{font-size:17px;margin:22px 0 4px}
+p{margin:0 0 12px}.soft{color:var(--soft);font-size:15px}a{color:var(--red2)}
+ul{padding-left:1.2em}li{margin:4px 0}b{color:#fff}
+.cta{display:inline-block;margin:20px 0 0;padding:14px 26px;border-radius:14px;background:var(--red);color:#fff!important;text-decoration:none;font-weight:800;box-shadow:0 10px 30px -10px rgba(208,36,44,.7)}
+.cta:hover{background:#e02b34}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:24px;align-items:center;margin-bottom:10px}
+.hero img{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;border-radius:20px;border:1px solid var(--line);box-shadow:0 20px 50px -20px #000}
+@media(max-width:700px){.hero{grid-template-columns:1fr}}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px 16px}
+.step .e{font-size:30px;line-height:1}.step b{display:block;margin:8px 0 2px;font-size:17px}.step span{color:var(--soft);font-size:14px;line-height:1.6}
+@media(max-width:600px){.steps{grid-template-columns:1fr}}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px 20px;margin:12px 0}
+.tip{background:linear-gradient(135deg,rgba(60,207,122,.10),rgba(60,207,122,.03));border:1px solid rgba(60,207,122,.3);border-radius:14px;padding:12px 16px;font-size:15px;margin:12px 0}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin:16px 0}
+.tool{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px;transition:transform .15s,border-color .15s}
+.tool:hover{transform:translateY(-2px);border-color:#4a3a33}
+.tool .th{display:flex;align-items:center;gap:10px;margin-bottom:6px}.tool .ic{font-size:26px;width:44px;height:44px;display:grid;place-items:center;border-radius:12px;background:var(--panel2)}
+.tool h3{margin:0;font-size:17px}.tool p{margin:0;font-size:14px;line-height:1.65;color:#d8cabd}
+.tag{display:inline-block;font-size:11px;font-weight:800;padding:2px 8px;border-radius:99px;margin-left:auto}
+.tag.free{background:rgba(60,207,122,.15);color:var(--green)}.tag.ad{background:rgba(208,36,44,.18);color:var(--red2)}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.toc a{padding:7px 13px;border-radius:99px;background:var(--panel);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:14px}
+.toc a:hover{border-color:var(--red)}
+.list a{display:block;padding:16px 18px;margin:10px 0;border-radius:16px;background:var(--panel);border:1px solid var(--line);text-decoration:none;color:var(--ink)}.list a b{display:block;font-size:17px;margin-bottom:2px}.list a span{color:var(--soft);font-size:14px}
+.list a:hover{border-color:var(--red)}
+h3+p{color:#d8cabd}
+footer{max-width:860px;margin:0 auto;padding:24px 20px 40px;border-top:1px solid var(--line);font-size:13px;color:var(--soft)}footer a{color:inherit}
+</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4380247693181950" crossorigin="anonymous"></script>
+
+<style id="fig-css">figure{margin:22px 0}figure img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line)}figcaption{font-size:13px;color:var(--soft);margin-top:6px}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "Petty Revenge", "url": "https://pettyrevenge.kr/about.html"}, "publisher": {"@type": "Organization", "name": "Petty Revenge"}, "image": "https://pettyrevenge.kr/og.png"}</script>
+<link rel="alternate" hreflang="ko" href="https://pettyrevenge.kr/blog/why-i-made.html">
+<link rel="alternate" hreflang="en" href="https://pettyrevenge.kr/en/blog/why-i-made.html">
+<link rel="alternate" hreflang="ja" href="https://pettyrevenge.kr/ja/blog/why-i-made.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://pettyrevenge.kr/zh/blog/why-i-made.html">
+<link rel="alternate" hreflang="x-default" href="https://pettyrevenge.kr/blog/why-i-made.html">
+<style id="i18n-css">.langsel{font:inherit;font-size:13px;color:var(--ink,#efe4d6);background:transparent;border:1px solid #4a3a33;border-radius:8px;padding:2px 4px;flex:none}.langsel option{color:#000}</style>
+</head>
+<body>
+<header class="top"><div><a class="logo" href=".././">소심한 응징</a><select class="langsel" aria-label="Language" onchange="var v=this.value.split('|');try{localStorage.setItem('lang',v[0])}catch(e){}location.href=v[1]"><option value="ko|https://pettyrevenge.kr/blog/why-i-made.html" selected>한국어</option><option value="en|https://pettyrevenge.kr/en/blog/why-i-made.html">English</option><option value="ja|https://pettyrevenge.kr/ja/blog/why-i-made.html">日本語</option><option value="zh|https://pettyrevenge.kr/zh/blog/why-i-made.html">中文</option></select><a href="../guide.html">사용법·도구</a><a href="../blog/">스트레스 이야기</a><a href="../faq.html">FAQ</a><a href="../about.html">소개</a></div></header>
+<main>
+<p><a href="./">← 스트레스 이야기</a></p>
+<h1>나의 소심한 복수: 상사 말이 맴돌아 잠이 안 오던 밤에</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">글 · 소심한 응징 만든 사람</a> · <time datetime="2026-12-23">2026년 12월 23일</time></p>
+<p>퇴근하고 씻고 누웠는데, 낮에 직장 상사가 한 말이 떠오릅니다. 한 번 떠오르면 계속 맴돌아서 잠이 안 옵니다. 저도 회사에 다니면서 그런 밤이 있었습니다. 소심한 응징은 그런 직장인들이 스트레스를 풀 수 있었으면 해서 만든 게임입니다.</p>
+<h2>회사에서는 할 수 없는 말</h2>
+<p>상사가 한 말에 그 자리에서 대꾸하기는 어렵습니다. 내일도 얼굴을 봐야 하고, 평가도 받아야 하니까요. 그래서 대부분 "네, 알겠습니다" 하고 자리로 돌아옵니다. 문제는 삼킨 말이 없어지지 않는다는 겁니다. 회사에서 못 한 대답은 꼭 불을 끄고 누웠을 때 찾아옵니다.</p>
+<p>끝내지 못한 일이 저녁까지 따라온다는 연구가 있습니다. 하지 못한 대답도 어쩌면 비슷할지 모릅니다. 이건 연구 결과가 아니라 제 짐작입니다.</p>
+<h2>그래서 게임에 넣은 것</h2>
+<p>진짜로 화를 낼 수는 없으니, 화면 속에서 우스꽝스럽게 끝내는 쪽을 골랐습니다. 직장인을 생각하며 보면 이런 기능들이 있습니다.</p>
+<ul>
+<li>사무실 배경: 모니터가 늘어선 사무실이고, 상대는 넥타이를 맵니다.</li>
+<li>관계 고르기: "직장 상사"를 고르면 그에 맞는 변명과 사과를 합니다. "휴가 결재해 줄게!" 같은 말도 나옵니다.</li>
+<li>화난 이유 적기: 낮에 있었던 일을 적으면 그 이유로 사과합니다.</li>
+<li>내가 정한 대사: 듣고 싶었던 말을 직접 써서 하게 할 수 있습니다.</li>
+<li>저승 수첩: 하고 싶었던 말을 적고 덮습니다.</li>
+</ul>
+<figure><img src="/img/head-after.jpg" alt="현실에서는 듣기 어려운 사과를 받는 중" width="960" height="640" loading="lazy"><figcaption>현실에서는 듣기 어려운 사과를 받는 중</figcaption></figure>
+<h2>나의 소심한 복수</h2>
+<p>대단한 복수가 아닙니다. 낮에는 "네, 알겠습니다" 하고, 밤에는 화면 속에서 뿅망치로 콩. 상대는 아무것도 모르고, 다치는 사람도 없습니다. 나만 아는 소심한 복수면 충분하다고 생각했고, 그래서 이름도 소심한 응징입니다. 그래서 피도 상처도 없고, 때리면 혹이 나고 결국 빌기만 합니다.</p>
+<h2>이 게임이 못 하는 것</h2>
+<p>이 게임이 잠을 재워 주거나 상사를 바꿔 주지는 않습니다. 때리는 행동이 화를 줄인다는 근거도 약합니다. 그 이야기는 <a href="stress-games.html">따로 적어 두었습니다</a>. 잠깐 웃고 생각을 끊는 용도로 봐 주시면 좋겠습니다.</p>
+<p>오늘 밤 그 말이 또 맴돈다면 이 순서를 권합니다.</p>
+<ul>
+<li>눕기 전에 몇 분만 놉니다. 이불 속에서 시작하면 화면 때문에 잠이 더 깰 수 있습니다.</li>
+<li>맴도는 말을 한 줄로 적고, 고칠 것과 버릴 것을 나눕니다. 방법은 <a href="boss-words.html">상사의 한마디가 맴돌 때</a>에 있습니다.</li>
+<li>내일 할 일을 적어 두고 화면을 끕니다. 자세한 건 <a href="work-off.html">퇴근했는데 머리는 아직 회사일 때</a>에 있습니다.</li>
+</ul>
+<div class="tip">그런 밤이 몇 주씩 이어지거나 출근이 두려울 정도라면, 게임이나 요령으로 버티지 말고 병원이나 상담 기관에 이야기해 보세요.</div>
+<p>오늘도 참고 퇴근한 분들, 고생하셨습니다.</p>
+<h2>참고한 자료</h2>
+<ul class="soft"><li><a href="https://experts.bentley.edu/en/publications/successfully-leaving-work-at-work-the-self-regulatory-underpinnin-8/" rel="noopener">Smit (2016), Successfully leaving work at work</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/38518585/" rel="noopener">Kjærvik &amp; Bushman (2024), Clinical Psychology Review 109</a></li></ul>
+<h2>이어서 읽기</h2>
+<div class="list"><a href="making-face.html"><b>사진 한 장이 말랑한 3D 머리가 되기까지</b><span>소심한 응징 제작기 1편. 얼굴 사진을 서버로 보내지 않고 브라우저 안에서 3D 머리에 입히는 과정과, 17분 만에 되돌린 실패담.</span></a><a href="making-sound.html"><b>녹음 파일 하나 없이 "뿅" 소리 만들기</b><span>소심한 응징 제작기 2편. 효과음 40여 개를 녹음 없이 코드로 만든 방법과, 아이폰에서 소리가 안 나던 문제를 잡은 과정.</span></a><a href="stress-games.html"><b>때리면 화가 풀릴까? 때리는 게임 만든 사람이 찾아본 연구</b><span>연구 154편을 모아 보니 샌드백 때리기는 화를 줄이지 못했습니다. 그럼 때리는 게임은 뭘까요. 불리한 결과까지 그대로 적었습니다.</span></a></div>
+<a class="cta" href="../">소심한 응징 해보기</a>
+</main>
+<footer><a href="../about.html">서비스 소개</a> · <a href="../terms.html">이용약관</a> · <a href="../privacy.html">개인정보처리방침</a> · <a href="mailto:minkyung10271@gmail.com">문의 minkyung10271@gmail.com</a><br>© 2026 소심한 응징. 피 안 나는 스트레스 해소.</footer>
+</body>
+</html>

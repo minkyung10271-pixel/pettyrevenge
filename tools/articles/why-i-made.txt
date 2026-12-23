@@ -1,0 +1,103 @@
+CAT: making
+SRC: Smit (2016), Successfully leaving work at work | https://experts.bentley.edu/en/publications/successfully-leaving-work-at-work-the-self-regulatory-underpinnin-8/
+SRC: Kjærvik & Bushman (2024), Clinical Psychology Review 109 | https://pubmed.ncbi.nlm.nih.gov/38518585/
+@@ko
+TITLE: 나의 소심한 복수: 상사 말이 맴돌아 잠이 안 오던 밤에
+DESC: 퇴근하고 누웠는데 직장 상사가 한 말이 계속 떠오르는 밤이 있습니다. 회사 다니는 개발자가 소심한 응징을 만든 이유입니다.
+퇴근하고 씻고 누웠는데, 낮에 직장 상사가 한 말이 떠오릅니다. 한 번 떠오르면 계속 맴돌아서 잠이 안 옵니다. 저도 회사에 다니면서 그런 밤이 있었습니다. 소심한 응징은 그런 직장인들이 스트레스를 풀 수 있었으면 해서 만든 게임입니다.
+## 회사에서는 할 수 없는 말
+상사가 한 말에 그 자리에서 대꾸하기는 어렵습니다. 내일도 얼굴을 봐야 하고, 평가도 받아야 하니까요. 그래서 대부분 "네, 알겠습니다" 하고 자리로 돌아옵니다. 문제는 삼킨 말이 없어지지 않는다는 겁니다. 회사에서 못 한 대답은 꼭 불을 끄고 누웠을 때 찾아옵니다.
+끝내지 못한 일이 저녁까지 따라온다는 연구가 있습니다. 하지 못한 대답도 어쩌면 비슷할지 모릅니다. 이건 연구 결과가 아니라 제 짐작입니다.
+## 그래서 게임에 넣은 것
+진짜로 화를 낼 수는 없으니, 화면 속에서 우스꽝스럽게 끝내는 쪽을 골랐습니다. 직장인을 생각하며 보면 이런 기능들이 있습니다.
+- 사무실 배경: 모니터가 늘어선 사무실이고, 상대는 넥타이를 맵니다.
+- 관계 고르기: "직장 상사"를 고르면 그에 맞는 변명과 사과를 합니다. "휴가 결재해 줄게!" 같은 말도 나옵니다.
+- 화난 이유 적기: 낮에 있었던 일을 적으면 그 이유로 사과합니다.
+- 내가 정한 대사: 듣고 싶었던 말을 직접 써서 하게 할 수 있습니다.
+- 저승 수첩: 하고 싶었던 말을 적고 덮습니다.
+!img /img/head-after.jpg | 현실에서는 듣기 어려운 사과를 받는 중
+## 나의 소심한 복수
+대단한 복수가 아닙니다. 낮에는 "네, 알겠습니다" 하고, 밤에는 화면 속에서 뿅망치로 콩. 상대는 아무것도 모르고, 다치는 사람도 없습니다. 나만 아는 소심한 복수면 충분하다고 생각했고, 그래서 이름도 소심한 응징입니다. 그래서 피도 상처도 없고, 때리면 혹이 나고 결국 빌기만 합니다.
+## 이 게임이 못 하는 것
+이 게임이 잠을 재워 주거나 상사를 바꿔 주지는 않습니다. 때리는 행동이 화를 줄인다는 근거도 약합니다. 그 이야기는 [따로 적어 두었습니다](stress-games.html). 잠깐 웃고 생각을 끊는 용도로 봐 주시면 좋겠습니다.
+오늘 밤 그 말이 또 맴돈다면 이 순서를 권합니다.
+- 눕기 전에 몇 분만 놉니다. 이불 속에서 시작하면 화면 때문에 잠이 더 깰 수 있습니다.
+- 맴도는 말을 한 줄로 적고, 고칠 것과 버릴 것을 나눕니다. 방법은 [상사의 한마디가 맴돌 때](boss-words.html)에 있습니다.
+- 내일 할 일을 적어 두고 화면을 끕니다. 자세한 건 [퇴근했는데 머리는 아직 회사일 때](work-off.html)에 있습니다.
+> 그런 밤이 몇 주씩 이어지거나 출근이 두려울 정도라면, 게임이나 요령으로 버티지 말고 병원이나 상담 기관에 이야기해 보세요.
+오늘도 참고 퇴근한 분들, 고생하셨습니다.
+@@en
+TITLE: My petty little revenge: for nights when my boss's words won't stop
+DESC: Some nights you lie down after work and something your boss said keeps coming back. Why a developer with a day job made Petty Revenge.
+You get home, shower, lie down, and something your boss said that day comes back. Once it starts, it circles, and you can't sleep. I have a day job too, and I have had those nights. I made Petty Revenge hoping office workers like that could let some stress out.
+## Things you can't say at work
+It is hard to answer back on the spot. You will see that person tomorrow, and they may be the one reviewing you. So most of us say "Understood" and go back to our desks. The trouble is that swallowed words do not disappear. The reply you never gave shows up once the lights are off.
+Research has found that unfinished tasks follow people into the evening. Perhaps unsaid replies work in a similar way. That is my guess, not a finding.
+## So this is what went into the game
+Really losing your temper is not an option, so I chose to end it on screen, in a silly way. Seen through an office worker's eyes, these are the useful parts.
+- Office background: rows of monitors, and the other person wears a tie.
+- Choose the relationship: pick your boss and the excuses and apologies match.
+- Write the reason: describe what happened and they apologize for exactly that.
+- Your own lines: type the words you wished you had heard and have them said.
+- Death Notebook: write down what you wanted to say, then close it.
+!img /img/head-after.jpg | Receiving an apology that rarely comes in real life
+## My petty little revenge
+It is nothing grand. "Understood" by day, a boink with a squeaky hammer on screen by night. The other person never knows and nobody gets hurt. A revenge only I know about seemed like enough, and that is where the name comes from. So there is no blood and no wound, just bumps and a lot of begging.
+## What this game can't do
+It will not put you to sleep or change your boss. The evidence that hitting reduces anger is weak too, and I [wrote about that separately](stress-games.html). Please treat it as a short laugh that breaks the loop.
+If those words are circling again tonight, I suggest this order.
+- Play for a few minutes before you get into bed. Starting under the covers, the screen may wake you up more.
+- Write the remark in one line and split it into what to fix and what to bin. See [when one remark from your boss loops all day](boss-words.html).
+- Note tomorrow's tasks and turn the screen off. More in [home, but your head is still at work](work-off.html).
+> If nights like this go on for weeks, or you dread going to work, don't just push through with games and tricks. Talk to a doctor or counsellor.
+To everyone who held it in again today: well done getting through it.
+@@ja
+TITLE: わたしのささやかな復讐：上司の言葉が頭を回って眠れない夜に
+DESC: 退勤して横になったのに、上司に言われたことが浮かんで離れない夜があります。会社勤めの開発者が「ささやかな仕返し」を作った理由です。
+退勤して、シャワーを浴びて横になると、昼間に上司に言われたことが浮かんできます。一度浮かぶとぐるぐる回って眠れません。私も会社に勤めていて、そんな夜がありました。「ささやかな仕返し」は、そういう会社員がストレスを発散できたらと思って作ったゲームです。
+## 会社では言えない言葉
+上司の言葉に、その場で言い返すのは難しいものです。明日も顔を合わせるし、評価もされます。だからたいていは「わかりました」と言って席に戻ります。困るのは、飲み込んだ言葉が消えないこと。会社でできなかった返事は、電気を消して横になったころにやってきます。
+終わっていない仕事は夜までついてくる、という研究があります。言えなかった返事も似たようなものかもしれません。これは研究結果ではなく、私の推測です。
+## だからゲームに入れたもの
+本当に怒るわけにはいかないので、画面の中でおかしく終わらせるほうを選びました。会社員の目で見ると、こんな機能があります。
+- オフィスの背景：モニターが並ぶオフィスで、相手はネクタイ姿です。
+- 関係を選ぶ：上司を選ぶと、それに合った言い訳と謝罪をします。
+- 怒った理由を書く：昼間のことを書くと、その理由で謝ります。
+- 自分で決めたセリフ：聞きたかった言葉を書いて、言わせることができます。
+- あの世の手帳：言いたかったことを書いて、閉じます。
+!img /img/head-after.jpg | 現実ではなかなか聞けない謝罪を受けているところ
+## わたしのささやかな復讐
+大げさなものではありません。昼は「わかりました」、夜は画面の中でピコピコハンマーをコツン。相手は何も知らず、傷つく人もいません。自分だけが知っているささやかな復讐で十分だと思い、名前もそこからつけました。だから血も傷もなく、たんこぶができて、最後には謝るだけです。
+## このゲームにできないこと
+眠らせてくれるわけでも、上司を変えてくれるわけでもありません。叩けば怒りが減るという根拠も弱く、それは[別の記事に書きました](stress-games.html)。少し笑って、考えを断ち切るためのものと思ってください。
+今夜もその言葉が回っているなら、この順番をおすすめします。
+- 布団に入る前に数分だけ遊ぶ。布団の中で始めると、画面のせいで余計に目が覚めるかもしれません。
+- 回っている言葉を一行で書き、直すものと捨てるものに分ける。方法は[上司のひと言が一日中頭を回るとき](boss-words.html)にあります。
+- 明日やることを書いて画面を消す。詳しくは[帰宅しても頭はまだ会社](work-off.html)へ。
+> そんな夜が何週間も続いたり、出勤が怖いほどなら、ゲームやコツで耐えずに、病院や相談機関で話してみてください。
+今日も我慢して退勤したみなさん、お疲れさまでした。
+@@zh
+TITLE: 我的小小复仇：写给上司的话在脑子里打转的夜晚
+DESC: 下班躺下后，上司说过的话却一直冒出来。一个上班族开发者为什么做了"小小报复"。
+下班回家，洗完澡躺下，白天上司说的话又冒了出来。一旦想起就转个不停，怎么也睡不着。我自己也在上班，也有过这样的夜晚。做"小小报复"，就是希望这样的上班族能有个地方释放压力。
+## 在公司说不出口的话
+上司说了什么，很难当场顶回去。明天还要见面，考核也在人家手里。所以大多数人只说一句"好的，知道了"，就回到座位。问题是，咽下去的话不会消失。在公司没说出口的回答，总在关灯躺下之后找上门来。
+有研究发现，没做完的工作会跟到晚上。没说出口的回答，或许也差不多。这不是研究结论，只是我的猜测。
+## 所以在游戏里放了这些
+不可能真的发火，那就选择在屏幕里好笑地了结。从上班族的角度看，有这些功能。
+- 办公室背景：一排排显示器，对方还打着领带。
+- 选择关系：选了上司，它就会说相应的借口和道歉。
+- 写下生气的理由：把白天的事写上，它就会为那件事道歉。
+- 自己定的台词：把想听到的话写下来，让它说出口。
+- 阴间笔记本：写下想说的话，然后合上。
+!img /img/head-after.jpg | 正在接受现实中很难听到的道歉
+## 我的小小复仇
+不是什么惊天动地的事。白天说"好的，知道了"，晚上在屏幕里用玩具锤咚地敲一下。对方毫不知情，也没有人受伤。我觉得，只有自己知道的小小复仇就够了，名字也是这么来的。所以没有血也没有伤口，敲了只会鼓包，最后不停求饶。
+## 这个游戏做不到的事
+它不能哄你入睡，也不能改变你的上司。"打一打就能消气"的依据也很弱，这一点我[另外写了一篇](stress-games.html)。请把它当作笑一笑、打断思绪的小工具。
+如果今晚那句话又在打转，建议按这个顺序来。
+- 上床之前玩几分钟。钻进被窝再开始，屏幕可能让你更清醒。
+- 把那句话写成一行，分成要改的和该扔的。方法见[上司的一句话在脑子里转了一整天](boss-words.html)。
+- 写下明天要做的事，关掉屏幕。详见[人下班了，脑子还在公司](work-off.html)。
+> 如果这样的夜晚持续好几周，或者怕到不想上班，请不要只靠游戏和小技巧硬撑，去和医生或咨询机构聊聊。
+今天也忍着下了班的各位，辛苦了。

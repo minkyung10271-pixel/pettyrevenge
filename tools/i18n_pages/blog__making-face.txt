@@ -33,7 +33,7 @@ DESC: Making of Petty Revenge, part 1. Wrapping a face onto a 3D head without th
 <h2>Sources</h2>
 <ul class="soft"><li><a href="https://github.com/justadudewhohacks/face-api.js" rel="noopener">face-api.js — TinyFaceDetector / 68-point landmarks</a></li><li><a href="https://threejs.org/" rel="noopener">three.js</a></li></ul>
 <h2>Read next</h2>
-<div class="list"><a href="making-sound.html"><b>Making a "boink" without a single recording</b><span>Making of Petty Revenge, part 2. How 40-plus sound effects are built in code, and how the silent iPhone problem was tracked down.</span></a><a href="stress-games.html"><b>Does hitting things calm you down? A hitting-game maker checks</b><span>Across 154 studies, hitting a bag did not reduce anger. So what is a hitting game good for? The unflattering results are included.</span></a><a href="why-popping-feels-good.html"><b>Why is popping bubble wrap so satisfying? Two studies that disagree</b><span>A 1992 study found popping bubble wrap calming. A 1994 study found the opposite. Plus: the bug that buried our pimples inside the cheek.</span></a></div>
+<div class="list"><a href="why-i-made.html"><b>My petty little revenge: for nights when my boss's words won't stop</b><span>Some nights you lie down after work and something your boss said keeps coming back. Why a developer with a day job made Petty Revenge.</span></a><a href="making-sound.html"><b>Making a "boink" without a single recording</b><span>Making of Petty Revenge, part 2. How 40-plus sound effects are built in code, and how the silent iPhone problem was tracked down.</span></a><a href="stress-games.html"><b>Does hitting things calm you down? A hitting-game maker checks</b><span>Across 154 studies, hitting a bag did not reduce anger. So what is a hitting game good for? The unflattering results are included.</span></a></div>
 <a class="cta" href="../">Try Petty Revenge</a>
 @@ja
 TITLE: 写真1枚がぷにぷにの3D頭になるまで — ささやかな仕返し
@@ -70,7 +70,7 @@ DESC: 「ささやかな仕返し」制作記その1。写真を端末の外に�
 <h2>参考資料</h2>
 <ul class="soft"><li><a href="https://github.com/justadudewhohacks/face-api.js" rel="noopener">face-api.js — TinyFaceDetector / 68-point landmarks</a></li><li><a href="https://threejs.org/" rel="noopener">three.js</a></li></ul>
 <h2>続けて読む</h2>
-<div class="list"><a href="making-sound.html"><b>録音ファイルなしで「ピコッ」を作る</b><span>「ささやかな仕返し」制作記その2。40以上の効果音をコードだけで作った方法と、iPhoneで音が出なかった問題を突き止めるまで。</span></a><a href="stress-games.html"><b>叩けば怒りは消える？叩くゲームの作者が研究を調べてみた</b><span>154本の研究をまとめると、サンドバッグ叩きは怒りを減らしていませんでした。では叩くゲームは何なのか。不利な結果もそのまま書きます。</span></a><a href="why-popping-feels-good.html"><b>プチプチはなぜつぶすほど気持ちいい？正反対の2つの研究</b><span>プチプチをつぶすと落ち着くという1992年の研究と、逆に不安が高かったという1994年の研究。そしてニキビが頬に埋もれていたバグの話。</span></a></div>
+<div class="list"><a href="why-i-made.html"><b>わたしのささやかな復讐：上司の言葉が頭を回って眠れない夜に</b><span>退勤して横になったのに、上司に言われたことが浮かんで離れない夜があります。会社勤めの開発者が「ささやかな仕返し」を作った理由です。</span></a><a href="making-sound.html"><b>録音ファイルなしで「ピコッ」を作る</b><span>「ささやかな仕返し」制作記その2。40以上の効果音をコードだけで作った方法と、iPhoneで音が出なかった問題を突き止めるまで。</span></a><a href="stress-games.html"><b>叩けば怒りは消える？叩くゲームの作者が研究を調べてみた</b><span>154本の研究をまとめると、サンドバッグ叩きは怒りを減らしていませんでした。では叩くゲームは何なのか。不利な結果もそのまま書きます。</span></a></div>
 <a class="cta" href="../">「ささやかな仕返し」で遊ぶ</a>
 @@zh
 TITLE: 一张照片是怎么变成软软的3D头的 — 小小报复
@@ -107,5 +107,5 @@ DESC: "小小报复"制作记第一篇：照片不离开浏览器，也能贴到
 <h2>参考资料</h2>
 <ul class="soft"><li><a href="https://github.com/justadudewhohacks/face-api.js" rel="noopener">face-api.js — TinyFaceDetector / 68-point landmarks</a></li><li><a href="https://threejs.org/" rel="noopener">three.js</a></li></ul>
 <h2>接着读</h2>
-<div class="list"><a href="making-sound.html"><b>不用一段录音，做出"啵"的一声</b><span>"小小报复"制作记第二篇：40多个音效全靠代码生成，以及iPhone没有声音的问题是怎么查出来的。</span></a><a href="stress-games.html"><b>打一顿就能消气吗？做打人游戏的人去查了研究</b><span>汇总154项研究后发现，打沙袋并不能减少怒气。那打人的小游戏算什么？对本站不利的结果也照实写出来。</span></a><a href="why-popping-feels-good.html"><b>捏气泡膜为什么越捏越爽？两项结论相反的研究</b><span>1992年的研究说捏气泡膜让人平静，1994年的研究却相反。还有我们痘痘被埋进脸颊里的那个bug。</span></a></div>
+<div class="list"><a href="why-i-made.html"><b>我的小小复仇：写给上司的话在脑子里打转的夜晚</b><span>下班躺下后，上司说过的话却一直冒出来。一个上班族开发者为什么做了"小小报复"。</span></a><a href="making-sound.html"><b>不用一段录音，做出"啵"的一声</b><span>"小小报复"制作记第二篇：40多个音效全靠代码生成，以及iPhone没有声音的问题是怎么查出来的。</span></a><a href="stress-games.html"><b>打一顿就能消气吗？做打人游戏的人去查了研究</b><span>汇总154项研究后发现，打沙袋并不能减少怒气。那打人的小游戏算什么？对本站不利的结果也照实写出来。</span></a></div>
 <a class="cta" href="../">去玩小小报复</a>

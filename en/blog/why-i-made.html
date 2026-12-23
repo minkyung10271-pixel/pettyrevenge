@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My petty little revenge: for nights when my boss's words won't stop — Petty Revenge</title>
+<meta name="description" content="Some nights you lie down after work and something your boss said keeps coming back. Why a developer with a day job made Petty Revenge.">
+<link rel="canonical" href="https://pettyrevenge.kr/en/blog/why-i-made.html">
+<meta property="og:title" content="My petty little revenge: for nights when my boss&#x27;s words won&#x27;t stop — Petty Revenge"><meta property="og:description" content="Some nights you lie down after work and something your boss said keeps coming back. Why a developer with a day job made Petty Revenge."><meta property="og:type" content="article">
+<style>
+:root{color-scheme:dark;--bg:#0c0908;--panel:#17110f;--panel2:#1f1714;--ink:#efe4d6;--soft:#a8968a;--line:#2e2420;--red:#d0242c;--red2:#ff4a52;--green:#3ccf7a;--gold:#ffd23a}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% -10%,rgba(160,20,28,.25),transparent 55%),var(--bg);color:var(--ink);font:16px/1.8 "Noto Sans KR",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+header.top{position:sticky;top:0;z-index:10;background:rgba(12,9,8,.85);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.top div{max-width:860px;margin:0 auto;padding:12px 20px;display:flex;flex-wrap:nowrap;gap:16px;align-items:center;overflow-x:auto;scrollbar-width:none}header.top div::-webkit-scrollbar{display:none}header.top a{white-space:nowrap}
+@media(max-width:480px){header.top div{gap:12px;padding:11px 16px}header.top a{font-size:13px}header.top .logo{font-size:17px}}
+header.top .logo{font-weight:900;color:var(--red2);text-decoration:none;font-size:19px;margin-right:auto;letter-spacing:-.02em}
+header.top a{color:var(--ink);text-decoration:none;font-size:14px;opacity:.85}header.top a:hover{opacity:1;color:var(--red2)}
+main{max-width:860px;margin:0 auto;padding:30px 20px 60px}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.25;margin:0 0 8px;letter-spacing:-.02em}
+h2{font-size:22px;margin:44px 0 12px;line-height:1.4;display:flex;align-items:center;gap:10px;letter-spacing:-.01em}
+h2 .n{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--red);color:#fff;font-size:17px;flex:none}
+h3{font-size:17px;margin:22px 0 4px}
+p{margin:0 0 12px}.soft{color:var(--soft);font-size:15px}a{color:var(--red2)}
+ul{padding-left:1.2em}li{margin:4px 0}b{color:#fff}
+.cta{display:inline-block;margin:20px 0 0;padding:14px 26px;border-radius:14px;background:var(--red);color:#fff!important;text-decoration:none;font-weight:800;box-shadow:0 10px 30px -10px rgba(208,36,44,.7)}
+.cta:hover{background:#e02b34}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:24px;align-items:center;margin-bottom:10px}
+.hero img{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;border-radius:20px;border:1px solid var(--line);box-shadow:0 20px 50px -20px #000}
+@media(max-width:700px){.hero{grid-template-columns:1fr}}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px 16px}
+.step .e{font-size:30px;line-height:1}.step b{display:block;margin:8px 0 2px;font-size:17px}.step span{color:var(--soft);font-size:14px;line-height:1.6}
+@media(max-width:600px){.steps{grid-template-columns:1fr}}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px 20px;margin:12px 0}
+.tip{background:linear-gradient(135deg,rgba(60,207,122,.10),rgba(60,207,122,.03));border:1px solid rgba(60,207,122,.3);border-radius:14px;padding:12px 16px;font-size:15px;margin:12px 0}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin:16px 0}
+.tool{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px;transition:transform .15s,border-color .15s}
+.tool:hover{transform:translateY(-2px);border-color:#4a3a33}
+.tool .th{display:flex;align-items:center;gap:10px;margin-bottom:6px}.tool .ic{font-size:26px;width:44px;height:44px;display:grid;place-items:center;border-radius:12px;background:var(--panel2)}
+.tool h3{margin:0;font-size:17px}.tool p{margin:0;font-size:14px;line-height:1.65;color:#d8cabd}
+.tag{display:inline-block;font-size:11px;font-weight:800;padding:2px 8px;border-radius:99px;margin-left:auto}
+.tag.free{background:rgba(60,207,122,.15);color:var(--green)}.tag.ad{background:rgba(208,36,44,.18);color:var(--red2)}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.toc a{padding:7px 13px;border-radius:99px;background:var(--panel);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:14px}
+.toc a:hover{border-color:var(--red)}
+.list a{display:block;padding:16px 18px;margin:10px 0;border-radius:16px;background:var(--panel);border:1px solid var(--line);text-decoration:none;color:var(--ink)}.list a b{display:block;font-size:17px;margin-bottom:2px}.list a span{color:var(--soft);font-size:14px}
+.list a:hover{border-color:var(--red)}
+h3+p{color:#d8cabd}
+footer{max-width:860px;margin:0 auto;padding:24px 20px 40px;border-top:1px solid var(--line);font-size:13px;color:var(--soft)}footer a{color:inherit}
+</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4380247693181950" crossorigin="anonymous"></script>
+
+<style id="fig-css">figure{margin:22px 0}figure img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line)}figcaption{font-size:13px;color:var(--soft);margin-top:6px}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "Petty Revenge", "url": "https://pettyrevenge.kr/about.html"}, "publisher": {"@type": "Organization", "name": "Petty Revenge"}, "image": "https://pettyrevenge.kr/og.png"}</script>
+<link rel="alternate" hreflang="ko" href="https://pettyrevenge.kr/blog/why-i-made.html">
+<link rel="alternate" hreflang="en" href="https://pettyrevenge.kr/en/blog/why-i-made.html">
+<link rel="alternate" hreflang="ja" href="https://pettyrevenge.kr/ja/blog/why-i-made.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://pettyrevenge.kr/zh/blog/why-i-made.html">
+<link rel="alternate" hreflang="x-default" href="https://pettyrevenge.kr/blog/why-i-made.html">
+<style id="i18n-css">.langsel{font:inherit;font-size:13px;color:var(--ink,#efe4d6);background:transparent;border:1px solid #4a3a33;border-radius:8px;padding:2px 4px;flex:none}.langsel option{color:#000}</style>
+</head>
+<body>
+<header class="top"><div><a class="logo" href="/?lang=en">Petty Revenge</a><select class="langsel" aria-label="Language" onchange="var v=this.value.split('|');try{localStorage.setItem('lang',v[0])}catch(e){}location.href=v[1]"><option value="ko|https://pettyrevenge.kr/blog/why-i-made.html">한국어</option><option value="en|https://pettyrevenge.kr/en/blog/why-i-made.html" selected>English</option><option value="ja|https://pettyrevenge.kr/ja/blog/why-i-made.html">日本語</option><option value="zh|https://pettyrevenge.kr/zh/blog/why-i-made.html">中文</option></select><a href="../guide.html">How to use</a><a href="../blog/">Stress Stories</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a></div></header>
+<main>
+<p><a href="./">← Stress Stories</a></p>
+<h1>My petty little revenge: for nights when my boss's words won't stop</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">By the maker of Petty Revenge</a> · <time datetime="2026-12-23">December 23, 2026</time></p>
+<p>You get home, shower, lie down, and something your boss said that day comes back. Once it starts, it circles, and you can't sleep. I have a day job too, and I have had those nights. I made Petty Revenge hoping office workers like that could let some stress out.</p>
+<h2>Things you can't say at work</h2>
+<p>It is hard to answer back on the spot. You will see that person tomorrow, and they may be the one reviewing you. So most of us say "Understood" and go back to our desks. The trouble is that swallowed words do not disappear. The reply you never gave shows up once the lights are off.</p>
+<p>Research has found that unfinished tasks follow people into the evening. Perhaps unsaid replies work in a similar way. That is my guess, not a finding.</p>
+<h2>So this is what went into the game</h2>
+<p>Really losing your temper is not an option, so I chose to end it on screen, in a silly way. Seen through an office worker's eyes, these are the useful parts.</p>
+<ul>
+<li>Office background: rows of monitors, and the other person wears a tie.</li>
+<li>Choose the relationship: pick your boss and the excuses and apologies match.</li>
+<li>Write the reason: describe what happened and they apologize for exactly that.</li>
+<li>Your own lines: type the words you wished you had heard and have them said.</li>
+<li>Death Notebook: write down what you wanted to say, then close it.</li>
+</ul>
+<figure><img src="/img/head-after.jpg" alt="Receiving an apology that rarely comes in real life" width="960" height="640" loading="lazy"><figcaption>Receiving an apology that rarely comes in real life</figcaption></figure>
+<h2>My petty little revenge</h2>
+<p>It is nothing grand. "Understood" by day, a boink with a squeaky hammer on screen by night. The other person never knows and nobody gets hurt. A revenge only I know about seemed like enough, and that is where the name comes from. So there is no blood and no wound, just bumps and a lot of begging.</p>
+<h2>What this game can't do</h2>
+<p>It will not put you to sleep or change your boss. The evidence that hitting reduces anger is weak too, and I <a href="stress-games.html">wrote about that separately</a>. Please treat it as a short laugh that breaks the loop.</p>
+<p>If those words are circling again tonight, I suggest this order.</p>
+<ul>
+<li>Play for a few minutes before you get into bed. Starting under the covers, the screen may wake you up more.</li>
+<li>Write the remark in one line and split it into what to fix and what to bin. See <a href="boss-words.html">when one remark from your boss loops all day</a>.</li>
+<li>Note tomorrow's tasks and turn the screen off. More in <a href="work-off.html">home, but your head is still at work</a>.</li>
+</ul>
+<div class="tip">If nights like this go on for weeks, or you dread going to work, don't just push through with games and tricks. Talk to a doctor or counsellor.</div>
+<p>To everyone who held it in again today: well done getting through it.</p>
+<h2>Sources</h2>
+<ul class="soft"><li><a href="https://experts.bentley.edu/en/publications/successfully-leaving-work-at-work-the-self-regulatory-underpinnin-8/" rel="noopener">Smit (2016), Successfully leaving work at work</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/38518585/" rel="noopener">Kjærvik &amp; Bushman (2024), Clinical Psychology Review 109</a></li></ul>
+<h2>Read next</h2>
+<div class="list"><a href="making-face.html"><b>How one photo becomes a squishy 3D head</b><span>Making of Petty Revenge, part 1. Wrapping a face onto a 3D head without the photo ever leaving your browser, plus one update that lasted 17 minutes.</span></a><a href="making-sound.html"><b>Making a "boink" without a single recording</b><span>Making of Petty Revenge, part 2. How 40-plus sound effects are built in code, and how the silent iPhone problem was tracked down.</span></a><a href="stress-games.html"><b>Does hitting things calm you down? A hitting-game maker checks</b><span>Across 154 studies, hitting a bag did not reduce anger. So what is a hitting game good for? The unflattering results are included.</span></a></div>
+<a class="cta" href="/?lang=en">Try Petty Revenge</a>
+</main>
+<footer><a href="../about.html">About</a> · <a href="../terms.html">Terms of Service</a> · <a href="../privacy.html">Privacy Policy</a> · <a href="mailto:minkyung10271@gmail.com">Contact minkyung10271@gmail.com</a><br>© 2026 Petty Revenge. Stress relief with no blood.</footer>
+</body>
+</html>

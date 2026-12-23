@@ -7,9 +7,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ART, I18N, BLOG = (os.path.join(ROOT, *p) for p in (('tools', 'articles'), ('tools', 'i18n_pages'), ('blog',)))
 SITE, DATE, FIRST = 'https://pettyrevenge.kr', '2026-12-23', '2026-12-04'
 LANGS = ['ko', 'en', 'ja', 'zh']
-ORDER = ['making-face', 'making-sound', 'stress-games', 'why-popping-feels-good', 'quick-relief', 'ten-minute-rule',
+ORDER = ['why-i-made', 'making-face', 'making-sound', 'stress-games', 'why-popping-feels-good', 'quick-relief', 'ten-minute-rule',
          'anger-journal', 'work-off', 'office-stress', 'boss-words', 'after-fight', 'group-chat']
-NEW = {'making-face', 'making-sound'}
+NEW = {'why-i-made', 'making-face', 'making-sound'}
 # 합친 글의 옛 주소 → 새 글
 MOVED = {'scream-safely': 'stress-games', 'laugh-stress': 'stress-games', 'walk-it-off': 'quick-relief',
          'stretch-release': 'quick-relief', 'small-joys': 'quick-relief', 'write-it-out': 'anger-journal',
