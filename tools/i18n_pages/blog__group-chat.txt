@@ -1,60 +1,132 @@
 @@en
-TITLE: Group Chat Stress: Quietly Keeping Your Distance — Petty Revenge
-DESC: Endless notifications, pressure to reply, read-receipt anxiety. How to make room to breathe without damaging relationships.
-<p><a href="./">← Stress Stories</a></p><h1>Group Chat Stress: Quietly Keeping Your Distance</h1><p class="soft">Petty Revenge · December 2026</p>
-<p>Work group chat, family group chat, old classmates' group chat, hobby club group chat. There are dozens of chat rooms on one phone, and notifications go off all day. Don't reply and you're the indifferent one; reply and the conversation never ends. Group chat stress isn't one big event but <b>small fatigue piling up</b>, which makes it even harder to notice.</p>
-<h2>Why is it so tiring?</h2>
-<p>A group chat is a space where someone can call on you at any moment. Whether you're working or resting, a notification breaks your focus. And because many people are watching, you have to choose every word carefully. If you read something and don't reply, you feel awkward for no reason. When these small tensions repeat dozens of times a day, they add up to real fatigue.</p>
-<h2>1. Start by sorting out notifications</h2>
-<p>You don't need notifications on for every room. Keep them on only for rooms you truly need to see right away, and turn off the rest. The chats stay there even with notifications off, and you can catch up all at once when you want. This alone makes your day much quieter.</p>
-<h2>2. Set times to check</h2>
-<p>If you set times for checking group chats — like lunch or right after work — you can focus on other things with peace of mind the rest of the time. Truly urgent matters usually come by phone call or private message.</p>
-<h2>3. Have short responses ready</h2>
-<p>You don't need to reply at length to every conversation. Short phrases like "Got it," "Nice," "Thanks for your hard work," or a single emoji are enough to show you care. It eases the pressure to keep joining in.</p>
-<h2>4. Leave the rooms you can leave</h2>
-<p>If there's a room whose purpose has ended, a room where no one's spoken for months, or a room that puts you in a bad mood, it's okay to quietly leave. A single line like "I'm tidying up my chats so I'll head out — message me directly if you need me" is understood by most people.</p>
-<h2>5. Don't react right away to rude comments</h2>
-<p>If someone says something sharp in a group chat that many people see, take some time instead of firing back. Group chat arguments escalate easily because there are so many onlookers. If you really need to say something, sending it in a private message is usually better.</p>
-<h2>In short</h2>
-<p>Group chats give you a sense of connection, but they can also keep you from ever resting. Reduce notifications, set checking times, respond briefly, and leave rooms you don't need. Relationships don't only live inside chat rooms.</p>
+TITLE: Less group chat stress: a 20-minute tidy-up in four piles — Petty Revenge
+DESC: For when you can't mute everything. Sort your chats into four piles, plus short lines for leaving, declining and replying late.
+<p><a href="./">← Stress Stories</a></p>
+<h1>Less group chat stress: a 20-minute tidy-up in four piles</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">By the maker of Petty Revenge</a> · <time datetime="2026-12-23">December 23, 2026</time> (updated)</p>
+<p>Group chat stress is rarely one big event. It is small pings piling up. So tidying your chats works faster than toughening up. Set aside 20 minutes and do it once.</p>
+<h2>A clue that checking costs something</h2>
+<p>This was not about group chats, but it is close. In Canada, 124 adults checked email just three times a day for one week and as often as they liked for another. Stress was lower in the three-times week. Email and chat are not identical, but it is a fair hint that constant checking is not free.</p>
+<h2>Sort chats into four piles</h2>
+<p>Go down your list from the top, no more than five seconds per chat.</p>
+<ul>
+<li>See right away: family emergencies, today's work. Notifications on. More than five? Choose again.</li>
+<li>Once or twice a day: team banter, friends. Mute, then catch up at lunch and in the evening.</li>
+<li>Just be there: announcements, clubs, parents' groups. Mute and search when needed.</li>
+<li>Leave: finished events, chats silent for months, chats that sour your mood every time.</li>
+</ul>
+<p>Some apps let you leave quietly. Check the settings first.</p>
+<h2>Lines for leaving</h2>
+<ul>
+<li>Finished event: "Thanks, that went well! I'm tidying up my chats, so I'll head out. See you next time."</li>
+<li>A chat with friends in it: "I'm cutting down on group chats. Message me directly anytime."</li>
+<li>When re-added: "Thanks for the invite. I'm bad at keeping up with groups, so just ping me if you need me."</li>
+</ul>
+<p>The longer the reason, the more it sounds like an excuse. Two sentences will do.</p>
+<h2>Lighter replies</h2>
+<ul>
+<li>Do not open late replies with an apology. "Just saw this. Saturday works!" is enough.</li>
+<li>When a question goes to everyone, check whether it is your turn. You need not be first.</li>
+<li>If you have read it but cannot answer now, leave "I'll reply tonight." It is easier on both sides than vanishing.</li>
+</ul>
+<h2>Work chats after hours</h2>
+<p>Muting alone feels awkward, so agree on it as a team: "After 7 pm, call if urgent; the rest waits until morning." The trick is to decide on a channel for urgent things together. Once that exists, everyone can close the rest in peace.</p>
+<h2>When someone is sharp in the group</h2>
+<p>Arguments grow with an audience. Do not hit back on the spot. Take <a href="ten-minute-rule.html">ten minutes</a>, then say it in a private message.</p>
+<div class="tip">Mocking one person over and over, posting edited photos of their face, or re-adding them after they leave is not a joke. Save the screens and ask your school, employer or the police for help. Images made on this site must never be used that way.</div>
+<h2>Look again in a month</h2>
+<p>Chats multiply. Put "10 minutes: tidy chats" in your calendar a month from now. The second round goes much faster.</p>
+<h2>Sources</h2>
+<ul class="soft"><li><a href="https://sciencedaily.com/releases/2014/12/141203142644.htm" rel="noopener">Kushlev &amp; Dunn (2015), Checking email less frequently reduces stress</a></li></ul>
+<p class="soft">This is general information and does not replace medical care or counselling.</p>
+<h2>Read next</h2>
+<div class="list"><a href="office-stress.html"><b>Quiet stress relief at work, sorted by situation</b><span>In a meeting, right after a rude email, back at your desk, at lunch. What you can do in each moment without anyone noticing.</span></a><a href="boss-words.html"><b>When one remark from your boss loops all day</b><span>Brooding and sorting out are different things. An exercise in stepping back, a three-way split for hurtful remarks, and lines for asking the next day.</span></a><a href="after-fight.html"><b>When someone close lets you down: how to bring it up</b><span>Why "I see your side, and here's mine" starts fewer fights. A study on opening lines, plus examples for partners, friends and family.</span></a></div>
 <a class="cta" href="../">Try Petty Revenge</a>
 @@ja
-TITLE: グループチャットのストレス、静かに距離を置く方法 — ささやかな仕返し
-DESC: 止まらない通知、返信のプレッシャー、既読スルーの気まずさ。関係を壊さずに息をつく余裕をつくる方法。
-<p><a href="./">← ストレスのはなし</a></p><h1>グループチャットのストレス、静かに距離を置く方法</h1><p class="soft">ささやかな仕返し · 2026年12月</p>
-<p>会社のグループ、家族のグループ、同窓生のグループ、サークルのグループ。スマホひとつにトークルームが何十個もあり、通知は一日中鳴りっぱなし。返信しなければ冷たい人になり、返信すれば会話が終わりません。グループチャットのストレスは大きな事件ではなく<b>小さな疲れが積み重なるもの</b>なので、よけいに気づきにくいんです。</p>
-<h2>なぜこんなに疲れるのか</h2>
-<p>グループチャットは、いつでも誰かがわたしを呼べる場所です。仕事中でも休んでいても、通知が来ると集中が途切れます。しかも大勢が見る場所なので、ひと言にも気を使って言葉を選ばなければなりません。読んだのに返信しないと、なんだか気まずい。こうした小さな緊張が1日に何十回もくり返されると、かなり大きな疲れになります。</p>
-<h2>1. まず通知を整理する</h2>
-<p>すべてのルームの通知をONにしておく必要はありません。すぐに見なければならないルームだけ通知をONにして、残りはOFFにしましょう。通知を切ってもトークルームはそのまま残り、見たい時にまとめて確認すればいいんです。これだけで1日がずっと静かになります。</p>
-<h2>2. 確認する時間を決める</h2>
-<p>お昼休みや退勤直後のように、グループチャットを確認する時間を決めておけば、それ以外の時間は安心して別のことに集中できます。急ぎの用事なら、たいてい電話や個別メッセージで連絡が来ます。</p>
-<h2>3. 短い返事を用意しておく</h2>
-<p>すべての会話に長々と返す必要はありません。「確認しました」「いいですね」「お疲れさまでした」のような短い一文やスタンプひとつでも、十分に気持ちは伝わります。会話に加わらなきゃというプレッシャーが減ります。</p>
-<h2>4. 抜けてもいいルームは抜ける</h2>
-<p>目的がもう終わったルーム、何か月も誰も発言していないルーム、入ると気分が悪くなるルームがあるなら、静かに抜けても大丈夫です。「整理中なので抜けますね、何かあれば個別に連絡ください」のひと言で、たいていの人はわかってくれます。</p>
-<h2>5. 失礼な言葉にはすぐ反応しない</h2>
-<p>大勢が見るグループチャットで誰かがとげのある言葉を言ったら、すぐに言い返すより時間を置きましょう。グループチャットでの言い争いは見ている人が多いので、すぐ大きくなります。どうしても言いたいことがあるなら、個別メッセージで別に伝えるほうがたいていうまくいきます。</p>
-<h2>まとめ</h2>
-<p>グループチャットはつながっている安心感をくれる一方で、そのぶん休めなくもします。通知を減らし、確認する時間を決め、短く反応し、いらないルームは抜けましょう。人間関係はトークルームの中だけにあるわけではありません。</p>
-<a class="cta" href="../">ささやかな仕返しをやってみる</a>
+TITLE: グループチャット疲れを減らす：4つに分ける20分の整理 — ささやかな仕返し
+DESC: 通知を全部は切れない人へ。グループを4種類に分ける手順と、退出・断り・遅い返信に使える短い例文集。
+<p><a href="./">← ストレスのはなし</a></p>
+<h1>グループチャット疲れを減らす：4つに分ける20分の整理</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">文・「ささやかな仕返し」の作者</a> · <time datetime="2026-12-23">2026年12月23日</time> 更新</p>
+<p>グループチャットの疲れは、大きな事件ではなく小さな通知の積み重ねです。だから気の持ちようより、整理するほうが早い。20分だけ取って、一度片づけてみましょう。</p>
+<h2>何度も見るほど疲れるという手がかり</h2>
+<p>グループチャットの研究ではありませんが、近い実験があります。カナダで大人124人が、1週間はメールを1日3回だけ、別の週は好きなだけ確認しました。3回だけの週のほうがストレスは低くなりました。メールとチャットは同じではないものの、しょっちゅう確認する習慣がタダではないという手がかりにはなります。</p>
+<h2>4種類に分ける</h2>
+<p>一覧を上から順に見て、ひとつ5秒以内で決めます。</p>
+<ul>
+<li>すぐ見るグループ：家族の緊急連絡、今日の仕事。通知オン。5つを超えたら選び直し。</li>
+<li>1日1、2回見るグループ：チームの雑談、友だち。通知を切り、昼と夜にまとめて。</li>
+<li>入っているだけでいいグループ：お知らせ、サークル、保護者会。通知を切り、必要なとき検索。</li>
+<li>退出するグループ：終わったイベント、何か月も静かなもの、見るたび気分が悪くなるもの。</li>
+</ul>
+<p>アプリによっては通知なしで退出できます。先に設定を確認しましょう。</p>
+<h2>退出するときの文</h2>
+<ul>
+<li>終わった集まり：「おかげさまで無事終わりました。整理中なので抜けますね。またぜひ！」</li>
+<li>親しい人がいるグループ：「グループを減らしているので抜けます。連絡は個別に気軽にください」</li>
+<li>また招待されたとき：「ありがとう。グループをなかなか追えないので、必要なことは個別に教えてもらえると助かります」</li>
+</ul>
+<p>理由は長いほど言い訳に見えます。2文で十分です。</p>
+<h2>返信の負担を減らす</h2>
+<ul>
+<li>遅い返信を謝罪から始めない。「今見ました。土曜OKです！」で十分です。</li>
+<li>みんなへの質問は、自分の番かどうかを先に見る。一番に答える必要はありません。</li>
+<li>読んだけれど今は返せないなら「夜に返します」とひと言。黙って消えるより、お互い楽です。</li>
+</ul>
+<h2>退勤後の仕事グループ</h2>
+<p>ひとりで通知を切るのは気まずいので、チームで決めるのがおすすめです。「19時以降、急ぎは電話、それ以外は翌朝」のように、急ぎの連絡手段を一緒に決めるのがコツ。それがあれば、残りは安心して閉じられます。</p>
+<h2>グループで誰かがきつい言い方をしたとき</h2>
+<p>見ている人が多いほど、もめごとは大きくなりがちです。その場で言い返さず<a href="ten-minute-rule.html">10分</a>置いて、言いたいことは個別に伝えましょう。</p>
+<div class="tip">ひとりをからかい続ける、顔写真を加工して載せる、退出しても再招待して嫌がらせをする。それは冗談ではありません。画面を保存し、学校や会社、警察などに相談してください。このサイトで作った画像もそのように使ってはいけません。</div>
+<h2>1か月後にもう一度</h2>
+<p>グループはまた増えます。1か月後のカレンダーに「チャット整理10分」と入れておきましょう。2回目はずっと早く終わります。</p>
+<h2>参考資料</h2>
+<ul class="soft"><li><a href="https://sciencedaily.com/releases/2014/12/141203142644.htm" rel="noopener">Kushlev &amp; Dunn (2015), Checking email less frequently reduces stress</a></li></ul>
+<p class="soft">この記事は一般的な情報で、診療や相談の代わりにはなりません。</p>
+<h2>続けて読む</h2>
+<div class="list"><a href="office-stress.html"><b>会社でバレずにストレスを逃がす方法：場面別ガイド</b><span>会議中、腹の立つメールの直後、席に戻ったとき、昼休み。会社で怒りがわく場面ごとに、気づかれずにできることをまとめました。</span></a><a href="boss-words.html"><b>上司のひと言が一日中頭を回るとき</b><span>くよくよ考えるのと整理するのは別のこと。一歩離れて見る練習、言葉を3つに分ける表、翌日に確認するための例文まで。</span></a><a href="after-fight.html"><b>近い人に傷ついたとき：恋人・友だち・家族への切り出し方</b><span>「あなたの気持ちもわかる、でも私はこう」がなぜケンカになりにくいのか。最初の一文の研究と、相手別の例文。</span></a></div>
+<a class="cta" href="../">「ささやかな仕返し」で遊ぶ</a>
 @@zh
-TITLE: 群聊压力，悄悄保持距离的方法 — 小小报复
-DESC: 不停的提醒、回复的压力、已读不回的尴尬。不破坏关系又能喘口气的方法。
-<p><a href="./">← 压力小故事</a></p><h1>群聊压力，悄悄保持距离的方法</h1><p class="soft">小小报复 · 2026年12月</p>
-<p>公司群、家庭群、同学群、兴趣群。一部手机里有几十个群，提醒响个不停。不回就成了冷漠的人，回了聊天又没完没了。群聊压力不是什么大事件，而是<b>小小的疲惫在不断累积</b>，所以更难察觉。</p>
-<h2>为什么这么累</h2>
-<p>群聊是一个随时会有人叫你的地方。不管是工作还是休息，提醒一来，注意力就被打断。而且很多人都在看，说一句话也得字斟句酌。看了不回，总觉得不好意思。这样的小紧张一天重复几十次，就会变成相当大的疲惫。</p>
-<h2>1. 先整理提醒</h2>
-<p>没必要每个群都开着提醒。只给必须马上看的群开提醒，其余的都关掉。关了提醒群还在，想看的时候一次性看就行。光是这样，一天就会安静很多。</p>
-<h2>2. 定好查看时间</h2>
-<p>定好看群的时间，比如午休、刚下班时，其余时间就能安心专注做别的事。真有急事，一般会打电话或私聊。</p>
-<h2>3. 准备一些简短的回复</h2>
-<p>不必每段对话都长篇回复。"收到""不错""辛苦了"这样的短句，或者一个表情，就足以表达心意。必须参与聊天的压力会小很多。</p>
-<h2>4. 可以退的群就退</h2>
-<p>目的已经结束的群、好几个月没人说话的群、一进去心情就变差的群，悄悄退出也没关系。一句"我在整理群聊，先退了，有事私聊我"，大多数人都能理解。</p>
-<h2>5. 对无礼的话别马上回应</h2>
-<p>在很多人看着的群里有人说了尖锐的话，与其马上怼回去，不如先缓一缓。群里的争吵因为围观的人多，很容易闹大。真有话要说，单独私聊通常更好。</p>
-<h2>总结</h2>
-<p>群聊给人一种被连接的安心感，但也同样让人无法休息。减少提醒、定好查看时间、简短回应、不需要的群就退出。关系并不只存在于聊天群里。</p>
-<a class="cta" href="../">试试小小报复</a>
+TITLE: 减轻群聊压力：分成四类的20分钟整理法 — 小小报复
+DESC: 没法把通知全关掉的人看这里：把群分成四类的步骤，以及退群、婉拒、晚回复时可以用的短句。
+<p><a href="./">← 压力小故事</a></p>
+<h1>减轻群聊压力：分成四类的20分钟整理法</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">文 · 小小报复的作者</a> · <time datetime="2026-12-23">2026年12月23日</time> 更新</p>
+<p>群聊压力往往不是什么大事，而是小小的提醒越积越多。所以与其调整心态，不如整理群，见效更快。抽出20分钟整理一次吧。</p>
+<h2>看得越勤越累的线索</h2>
+<p>这不是直接研究群聊的实验，但很接近。在加拿大，124名成年人一周每天只看三次邮件，另一周想看就看。只看三次的那周压力更低。邮件和聊天软件不完全一样，但足以提示：时时查看的习惯并不是没有代价。</p>
+<h2>把群分成四类</h2>
+<p>从聊天列表最上面往下过，每个群不超过5秒。</p>
+<ul>
+<li>要马上看的群：家人紧急联络、当天的工作。开着通知。超过五个就重新选。</li>
+<li>一天看一两次的群：同事闲聊、朋友。关掉通知，中午和晚上集中看。</li>
+<li>只要在里面就行的群：通知群、社团、家长群。关掉通知，需要时再搜索。</li>
+<li>要退的群：已结束的活动、安静了几个月的群、每次看都心情变差的群。</li>
+</ul>
+<p>有些软件可以悄悄退群，退之前先看看设置。</p>
+<h2>退群时用的句子</h2>
+<ul>
+<li>活动结束："多亏大家顺利完成了。我在整理群聊，先退啦，下次见！"</li>
+<li>有熟人的群："最近在减少群聊，先退了，有事随时私聊我。"</li>
+<li>又被拉进去时："谢谢邀请。我不太跟得上群消息，有需要直接私信我就好。"</li>
+</ul>
+<p>理由写得越长，越像借口。两句话就够。</p>
+<h2>减轻回复的负担</h2>
+<ul>
+<li>晚回复不必先道歉。"刚看到，周六可以！"就够了。</li>
+<li>问所有人的问题，先看看是不是轮到自己。不必总当第一个。</li>
+<li>看了但现在不方便回，就留一句"晚上回你"。比已读后消失，双方都轻松。</li>
+</ul>
+<h2>下班后的工作群</h2>
+<p>一个人关通知会不好意思，最好由团队一起约定，比如"晚上7点后急事打电话，其余第二天早上看"。关键是一起定好急事走哪条渠道。有了它，其他的就能安心关掉。</p>
+<h2>有人在群里说话带刺</h2>
+<p>围观的人越多，争吵越容易变大。别当场顶回去，先等<a href="ten-minute-rule.html">10分钟</a>，要说的话用私聊说。</p>
+<div class="tip">反复取笑同一个人、把别人的脸P成图发到群里、退群后又被拉回来骚扰，这些都不是玩笑。请保存截图，向学校、公司或警方求助。用本站做出的图片，也绝不能用在这种地方。</div>
+<h2>一个月后再看一次</h2>
+<p>群还会变多。在一个月后的日历上写下"整理群聊10分钟"，第二次会快得多。</p>
+<h2>参考资料</h2>
+<ul class="soft"><li><a href="https://sciencedaily.com/releases/2014/12/141203142644.htm" rel="noopener">Kushlev &amp; Dunn (2015), Checking email less frequently reduces stress</a></li></ul>
+<p class="soft">本文为一般信息，不能代替诊疗或心理咨询。</p>
+<h2>接着读</h2>
+<div class="list"><a href="office-stress.html"><b>在公司悄悄解压：按场景分类的应对表</b><span>开会时、刚收到气人的邮件、回到工位、午休时间。把在公司生气的各种时刻，和不被发现的应对方法逐一整理。</span></a><a href="boss-words.html"><b>上司的一句话在脑子里转了一整天</b><span>反复咀嚼和整理是两回事。这里有退一步看的练习、把话拆成三份的方法，以及第二天用来确认的句子。</span></a><a href="after-fight.html"><b>被亲近的人伤到时：对恋人、朋友、家人怎么开口</b><span>为什么"我懂你的感受，但我是这样想的"不容易吵起来？关于第一句话的研究，以及对不同对象可以直接用的例句。</span></a></div>
+<a class="cta" href="../">去玩小小报复</a>

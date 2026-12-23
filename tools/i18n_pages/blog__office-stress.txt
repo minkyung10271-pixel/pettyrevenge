@@ -1,66 +1,114 @@
 @@en
-TITLE: 7 Petty Ways to Relieve Work Stress Without Getting Caught — Petty Revenge
-DESC: When you can't get angry in the meeting room, here are 7 quiet ways to relieve stress at your desk.
-<p><a href="./">← Stress Stories</a></p><h1>7 Petty Ways to Relieve Work Stress Without Getting Caught</h1><p class="soft">Petty Revenge · December 2026</p>
-<p>The moments you get angry at work are usually moments when you can't show it — in front of your boss, in front of a client, in the middle of a meeting. But if you just bottle it up, you end up tearing up on the subway home for no reason, or snapping at the wrong person once you get home. Here are ways you can use on the spot, without making a scene or causing anyone harm.</p>
-<h2>1. Breathe out long</h2>
-<p>When you're angry, your breathing becomes shallow and fast. The key is to make <b>the exhale longer</b> than the inhale. Breathe in for 4 seconds and out slowly for 6 to 8, just five times. Sitting in your chair, even with your camera on in a video call, no one will notice. As your exhale lengthens, your body gets the signal "this isn't a dangerous situation," and your heart rate slows a little.</p>
-<h2>2. Clench and release your hands</h2>
-<p>Under the desk, squeeze your fists hard for 5 seconds, then release them all at once. Pulling your shoulders up to your ears and letting them drop works too. Deliberately tensing and releasing your muscles feels like it drains built-up tension along with it. It's a simple version of a technique called progressive muscle relaxation.</p>
-<h2>3. Write everything you want to say in a notepad</h2>
-<p>Write an email you won't send. Leave the recipient field empty. Writing out everything you want to say, unfiltered, calms you down faster than you'd expect. Getting the words circling in your head out onto the page makes it easier to stop repeating the same thoughts. When you're done, delete it. Petty Revenge's Death Notebook was made on this same principle.</p>
-<h2>4. Get up from your desk for a moment</h2>
-<p>Go get water, go to the restroom, go to the printer. Even 2 to 3 minutes of walking away from that space brings your emotions down a notch. Replying or answering right away while angry is likely to lead to regret, so moving your body is also a way to buy time.</p>
-<h2>5. Focus on one of your senses</h2>
-<p>Find five blue things you can see right now, or pick out three sounds you can hear. When you're angry, your mind is in the past (what they just said) or the future (what do I do now), but focusing on your senses brings your attention back to the here and now.</p>
-<h2>6. Create a "shake-it-off ritual" after work</h2>
-<p>Setting a small ritual to do as soon as you leave work keeps you from dragging work home. A shower, a 10-minute walk, blasting one favorite song, or giving today's person ten boinks on the head with the squeaky hammer. Anything works as long as it signals "it ends here."</p>
-<h2>7. Imagine it in a funny way</h2>
-<p>Picture the person who made you angry leading a meeting with a nose hair sticking out, or tearing up after accidentally eating wasabi. It's childish, but it works. Imagining them as ridiculous reduces their intimidating presence and makes your anger a little lighter. It's hard to keep both laughter and anger going strong at the same time.</p>
-<h2>Wrapping up</h2>
-<p>What these methods have in common is that they're about <b>letting emotions flow out safely, not erasing them</b>. Getting angry isn't wrong. What matters is where and how you direct that anger. Still, if stress goes on for weeks and starts affecting your sleep or eating, don't endure it alone — be sure to reach out to people around you or a professional counselor.</p>
+TITLE: Quiet stress relief at work, sorted by situation — Petty Revenge
+DESC: In a meeting, right after a rude email, back at your desk, at lunch. What you can do in each moment without anyone noticing.
+<p><a href="./">← Stress Stories</a></p>
+<h1>Quiet stress relief at work, sorted by situation</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">By the maker of Petty Revenge</a> · <time datetime="2026-12-23">December 23, 2026</time> (updated)</p>
+<p>At work, the moments that make you angry are usually the ones where you cannot show it. Knowing many techniques is no use if they do not fit the moment, so these are sorted by situation.</p>
+<h2>In a meeting, face getting hot</h2>
+<p>Everyone can see you, so keep it small.</p>
+<ul>
+<li>Breathe out long. Inhale as usual and make only the exhale twice as long. It does not show, even on a video call.</li>
+<li>Tense your toes under the table and let go.</li>
+<li>Write down what is being said, word for word. It hides your expression and gives you an accurate record.</li>
+<li>If pressed for an answer: "Let me check and get back to you today."</li>
+</ul>
+<h2>Right after an infuriating email</h2>
+<p>Write your reply with the recipient field empty. You cannot send it by accident. Then delete it, or <a href="ten-minute-rule.html">rewrite it ten minutes later</a>.</p>
+<p>Looking less often helps too. Canadian researchers had 124 adults check email only three times a day for one week and freely for another. Stress was lower in the three-times week, though people said cutting down was hard. If three is unrealistic in your job, turning off pop-ups is a start.</p>
+<h2>Back at your desk with work waiting</h2>
+<ul>
+<li>Go and get water. A smaller cup gives you more excuses to go.</li>
+<li>Start with something simple that takes five minutes and is hard to get wrong, like renaming files or attaching receipts.</li>
+<li>Draw two columns on a sticky note: "mine" and "theirs". The number that needs fixing is mine. The irritated tone is theirs.</li>
+</ul>
+<h2>Lunch</h2>
+<p>Venting to a colleague feels good, but an hour of it hands your lunch to that person as well. Agree on ten minutes, then change the subject. If you want to be alone, "I have an errand today" is enough.</p>
+<p>If you want to bop something on screen, mute it first. A "boink" travels further than you think. And do not open a colleague's photo at work; the default face does the job.</p>
+<h2>Just before you leave</h2>
+<p>Write down tomorrow's tasks with when, where and how. Details are in <a href="work-off.html">five minutes before leaving</a>.</p>
+<div class="tip">If you pick only one: look at your screen and breathe out slowly. No equipment, and nobody knows.</div>
+<h2>When coping is not the answer</h2>
+<p>Being humiliated in front of others again and again, given tasks unrelated to your job, or deliberately shut out is not a stress management problem. Note the date, place, exact words and who was there, then contact HR, a union or the labour authority where you live. Laws on workplace bullying differ by country.</p>
+<h2>Sources</h2>
+<ul class="soft"><li><a href="https://psych.ubc.ca/news/checking-your-email-less-can-help-reduce-stress-new-study-by-phd-candidate-kostadin-kushlev/" rel="noopener">Kushlev &amp; Dunn (2015), Checking email less frequently reduces stress</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947" rel="noopener">Balban et al. (2023), Cell Reports Medicine 4(1)</a></li></ul>
+<p class="soft">This is general information and does not replace medical care or counselling.</p>
+<h2>Read next</h2>
+<div class="list"><a href="boss-words.html"><b>When one remark from your boss loops all day</b><span>Brooding and sorting out are different things. An exercise in stepping back, a three-way split for hurtful remarks, and lines for asking the next day.</span></a><a href="after-fight.html"><b>When someone close lets you down: how to bring it up</b><span>Why "I see your side, and here's mine" starts fewer fights. A study on opening lines, plus examples for partners, friends and family.</span></a><a href="group-chat.html"><b>Less group chat stress: a 20-minute tidy-up in four piles</b><span>For when you can't mute everything. Sort your chats into four piles, plus short lines for leaving, declining and replying late.</span></a></div>
 <a class="cta" href="../">Try Petty Revenge</a>
 @@ja
-TITLE: 職場のストレス、バレずにささやかに解消する7つの方法 — ささやかな仕返し
-DESC: 会議室で怒るわけにはいかない時、席で静かにできるストレス解消法7つ。
-<p><a href="./">← ストレスのはなし</a></p><h1>職場のストレス、バレずにささやかに解消する7つの方法</h1><p class="soft">ささやかな仕返し · 2026年12月</p>
-<p>会社で腹が立つ瞬間は、たいてい怒れない瞬間です。上司の前、お客さんの前、会議中。かといってぐっとガマンするだけだと、帰りの電車でなぜか涙が出たり、家に帰って関係ない人に八つ当たりしたりしてしまいます。大きく表に出さず、誰にも迷惑をかけずに、その場でできる方法を集めてみました。</p>
-<h2>1. 息を長く吐く</h2>
-<p>腹が立つと呼吸が浅く速くなります。この時、吸うより<b>吐くほうを長く</b>するのがポイントです。4秒吸って6〜8秒かけてゆっくり吐く、を5回くり返してみましょう。椅子に座ったままでも、ビデオ会議のカメラがONのままでも、誰にもわかりません。吐く息が長くなると、体が「今は危険な状況じゃない」という合図を受け取り、心臓の鼓動が少しゆっくりになります。</p>
-<h2>2. 手に力を入れてからゆるめる</h2>
-<p>机の下でこぶしを5秒間ぎゅっと握り、一気にパッとゆるめてみましょう。肩を耳まで引き上げてからストンと落とすのもいいです。筋肉にわざと力を入れてからゆるめると、体にたまった緊張も一緒に抜けていく感じがします。漸進的筋弛緩法と呼ばれる方法の簡単なバージョンです。</p>
-<h2>3. 言いたいことをメモ帳に全部書く</h2>
-<p>送らないメールを書きましょう。宛先欄は空けたままで。言いたいことをフィルターなしで全部書いていくと、思ったより早く落ち着きます。頭の中でぐるぐる回る言葉を外に出しておくと、同じ考えをくり返すのを止めやすくなります。書き終えたら消せばOK。「ささやかな仕返し」のあの世の手帳もこの原理で作りました。</p>
-<h2>4. 席を少し立つ</h2>
-<p>水を飲みに、トイレに、プリンターに行ってきましょう。2〜3分でもその空間を離れて歩くと、感情が一段下がります。怒ったまますぐ返信したり返事をしたりすると後悔する確率が高いので、体を動かすのは時間をかせぐ方法でもあります。</p>
-<h2>5. 五感のひとつに集中する</h2>
-<p>今見えている青いものを5つ探したり、聞こえる音を3つ聞き分けたりしてみましょう。怒っている時、頭は過去（さっきのあの言葉）や未来（これからどうしよう）に行っていますが、感覚に集中すると注意が「今ここ」に戻ってきます。</p>
-<h2>6. 退勤後の「吹き飛ばす儀式」を作る</h2>
-<p>退勤してすぐにする小さな儀式を決めておくと、会社のことを家まで引きずらなくなります。シャワー、10分の散歩、好きな曲を1曲大音量で聴く、あるいはピコピコハンマーで今日のあの人の頭のてっぺんを10発ポコポコ叩く。何でも「ここで終わり」という合図になればOKです。</p>
-<h2>7. おもしろいほうに想像する</h2>
-<p>自分を怒らせた人が鼻毛を出したまま会議をしている姿や、わさびを間違って食べて涙を流している姿を想像してみましょう。子どもっぽいけど効果があります。相手をこっけいに想像すると、その人の威圧感が小さくなり、怒りが少し軽くなります。笑いと怒りを同時に大きく保つのは難しいんです。</p>
-<h2>おわりに</h2>
-<p>これらの方法の共通点は、<b>感情を消すのではなく、安全に流すこと</b>です。腹が立つのは悪いことではありません。ただ、その怒りを誰にどう向けるかが大切です。それでもストレスが何週間も続き、睡眠や食事にまで影響するなら、ひとりで耐えず、周りの人や専門のカウンセリングをぜひ頼ってください。</p>
-<a class="cta" href="../">ささやかな仕返しをやってみる</a>
+TITLE: 会社でバレずにストレスを逃がす方法：場面別ガイド — ささやかな仕返し
+DESC: 会議中、腹の立つメールの直後、席に戻ったとき、昼休み。会社で怒りがわく場面ごとに、気づかれずにできることをまとめました。
+<p><a href="./">← ストレスのはなし</a></p>
+<h1>会社でバレずにストレスを逃がす方法：場面別ガイド</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">文・「ささやかな仕返し」の作者</a> · <time datetime="2026-12-23">2026年12月23日</time> 更新</p>
+<p>会社で腹が立つのは、たいてい怒れない場面です。方法をたくさん知っていても、その場で使えなければ意味がないので、場面別に分けました。</p>
+<h2>会議中、顔が熱くなったとき</h2>
+<p>みんなに見られる場所なので、動きは小さく。</p>
+<ul>
+<li>長く息を吐く。吸うのはいつもどおり、吐くほうだけ2倍に。ビデオ会議でもわかりません。</li>
+<li>机の下で足の指に力を入れて、ゆるめる。</li>
+<li>メモするふりで、言われたことをそのまま書く。表情を隠せて、あとで正確な記録になります。</li>
+<li>答えを急かされたら「確認して今日中にお返事します」で時間をかせぐ。</li>
+</ul>
+<h2>腹の立つメールを受け取った直後</h2>
+<p>宛先を空にして返信を書きます。空なら、うっかり送れません。書き終えたら消すか、<a href="ten-minute-rule.html">10分後に書き直します</a>。</p>
+<p>見る回数を減らすのも手です。カナダの研究チームが大人124人に、1週間は1日3回だけ、別の週は自由にメールを確認してもらうと、3回だけの週のほうがストレスは低くなりました。ただ、減らすこと自体は難しかったそうです。仕事柄3回が無理なら、通知を切るだけでも始められます。</p>
+<h2>席に戻って、次の仕事があるとき</h2>
+<ul>
+<li>水をくみに行く。コップを小さくすると、行く口実が増えます。</li>
+<li>5分で終わり、間違えようのない単純作業から始める。ファイル名の整理や領収書の添付など。</li>
+<li>付せんに「自分の分／相手の分」の2列を書く。直すべき数字は自分の分、イライラした口調は相手の分です。</li>
+</ul>
+<h2>昼休み</h2>
+<p>同僚に話すとスッキリしますが、1時間ずっとだと、昼休みまでその人に渡すことになります。10分だけ話して、別の話題にしましょう。ひとりになりたい日は「今日は用事があって」で十分です。</p>
+<p>画面の中で叩きたいなら、音は切って。「ピコッ」は意外と遠くまで届きます。会社で同僚の写真を開くのもやめておきましょう。基本の顔で十分です。</p>
+<h2>退勤直前</h2>
+<p>明日の仕事を、いつ・どこで・どうやるかまで書いて出ます。詳しくは<a href="work-off.html">退勤前の5分</a>へ。</p>
+<div class="tip">ひとつだけ選ぶなら、画面を見ながら長く息を吐くこと。道具もいらず、誰にもわかりません。</div>
+<h2>我慢のコツで済ませてはいけないとき</h2>
+<p>人前で繰り返し侮辱される、仕事と関係ないことをさせられる、わざと仲間外れにされる。それはストレス管理の問題ではありません。日付、場所、言われた言葉、その場にいた人を記録し、社内の相談窓口や、お住まいの地域の労働相談窓口に相談してください。</p>
+<h2>参考資料</h2>
+<ul class="soft"><li><a href="https://psych.ubc.ca/news/checking-your-email-less-can-help-reduce-stress-new-study-by-phd-candidate-kostadin-kushlev/" rel="noopener">Kushlev &amp; Dunn (2015), Checking email less frequently reduces stress</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947" rel="noopener">Balban et al. (2023), Cell Reports Medicine 4(1)</a></li></ul>
+<p class="soft">この記事は一般的な情報で、診療や相談の代わりにはなりません。</p>
+<h2>続けて読む</h2>
+<div class="list"><a href="boss-words.html"><b>上司のひと言が一日中頭を回るとき</b><span>くよくよ考えるのと整理するのは別のこと。一歩離れて見る練習、言葉を3つに分ける表、翌日に確認するための例文まで。</span></a><a href="after-fight.html"><b>近い人に傷ついたとき：恋人・友だち・家族への切り出し方</b><span>「あなたの気持ちもわかる、でも私はこう」がなぜケンカになりにくいのか。最初の一文の研究と、相手別の例文。</span></a><a href="group-chat.html"><b>グループチャット疲れを減らす：4つに分ける20分の整理</b><span>通知を全部は切れない人へ。グループを4種類に分ける手順と、退出・断り・遅い返信に使える短い例文集。</span></a></div>
+<a class="cta" href="../">「ささやかな仕返し」で遊ぶ</a>
 @@zh
-TITLE: 职场压力，不被发现地小小释放的7种方法 — 小小报复
-DESC: 在会议室里不能发火时，在座位上就能悄悄做的7种解压方法。
-<p><a href="./">← 压力小故事</a></p><h1>职场压力，不被发现地小小释放的7种方法</h1><p class="soft">小小报复 · 2026年12月</p>
-<p>在公司生气的时刻，大多是不能发火的时刻。在上司面前、在客户面前、开会时。可要是一味地忍着，下班地铁上就会莫名其妙地掉眼泪，或者回家后冲着不相干的人发脾气。这里整理了一些不大张旗鼓、不给任何人添麻烦、当场就能用的方法。</p>
-<h2>1. 长长地呼气</h2>
-<p>生气时呼吸会变浅变快。这时关键是<b>呼气比吸气长</b>。吸气4秒，再用6到8秒慢慢呼气，重复五次就好。坐在椅子上，甚至开着视频会议的摄像头，也没人会发现。呼气变长后，身体会收到"现在没有危险"的信号，心跳会稍微慢下来。</p>
-<h2>2. 手用力再放松</h2>
-<p>在桌子底下用力握拳5秒，再一下子松开。把肩膀提到耳朵那么高再放下也不错。故意让肌肉用力再放松，会感觉积在身体里的紧张也一起流走了。这是"渐进式肌肉放松法"的简易版。</p>
-<h2>3. 把想说的话全写进记事本</h2>
-<p>写一封不会发出去的邮件，收件人那栏空着。不加过滤地把想说的话全写出来，会比想象中更快平静下来。把在脑子里打转的话拿出来，就更容易停止反复想同样的事。写完删掉就行。"小小报复"的阴间笔记本也是按这个原理做的。</p>
-<h2>4. 暂时离开座位</h2>
-<p>去倒杯水、去洗手间、去打印机那儿。哪怕离开那个空间走上两三分钟，情绪也会降一级。带着怒气马上回复或回答，后悔的可能性很高，所以动一动身体也是争取时间的方法。</p>
-<h2>5. 专注于一种感官</h2>
-<p>找出眼前五样蓝色的东西，或者分辨出三种听到的声音。生气时，大脑不是在过去（刚才那句话），就是在未来（以后怎么办），专注于感官能把注意力拉回此时此地。</p>
-<h2>6. 打造下班后的"释放仪式"</h2>
-<p>定好一个下班后马上做的小仪式，就不会把公司的事带回家。洗个澡、散步10分钟、大声听一首喜欢的歌，或者用玩具锤在今天那个人的头顶上咚咚敲十下。只要能成为"到此为止"的信号，做什么都行。</p>
-<h2>7. 往好笑的方向想象</h2>
-<p>想象惹你生气的人鼻毛露在外面开会的样子，或者不小心吃了芥末流眼泪的样子。很幼稚，但有用。把对方想象得滑稽一点，对方的压迫感就会变小，怒气也会轻一些。笑和愤怒很难同时保持强烈。</p>
-<h2>结语</h2>
-<p>这些方法的共同点是<b>不是消灭情绪，而是让它安全地流走</b>。生气没有错，重要的是把怒气用在谁身上、怎么用。不过，如果压力持续好几周，甚至影响到睡眠和饮食，别一个人硬扛，一定要向身边的人或专业心理咨询求助。</p>
-<a class="cta" href="../">试试小小报复</a>
+TITLE: 在公司悄悄解压：按场景分类的应对表 — 小小报复
+DESC: 开会时、刚收到气人的邮件、回到工位、午休时间。把在公司生气的各种时刻，和不被发现的应对方法逐一整理。
+<p><a href="./">← 压力小故事</a></p>
+<h1>在公司悄悄解压：按场景分类的应对表</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">文 · 小小报复的作者</a> · <time datetime="2026-12-23">2026年12月23日</time> 更新</p>
+<p>在公司让人生气的时刻，往往正是不能发火的时刻。方法知道再多，当场用不上也没意义，所以按场景来分。</p>
+<h2>开会时脸发烫</h2>
+<p>大家都看得到你，动作要小。</p>
+<ul>
+<li>长长地呼气。吸气照常，只把呼气拉长一倍。开着摄像头也看不出来。</li>
+<li>在桌子底下用力蜷起脚趾，再松开。</li>
+<li>假装做笔记，把听到的话原样记下来。既能遮住表情，又是日后准确的记录。</li>
+<li>被催着表态时，用一句"我确认后今天内答复您"争取时间。</li>
+</ul>
+<h2>刚收到气人的邮件</h2>
+<p>把收件人一栏空着写回复，空着就不会误发。写完删掉，或者<a href="ten-minute-rule.html">10分钟后重写</a>。</p>
+<p>少看几次也有用。加拿大的研究团队让124名成年人一周里每天只看三次邮件，另一周随意看，结果只看三次的那周压力更低。不过参与者说，减少次数本身很难。如果工作性质不允许，先关掉弹窗提醒也是个开始。</p>
+<h2>回到工位，还有下一件事要做</h2>
+<ul>
+<li>去接杯水。杯子用小一点的，借口就多一些。</li>
+<li>先做五分钟能完成、不会出错的简单事，比如整理文件名、贴发票。</li>
+<li>在便利贴上画两栏："我的"和"他的"。要改的数字归我，不耐烦的语气归他。</li>
+</ul>
+<h2>午休时间</h2>
+<p>跟同事吐槽很痛快，但说上一小时，等于把午休也送给了那个人。约好只说十分钟，然后换话题。想一个人待着的话，"今天有点事"就够了。</p>
+<p>想在屏幕上敲几下，请先关掉声音，"啵"的一声传得比想象中远。也别在公司打开同事的照片，默认脸就够用了。</p>
+<h2>临下班前</h2>
+<p>写下明天的事，包括何时、何地、怎么做。详见<a href="work-off.html">下班前5分钟</a>。</p>
+<div class="tip">如果只选一个：看着屏幕，慢慢呼气。不需要任何工具，也没人知道。</div>
+<h2>不该靠忍耐解决的时候</h2>
+<p>反复当众羞辱你、让你做与工作无关的事、故意孤立你，这些都不是压力管理的问题。请记下日期、地点、原话和在场的人，并向公司相关部门或当地的劳动部门咨询。各地关于职场霸凌的法律有所不同。</p>
+<h2>参考资料</h2>
+<ul class="soft"><li><a href="https://psych.ubc.ca/news/checking-your-email-less-can-help-reduce-stress-new-study-by-phd-candidate-kostadin-kushlev/" rel="noopener">Kushlev &amp; Dunn (2015), Checking email less frequently reduces stress</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947" rel="noopener">Balban et al. (2023), Cell Reports Medicine 4(1)</a></li></ul>
+<p class="soft">本文为一般信息，不能代替诊疗或心理咨询。</p>
+<h2>接着读</h2>
+<div class="list"><a href="boss-words.html"><b>上司的一句话在脑子里转了一整天</b><span>反复咀嚼和整理是两回事。这里有退一步看的练习、把话拆成三份的方法，以及第二天用来确认的句子。</span></a><a href="after-fight.html"><b>被亲近的人伤到时：对恋人、朋友、家人怎么开口</b><span>为什么"我懂你的感受，但我是这样想的"不容易吵起来？关于第一句话的研究，以及对不同对象可以直接用的例句。</span></a><a href="group-chat.html"><b>减轻群聊压力：分成四类的20分钟整理法</b><span>没法把通知全关掉的人看这里：把群分成四类的步骤，以及退群、婉拒、晚回复时可以用的短句。</span></a></div>
+<a class="cta" href="../">去玩小小报复</a>

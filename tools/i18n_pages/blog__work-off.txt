@@ -1,54 +1,105 @@
 @@en
-TITLE: When You've Left Work but Your Head Hasn't — Petty Revenge
-DESC: If work thoughts won't switch off at home, here are small habits that put a door between work and rest.
-<p><a href="./">← Stress Stories</a></p><h1>When You've Left Work but Your Head Hasn't</h1><p class="soft">Petty Revenge · December 2026</p>
-<p>On the bus home, over dinner, even lying in bed, tomorrow's tasks and today's mistakes keep popping up. Your body is home but your head is still sitting at the office. If you can't really rest during your downtime, you're more worn out the next day — and that becomes more stress, a vicious cycle.</p>
-<h2>1. Five minutes before leaving, write tomorrow's tasks</h2>
-<p>Right before you leave, jot down just three lines of tomorrow's tasks. You're setting down on paper what you've been carrying around in your head. When something you kept recalling for fear of forgetting becomes "it's written down, so that's handled," your thoughts get much quieter.</p>
-<h2>2. Turn off work app notifications</h2>
-<p>If work messenger notifications keep buzzing after hours, you're not resting — you're on standby. Unless it's truly urgent, turn notifications off, or make a separate work profile and hide it after work.</p>
-<h2>3. Create a "transition ritual"</h2>
-<p>Pick a small ritual you do after work. Shower as soon as you change, walk around the block, listen to one favorite song. Repeating the same action every day teaches your body that it means "work's over." Shaking off today's irritation with ten boinks of the squeaky hammer can be a ritual too.</p>
-<h2>4. Have a hobby that keeps your hands busy</h2>
-<p>Activities that use your hands — cooking, drawing, puzzles, knitting — naturally bring your thoughts to the here and now. With busy hands, there's less room for your mind to drift back to work.</p>
-<h2>5. If thoughts keep coming, change the question</h2>
-<p>The question "Why did I do that?" keeps you circling the same scene endlessly. Instead, try "What's one thing I can do tomorrow?" If there's something, write it down; if not, leave it to tomorrow's you.</p>
-<h2>In short</h2>
-<p>Without a door between work and rest, work follows you home. Write down tomorrow's tasks, turn off notifications, and create the same transition ritual every day. Leave today's office at the door today.</p>
+TITLE: Home, but your head is still at work: five minutes twice a day — Petty Revenge
+DESC: Why unfinished tasks follow you home, what studies say about end-of-day notes and bedtime to-do lists, and an evening routine to copy.
+<p><a href="./">← Stress Stories</a></p>
+<h1>Home, but your head is still at work: five minutes twice a day</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">By the maker of Petty Revenge</a> · <time datetime="2026-12-23">December 23, 2026</time> (updated)</p>
+<p>You have left the office, but tomorrow's tasks and today's mistakes come along all evening. That is not weak willpower. Unfinished things naturally stick in the mind. Try setting them down on paper twice a day, five minutes each.</p>
+<h2>Unfinished work follows you</h2>
+<p>Psychologist Brandon Smit asked 103 employees about their daily goals and what crossed their minds at night. Unfinished tasks followed them home more than finished ones, especially important ones. Writing down when, where and how they would finish helped people who usually struggle to switch off.</p>
+<p>It does not always work. A 2022 study that tried a similar approach did not find the effect it hoped for. It suits some people and not others, so try it for a week and judge for yourself.</p>
+<h2>Five minutes before leaving: when, where, how</h2>
+<p>Write only "finish report" and your mind will not relax. Write it so tomorrow's you can simply follow along.</p>
+<ul>
+<li>Weak note: finish report</li>
+<li>Good note: 9:30 tomorrow, at my desk, start with the November figures in the table on page 3</li>
+</ul>
+<p>Three items at most. Ten items is not a note, it is a new worry.</p>
+<h2>Once home: build a doorway</h2>
+<p>Put the same small act between work and home every day: change clothes, shower, walk round the block. Turn off work chat notifications at that moment. If you must be reachable, saying "call me if it's truly urgent" beats checking all evening.</p>
+<h2>Five minutes before bed: what's next, not what's done</h2>
+<p>In 2018, Baylor University researchers had 57 people aged 18 to 30 sleep in a lab. Half spent five minutes writing what they had to do, half what they had already finished. The to-do group fell asleep about nine minutes sooner on average, and the more specific the list, the faster.</p>
+<p>You might expect the "look what I achieved" group to sleep better. It was the reverse. One night with 57 young adults does not settle it for everyone, but it costs one sheet of paper to try. I suggest paper over a glowing screen.</p>
+<h2>Still awake?</h2>
+<ul>
+<li>Turn the clock away. Counting the hours left wakes you up.</li>
+<li>After tossing for a while, get up, read something dull in dim light, and go back when sleepy.</li>
+<li>If someone's words keep circling, write the <a href="anger-journal.html">four-line anger journal</a> and close it.</li>
+</ul>
+<div class="tip">If you have had trouble sleeping for weeks or your days are suffering, see a doctor. Insomnia can be treated.</div>
+<h2>Sources</h2>
+<ul class="soft"><li><a href="https://experts.bentley.edu/en/publications/successfully-leaving-work-at-work-the-self-regulatory-underpinnin-8/" rel="noopener">Smit (2016), Successfully leaving work at work</a></li><li><a href="https://cris.maastrichtuniversity.nl/files/122839297/Uitdewilligen_2022_Do_Goal_Setting_and_Implementation.pdf" rel="noopener">Uitdewilligen et al. (2022), goal setting and detachment</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5758411" rel="noopener">Scullin et al. (2018), Bedtime writing, J. Exp. Psychology: General 147(1)</a></li></ul>
+<p class="soft">This is general information and does not replace medical care or counselling.</p>
+<h2>Read next</h2>
+<div class="list"><a href="quick-relief.html"><b>Stress relief in under 5 minutes: pick by the time you have</b><span>Short stress relief sorted by 1, 3 or 5 minutes: the sighing exercise from a Stanford study, seated stretches, and a treat list to make in advance.</span></a><a href="ten-minute-rule.html"><b>How not to reply while angry: the 10-minute rule, with examples</b><span>Messages sent in anger are hard to take back. How to spend ten minutes, before-and-after replies, and ready-made lines that buy you time.</span></a><a href="anger-journal.html"><b>How to keep an anger journal: turn "ugh" into four lines</b><span>Naming a feeling changes how the brain responds, and writing helps a little on average. A four-line template you can copy, with an example.</span></a></div>
 <a class="cta" href="../">Try Petty Revenge</a>
 @@ja
-TITLE: 退勤したのに頭はまだ会社にある時 — ささやかな仕返し
-DESC: 家に帰っても仕事のことが頭から離れないなら。仕事と休みの間にドアをひとつ作る小さな習慣。
-<p><a href="./">← ストレスのはなし</a></p><h1>退勤したのに頭はまだ会社にある時</h1><p class="soft">ささやかな仕返し · 2026年12月</p>
-<p>帰りのバスでも、夕飯を食べながらも、ベッドに横になっても、明日やることと今日のミスが次々浮かんできます。体は家にいるのに、頭はまだオフィスに座っている感じ。休む時間にちゃんと休めないと翌日もっと疲れ、それがまたストレスになる悪循環が生まれます。</p>
-<h2>1. 退勤前の5分で明日やることを書く</h2>
-<p>退勤する直前に、明日やることを3行だけ書いておきましょう。頭の中で持ち歩いていたものを紙に下ろすんです。忘れるのが心配でずっと思い出していたことが「書いたから大丈夫」に変わると、考えがぐっと静かになります。</p>
-<h2>2. 仕事アプリの通知を切る</h2>
-<p>退勤後も仕事のメッセンジャーの通知が鳴ると、休んでいるのではなく待機している状態になります。本当に急ぎでなければ通知を切るか、仕事用のプロフィールを別に作って退勤後は隠しておきましょう。</p>
-<h2>3. 「切り替えの儀式」を作る</h2>
-<p>退勤後にする小さな儀式を決めてみましょう。着替えたらすぐシャワー、近所を一周歩く、好きな曲を1曲聴く。毎日同じ行動をくり返すと、体が「もう仕事終わり」の合図として受け取ります。今日たまったイライラをピコピコハンマーで10発吹き飛ばして終えるのも、ひとつの儀式になります。</p>
-<h2>4. 手が忙しい趣味を持つ</h2>
-<p>料理、お絵かき、パズル、編み物のように手を使う活動は、考えを自然と「今ここ」に連れてきます。手が忙しいと、頭が仕事に戻るすきが減ります。</p>
-<h2>5. 考えが浮かび続けるなら質問を変える</h2>
-<p>「なんであんなことしたんだろう？」という質問は、同じ場面を延々とぐるぐるさせます。そのかわり「明日できることはひとつ何だろう？」に変えてみましょう。できることがあればメモしておき、なければ明日の自分にまかせればいいんです。</p>
-<h2>まとめ</h2>
-<p>仕事と休みの間にドアがないと、仕事が家までついてきます。明日やることを書き、通知を切り、毎日同じ切り替えの儀式を作ってみてください。今日の会社は、今日のうちに玄関の前に置いてから入るんです。</p>
-<a class="cta" href="../">ささやかな仕返しをやってみる</a>
+TITLE: 帰宅しても頭はまだ会社：退勤前の5分、寝る前の5分 — ささやかな仕返し
+DESC: 終わらない仕事はなぜ夜までついてくるのか。退勤前のメモと寝る前のやることリストの研究、そのまま使える夜の手順。
+<p><a href="./">← ストレスのはなし</a></p>
+<h1>帰宅しても頭はまだ会社：退勤前の5分、寝る前の5分</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">文・「ささやかな仕返し」の作者</a> · <time datetime="2026-12-23">2026年12月23日</time> 更新</p>
+<p>退勤したのに、明日の仕事と今日のミスが一晩中ついてくることがあります。意志が弱いからではありません。終わっていないことは、もともと頭に残りやすいのです。書いて手放す時間を、1日2回、5分ずつ作ってみましょう。</p>
+<h2>終わらない仕事はついてくる</h2>
+<p>心理学者ブランドン・スミットは、会社員103人に1日の目標と夜に浮かんだ考えを尋ねました。終えた仕事より終えていない仕事、とくに大事な仕事のほうが夜までついてきました。いつ・どこで・どうやるかを書いてもらうと、ふだん切り替えが苦手な人は仕事から離れやすくなりました。</p>
+<p>ただし、いつも効くとは限りません。2022年に似た方法を試した別の研究では、期待した効果は出ませんでした。合う人と合わない人がいるので、1週間試して判断しましょう。</p>
+<h2>退勤前の5分：いつ、どこで、どうやって</h2>
+<p>「報告書を仕上げる」だけでは頭は安心しません。明日の自分がそのまま動けるように書きます。</p>
+<ul>
+<li>惜しいメモ：報告書を仕上げる</li>
+<li>良いメモ：明日9時半、自分の席で、3ページの表に11月の数字から入れる</li>
+</ul>
+<p>3つまでにします。10個書いたら、メモではなく新しい心配ごとです。</p>
+<h2>帰宅したら：扉をひとつ作る</h2>
+<p>会社と家の間に、毎日同じ行動をひとつはさみます。着替え、シャワー、近所を一周など、毎日できるもので十分です。仕事のチャット通知はこのとき切ります。緊急の連絡が必要なら、一晩中確認するより「本当に急ぎなら電話してください」と伝えておくほうが楽です。</p>
+<h2>寝る前の5分：やったことより、やること</h2>
+<p>2018年、ベイラー大学の研究チームは18〜30歳の57人に研究室で眠ってもらいました。片方はこれからやることを、もう片方は終えたことを5分間書きました。やることを書いたほうが平均9分ほど早く眠り、具体的に書くほど早くなりました。</p>
+<p>「今日はこれだけやった」と満足するほうが眠れそうですが、逆でした。若い57人の一晩の結果なので全員に当てはまるとは言えませんが、紙1枚で試せます。光る画面より紙がおすすめです。</p>
+<h2>それでも眠れないとき</h2>
+<ul>
+<li>時計を裏返す。残り時間を数えるほど目が覚めます。</li>
+<li>しばらく寝返りを打ったら起きて、暗めの明かりで退屈なものを読み、眠くなったら戻る。</li>
+<li>昼間の言葉が頭を回るなら、<a href="anger-journal.html">怒り日記の4行</a>だけ書いて閉じる。</li>
+</ul>
+<div class="tip">何週間も寝つけない、昼間の生活がつらいという場合は受診してください。不眠症には治療法があります。</div>
+<h2>参考資料</h2>
+<ul class="soft"><li><a href="https://experts.bentley.edu/en/publications/successfully-leaving-work-at-work-the-self-regulatory-underpinnin-8/" rel="noopener">Smit (2016), Successfully leaving work at work</a></li><li><a href="https://cris.maastrichtuniversity.nl/files/122839297/Uitdewilligen_2022_Do_Goal_Setting_and_Implementation.pdf" rel="noopener">Uitdewilligen et al. (2022), goal setting and detachment</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5758411" rel="noopener">Scullin et al. (2018), Bedtime writing, J. Exp. Psychology: General 147(1)</a></li></ul>
+<p class="soft">この記事は一般的な情報で、診療や相談の代わりにはなりません。</p>
+<h2>続けて読む</h2>
+<div class="list"><a href="quick-relief.html"><b>5分以内のストレス解消法：1分・3分・5分で選ぶ</b><span>残り時間で選ぶ短いストレス解消法。スタンフォードの研究で使われた「ため息呼吸」、座ったままのストレッチ、先に作るごほうびリスト。</span></a><a href="ten-minute-rule.html"><b>怒ったときにすぐ返信しない方法：10分ルールと例文</b><span>怒ったまま送ったメッセージは取り消しにくいもの。10分の過ごし方、返信のビフォー・アフター、時間をかせぐ例文をまとめました。</span></a><a href="anger-journal.html"><b>怒り日記の書き方：「ムカつく」を4行に変える</b><span>感情に名前をつけると脳の反応が変わるという研究と、書くことの現実的な効果。そのまま使える4行の型と例つき。</span></a></div>
+<a class="cta" href="../">「ささやかな仕返し」で遊ぶ</a>
 @@zh
-TITLE: 下班了，脑子却还在公司 — 小小报复
-DESC: 回到家工作的念头还关不掉的话，这些小习惯能在工作和休息之间装一扇门。
-<p><a href="./">← 压力小故事</a></p><h1>下班了，脑子却还在公司</h1><p class="soft">小小报复 · 2026年12月</p>
-<p>下班的公交上、吃晚饭时、躺在床上，明天要做的事和今天的失误不停地冒出来。身体在家，脑子却好像还坐在办公室。休息时间没好好休息，第二天会更累，这又变成新的压力，形成恶性循环。</p>
-<h2>1. 下班前5分钟，写下明天要做的事</h2>
-<p>下班前，把明天要做的事写三行就好。把一直装在脑子里的东西放到纸上。原本怕忘记而反复想起的事，变成"已经写下来了，没事了"，思绪就会安静许多。</p>
-<h2>2. 关掉工作软件的提醒</h2>
-<p>下班后工作消息还在响，你就不是在休息，而是在待命。如果不是真的紧急，就关掉提醒，或者单独建一个工作用的账号，下班后隐藏起来。</p>
-<h2>3. 打造一个"切换仪式"</h2>
-<p>给下班后定一个小仪式。换完衣服马上洗澡、在小区里走一圈、听一首喜欢的歌。每天重复同样的动作，身体就会把它当作"工作结束了"的信号。用玩具锤把今天的烦躁敲上十下再结束，也可以是一种仪式。</p>
-<h2>4. 培养一个让手忙起来的爱好</h2>
-<p>做饭、画画、拼图、织毛衣这些用手的活动，会自然地把思绪带回此时此地。手一忙，大脑就少了回到工作的空隙。</p>
-<h2>5. 念头一直冒出来，就换个问题</h2>
-<p>"我为什么那样做？"这个问题会让你在同一个场面里无尽地打转。换成"明天我能做的一件事是什么？"试试。有能做的就写下来，没有的话就交给明天的自己。</p>
-<h2>总结</h2>
-<p>工作和休息之间没有门，工作就会一路跟到家里。写下明天的事、关掉提醒、每天做同样的切换仪式。今天的公司，今天就留在家门外。</p>
-<a class="cta" href="../">试试小小报复</a>
+TITLE: 人下班了，脑子还在公司：下班前5分钟，睡觉前5分钟 — 小小报复
+DESC: 没做完的事为什么会跟到晚上？关于下班前备忘和睡前待办清单的研究，以及可以照做的晚间流程。
+<p><a href="./">← 压力小故事</a></p>
+<h1>人下班了，脑子还在公司：下班前5分钟，睡觉前5分钟</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">文 · 小小报复的作者</a> · <time datetime="2026-12-23">2026年12月23日</time> 更新</p>
+<p>人已经下班，明天的事和今天的失误却跟了一整晚。这不是意志力差，没做完的事本来就容易留在脑子里。不妨每天两次、每次5分钟，把它们写下来放下。</p>
+<h2>没做完的事会跟着你</h2>
+<p>心理学家布兰登·斯米特询问了103名上班族每天的目标，以及晚上想到了什么。比起做完的事，没做完的、尤其是重要的事，更容易跟到晚上。让他们写下什么时候、在哪里、怎么做之后，平时很难从工作中抽离的人更容易放下了。</p>
+<p>不过并非总是有效。2022年另一项研究试了类似的方法，没有得到预期的效果。有人适合有人不适合，先试一周再判断就好。</p>
+<h2>下班前5分钟：何时、何地、怎么做</h2>
+<p>只写"完成报告"，大脑不会放心。要写到明天的自己能直接照做的程度。</p>
+<ul>
+<li>不够好的备忘：完成报告</li>
+<li>好的备忘：明天9点半，在工位上，先把11月的数字填进第3页的表格</li>
+</ul>
+<p>最多写三条。写十条就不是备忘，而是新的烦恼了。</p>
+<h2>到家之后：造一扇门</h2>
+<p>在公司和家之间，每天插入一个固定的小动作：换衣服、洗澡、在小区走一圈，只要每天做得到就行。这时把工作群的通知关掉。如果必须能联系到你，提前说一句"真有急事请打电话"，比整晚盯着手机强。</p>
+<h2>睡前5分钟：写要做的，不是做完的</h2>
+<p>2018年，贝勒大学的研究团队让57名18到30岁的人在睡眠实验室过夜。一半人花5分钟写接下来要做的事，另一半写已经完成的事。写待办的一组平均早睡着约9分钟，而且写得越具体，睡得越快。</p>
+<p>按理说"今天做了这么多"的满足感更助眠，结果却相反。这只是57名年轻人一晚的结果，不能说对所有人都适用，但一张纸就能试。建议用纸，别用发光的屏幕。</p>
+<h2>还是睡不着的话</h2>
+<ul>
+<li>把时钟转过去。越算还能睡几小时，越清醒。</li>
+<li>翻来覆去很久的话就起来，在昏暗的灯光下读点无聊的东西，困了再回去。</li>
+<li>白天听到的话一直打转，就写下<a href="anger-journal.html">愤怒日记的四行</a>，然后合上。</li>
+</ul>
+<div class="tip">如果连续几周难以入睡，或白天的生活受到影响，请去看医生。失眠是可以治疗的。</div>
+<h2>参考资料</h2>
+<ul class="soft"><li><a href="https://experts.bentley.edu/en/publications/successfully-leaving-work-at-work-the-self-regulatory-underpinnin-8/" rel="noopener">Smit (2016), Successfully leaving work at work</a></li><li><a href="https://cris.maastrichtuniversity.nl/files/122839297/Uitdewilligen_2022_Do_Goal_Setting_and_Implementation.pdf" rel="noopener">Uitdewilligen et al. (2022), goal setting and detachment</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5758411" rel="noopener">Scullin et al. (2018), Bedtime writing, J. Exp. Psychology: General 147(1)</a></li></ul>
+<p class="soft">本文为一般信息，不能代替诊疗或心理咨询。</p>
+<h2>接着读</h2>
+<div class="list"><a href="quick-relief.html"><b>5分钟内的解压方法：按1分钟、3分钟、5分钟来选</b><span>按剩余时间挑选的短时解压法：斯坦福研究用过的叹气呼吸、坐着就能做的拉伸，以及提前准备的奖励清单。</span></a><a href="ten-minute-rule.html"><b>生气时怎样忍住不马上回复：10分钟规则与例句</b><span>生气时发出的消息很难收回。这里有10分钟的用法、发送前后的对比，以及可以直接用的缓兵之计。</span></a><a href="anger-journal.html"><b>愤怒日记怎么写：把"烦死了"变成四行字</b><span>给情绪命名会改变大脑反应，而书写的效果其实不大。附上可以直接照抄的四行模板和例子。</span></a></div>
+<a class="cta" href="../">去玩小小报复</a>

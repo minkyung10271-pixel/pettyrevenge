@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>写真1枚がぷにぷにの3D頭になるまで — ささやかな仕返し</title>
+<meta name="description" content="「ささやかな仕返し」制作記その1。写真を端末の外に出さずに3Dの頭へかぶせる仕組みと、17分で元に戻した失敗の話。">
+<link rel="canonical" href="https://pettyrevenge.kr/ja/blog/making-face.html">
+<meta property="og:title" content="写真1枚がぷにぷにの3D頭になるまで — ささやかな仕返し"><meta property="og:description" content="「ささやかな仕返し」制作記その1。写真を端末の外に出さずに3Dの頭へかぶせる仕組みと、17分で元に戻した失敗の話。"><meta property="og:type" content="article">
+<style>
+:root{color-scheme:dark;--bg:#0c0908;--panel:#17110f;--panel2:#1f1714;--ink:#efe4d6;--soft:#a8968a;--line:#2e2420;--red:#d0242c;--red2:#ff4a52;--green:#3ccf7a;--gold:#ffd23a}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% -10%,rgba(160,20,28,.25),transparent 55%),var(--bg);color:var(--ink);font:16px/1.8 "Noto Sans KR",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+header.top{position:sticky;top:0;z-index:10;background:rgba(12,9,8,.85);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.top div{max-width:860px;margin:0 auto;padding:12px 20px;display:flex;flex-wrap:nowrap;gap:16px;align-items:center;overflow-x:auto;scrollbar-width:none}header.top div::-webkit-scrollbar{display:none}header.top a{white-space:nowrap}
+@media(max-width:480px){header.top div{gap:12px;padding:11px 16px}header.top a{font-size:13px}header.top .logo{font-size:17px}}
+header.top .logo{font-weight:900;color:var(--red2);text-decoration:none;font-size:19px;margin-right:auto;letter-spacing:-.02em}
+header.top a{color:var(--ink);text-decoration:none;font-size:14px;opacity:.85}header.top a:hover{opacity:1;color:var(--red2)}
+main{max-width:860px;margin:0 auto;padding:30px 20px 60px}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.25;margin:0 0 8px;letter-spacing:-.02em}
+h2{font-size:22px;margin:44px 0 12px;line-height:1.4;display:flex;align-items:center;gap:10px;letter-spacing:-.01em}
+h2 .n{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--red);color:#fff;font-size:17px;flex:none}
+h3{font-size:17px;margin:22px 0 4px}
+p{margin:0 0 12px}.soft{color:var(--soft);font-size:15px}a{color:var(--red2)}
+ul{padding-left:1.2em}li{margin:4px 0}b{color:#fff}
+.cta{display:inline-block;margin:20px 0 0;padding:14px 26px;border-radius:14px;background:var(--red);color:#fff!important;text-decoration:none;font-weight:800;box-shadow:0 10px 30px -10px rgba(208,36,44,.7)}
+.cta:hover{background:#e02b34}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:24px;align-items:center;margin-bottom:10px}
+.hero img{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;border-radius:20px;border:1px solid var(--line);box-shadow:0 20px 50px -20px #000}
+@media(max-width:700px){.hero{grid-template-columns:1fr}}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px 16px}
+.step .e{font-size:30px;line-height:1}.step b{display:block;margin:8px 0 2px;font-size:17px}.step span{color:var(--soft);font-size:14px;line-height:1.6}
+@media(max-width:600px){.steps{grid-template-columns:1fr}}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px 20px;margin:12px 0}
+.tip{background:linear-gradient(135deg,rgba(60,207,122,.10),rgba(60,207,122,.03));border:1px solid rgba(60,207,122,.3);border-radius:14px;padding:12px 16px;font-size:15px;margin:12px 0}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin:16px 0}
+.tool{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px;transition:transform .15s,border-color .15s}
+.tool:hover{transform:translateY(-2px);border-color:#4a3a33}
+.tool .th{display:flex;align-items:center;gap:10px;margin-bottom:6px}.tool .ic{font-size:26px;width:44px;height:44px;display:grid;place-items:center;border-radius:12px;background:var(--panel2)}
+.tool h3{margin:0;font-size:17px}.tool p{margin:0;font-size:14px;line-height:1.65;color:#d8cabd}
+.tag{display:inline-block;font-size:11px;font-weight:800;padding:2px 8px;border-radius:99px;margin-left:auto}
+.tag.free{background:rgba(60,207,122,.15);color:var(--green)}.tag.ad{background:rgba(208,36,44,.18);color:var(--red2)}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.toc a{padding:7px 13px;border-radius:99px;background:var(--panel);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:14px}
+.toc a:hover{border-color:var(--red)}
+.list a{display:block;padding:16px 18px;margin:10px 0;border-radius:16px;background:var(--panel);border:1px solid var(--line);text-decoration:none;color:var(--ink)}.list a b{display:block;font-size:17px;margin-bottom:2px}.list a span{color:var(--soft);font-size:14px}
+.list a:hover{border-color:var(--red)}
+h3+p{color:#d8cabd}
+footer{max-width:860px;margin:0 auto;padding:24px 20px 40px;border-top:1px solid var(--line);font-size:13px;color:var(--soft)}footer a{color:inherit}
+</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4380247693181950" crossorigin="anonymous"></script>
+
+<style id="fig-css">figure{margin:22px 0}figure img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line)}figcaption{font-size:13px;color:var(--soft);margin-top:6px}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "Petty Revenge", "url": "https://pettyrevenge.kr/about.html"}, "publisher": {"@type": "Organization", "name": "Petty Revenge"}, "image": "https://pettyrevenge.kr/og.png"}</script>
+<link rel="alternate" hreflang="ko" href="https://pettyrevenge.kr/blog/making-face.html">
+<link rel="alternate" hreflang="en" href="https://pettyrevenge.kr/en/blog/making-face.html">
+<link rel="alternate" hreflang="ja" href="https://pettyrevenge.kr/ja/blog/making-face.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://pettyrevenge.kr/zh/blog/making-face.html">
+<link rel="alternate" hreflang="x-default" href="https://pettyrevenge.kr/blog/making-face.html">
+<style id="i18n-css">.langsel{font:inherit;font-size:13px;color:var(--ink,#efe4d6);background:transparent;border:1px solid #4a3a33;border-radius:8px;padding:2px 4px;flex:none}.langsel option{color:#000}</style>
+</head>
+<body>
+<header class="top"><div><a class="logo" href="/?lang=ja">ささやかな仕返し</a><select class="langsel" aria-label="Language" onchange="var v=this.value.split('|');try{localStorage.setItem('lang',v[0])}catch(e){}location.href=v[1]"><option value="ko|https://pettyrevenge.kr/blog/making-face.html">한국어</option><option value="en|https://pettyrevenge.kr/en/blog/making-face.html">English</option><option value="ja|https://pettyrevenge.kr/ja/blog/making-face.html" selected>日本語</option><option value="zh|https://pettyrevenge.kr/zh/blog/making-face.html">中文</option></select><a href="../guide.html">使い方・道具</a><a href="../blog/">ストレスのはなし</a><a href="../faq.html">FAQ</a><a href="../about.html">紹介</a></div></header>
+<main>
+<p><a href="./">← ストレスのはなし</a></p>
+<h1>写真1枚がぷにぷにの3D頭になるまで</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">文・「ささやかな仕返し」の作者</a> · <time datetime="2026-12-23">2026年12月23日</time></p>
+<p>写真を選ぶと、数秒後にはその顔がぷにぷにの3D頭に乗っています。その数秒間にブラウザの中で起きていることを、順番に書きました。数字はいまこのサイトで動いているコードからそのまま取っています。</p>
+<figure><img src="/img/head-before.jpg" alt="写真を入れる前の基本の顔" width="960" height="640" loading="lazy"><figcaption>写真を入れる前の基本の顔</figcaption></figure>
+<h2>条件はひとつ：写真を端末の外に出さない</h2>
+<p>他人の顔を扱う遊びなので、写真をサーバーに送る作りは最初から外しました。代わりに、顔認識モデルのほうを利用者のブラウザへ届けます。ライブラリとモデルを合わせて約2MB、最初の写真を選んだときに一度だけ読み込みます。1枚目だけ遅く、2枚目から速いのはこのためです。</p>
+<h2>ステップ1：68個の点を見つける</h2>
+<p>大きな写真は長辺を1,600ピクセルに縮めます。一気に縮めると粗くなるので、半分ずつ何回かに分けます。次に顔の位置を探し、あご・眉・目・鼻・口に沿って68個の点を打ちます。両目を結ぶ線で傾きを、目と目の距離で大きさを合わせます。</p>
+<h2>ステップ2：顔全体ではなく目鼻口だけを切り抜く</h2>
+<p>顔を丸ごと貼ると、輪郭や背景までついてきてお面のようになります。そこで眉・目・鼻・口のある中央だけを残し、縁を34ピクセルの幅でぼかしました。</p>
+<p>それでも境目は見えました。写真の照明と3D頭の肌色が違うからです。解決策は、強くぼかした写真のコピーをもう1枚使うことでした。ぼかすと照明と全体の色だけが残るので、その差を頭の肌色のほうへ半分だけ寄せます。眉やしわなどの細部はそのままです。</p>
+<h2>ステップ3：平らな写真に鼻を立てる</h2>
+<p>頭は約2万3千個の点でできた球です。写真を貼っただけでは鼻がぺたんこなので、68個の点をもとに鼻先・唇・あごを少し押し出し、目のまわりを少しへこませました。横から光が当たると、ようやく顔らしく見えます。</p>
+<h2>ステップ4：写真にべそをかかせる</h2>
+<p>表情は描き直すのではなく、写真を引っぱって作ります。まぶた・口のまわり・外枠の点を足して、顔を三角形に分けます。眉の内側を上げると困り顔、口角を下げるとべそかき顔です。毎回すべてを描くとスマホには重いので、0.3ピクセルより大きく動いた三角形だけを描きます。</p>
+<figure><img src="/img/head-after.jpg" alt="ピコピコハンマー9発後。眉が下がり、涙がたまる" width="960" height="640" loading="lazy"><figcaption>ピコピコハンマー9発後。眉が下がり、涙がたまる</figcaption></figure>
+<p>表情は叩かれた量に応じて4段階で変わります。けがの描写はなく、どんどん情けなく、おかしくなるだけです。</p>
+<h2>元に戻したもの：リアルな基本の顔</h2>
+<p>12月6日の午後4時29分、写真がないときの基本の顔を、しわ・赤み・冷や汗まで描いたリアルなものに替えて公開しました。そして4時46分、元の丸い顔に戻しました。17分だけのアップデートです。</p>
+<p>写真の顔に入れたしわや赤みは残しました。戻したのはマンガの顔だけです。だから今は、写真を入れると細かく、入れなければ単純に反応します。同じ変更でも、どちらの顔に入れるかで残すかどうかが分かれました。</p>
+<h2>まだ解けていないこと</h2>
+<ul>
+<li>横顔や深くうつむいた写真は見つけにくいです。その場合は写真の中央を貼り、スライダーで合わせます。</li>
+<li>メガネは顔の一部として貼られるので、目を閉じるとフレームも曲がります。</li>
+<li>古いスマホでは、3D頭と顔認識を同時に動かすとき一瞬止まることがあります。</li>
+</ul>
+<div class="tip">きれいに仕上がるのは、正面・明るい場所・顔が大きく写った一人の写真です。集合写真は顔だけ切り抜いてから使ってください。</div>
+<p>音作りの話は<a href="making-sound.html">その2</a>にあります。</p>
+<h2>参考資料</h2>
+<ul class="soft"><li><a href="https://github.com/justadudewhohacks/face-api.js" rel="noopener">face-api.js — TinyFaceDetector / 68-point landmarks</a></li><li><a href="https://threejs.org/" rel="noopener">three.js</a></li></ul>
+<h2>続けて読む</h2>
+<div class="list"><a href="making-sound.html"><b>録音ファイルなしで「ピコッ」を作る</b><span>「ささやかな仕返し」制作記その2。40以上の効果音をコードだけで作った方法と、iPhoneで音が出なかった問題を突き止めるまで。</span></a><a href="stress-games.html"><b>叩けば怒りは消える？叩くゲームの作者が研究を調べてみた</b><span>154本の研究をまとめると、サンドバッグ叩きは怒りを減らしていませんでした。では叩くゲームは何なのか。不利な結果もそのまま書きます。</span></a><a href="why-popping-feels-good.html"><b>プチプチはなぜつぶすほど気持ちいい？正反対の2つの研究</b><span>プチプチをつぶすと落ち着くという1992年の研究と、逆に不安が高かったという1994年の研究。そしてニキビが頬に埋もれていたバグの話。</span></a></div>
+<a class="cta" href="/?lang=ja">「ささやかな仕返し」で遊ぶ</a>
+</main>
+<footer><a href="../about.html">サービス紹介</a> · <a href="../terms.html">利用規約</a> · <a href="../privacy.html">プライバシーポリシー</a> · <a href="mailto:minkyung10271@gmail.com">お問い合わせ minkyung10271@gmail.com</a><br>© 2026 ささやかな仕返し。血の出ないストレス解消。</footer>
+</body>
+</html>

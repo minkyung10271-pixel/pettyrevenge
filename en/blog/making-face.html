@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How one photo becomes a squishy 3D head — Petty Revenge</title>
+<meta name="description" content="Making of Petty Revenge, part 1. Wrapping a face onto a 3D head without the photo ever leaving your browser, plus one update that lasted 17 minutes.">
+<link rel="canonical" href="https://pettyrevenge.kr/en/blog/making-face.html">
+<meta property="og:title" content="How one photo becomes a squishy 3D head — Petty Revenge"><meta property="og:description" content="Making of Petty Revenge, part 1. Wrapping a face onto a 3D head without the photo ever leaving your browser, plus one update that lasted 17 minutes."><meta property="og:type" content="article">
+<style>
+:root{color-scheme:dark;--bg:#0c0908;--panel:#17110f;--panel2:#1f1714;--ink:#efe4d6;--soft:#a8968a;--line:#2e2420;--red:#d0242c;--red2:#ff4a52;--green:#3ccf7a;--gold:#ffd23a}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% -10%,rgba(160,20,28,.25),transparent 55%),var(--bg);color:var(--ink);font:16px/1.8 "Noto Sans KR",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+header.top{position:sticky;top:0;z-index:10;background:rgba(12,9,8,.85);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.top div{max-width:860px;margin:0 auto;padding:12px 20px;display:flex;flex-wrap:nowrap;gap:16px;align-items:center;overflow-x:auto;scrollbar-width:none}header.top div::-webkit-scrollbar{display:none}header.top a{white-space:nowrap}
+@media(max-width:480px){header.top div{gap:12px;padding:11px 16px}header.top a{font-size:13px}header.top .logo{font-size:17px}}
+header.top .logo{font-weight:900;color:var(--red2);text-decoration:none;font-size:19px;margin-right:auto;letter-spacing:-.02em}
+header.top a{color:var(--ink);text-decoration:none;font-size:14px;opacity:.85}header.top a:hover{opacity:1;color:var(--red2)}
+main{max-width:860px;margin:0 auto;padding:30px 20px 60px}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.25;margin:0 0 8px;letter-spacing:-.02em}
+h2{font-size:22px;margin:44px 0 12px;line-height:1.4;display:flex;align-items:center;gap:10px;letter-spacing:-.01em}
+h2 .n{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--red);color:#fff;font-size:17px;flex:none}
+h3{font-size:17px;margin:22px 0 4px}
+p{margin:0 0 12px}.soft{color:var(--soft);font-size:15px}a{color:var(--red2)}
+ul{padding-left:1.2em}li{margin:4px 0}b{color:#fff}
+.cta{display:inline-block;margin:20px 0 0;padding:14px 26px;border-radius:14px;background:var(--red);color:#fff!important;text-decoration:none;font-weight:800;box-shadow:0 10px 30px -10px rgba(208,36,44,.7)}
+.cta:hover{background:#e02b34}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:24px;align-items:center;margin-bottom:10px}
+.hero img{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;border-radius:20px;border:1px solid var(--line);box-shadow:0 20px 50px -20px #000}
+@media(max-width:700px){.hero{grid-template-columns:1fr}}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px 16px}
+.step .e{font-size:30px;line-height:1}.step b{display:block;margin:8px 0 2px;font-size:17px}.step span{color:var(--soft);font-size:14px;line-height:1.6}
+@media(max-width:600px){.steps{grid-template-columns:1fr}}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px 20px;margin:12px 0}
+.tip{background:linear-gradient(135deg,rgba(60,207,122,.10),rgba(60,207,122,.03));border:1px solid rgba(60,207,122,.3);border-radius:14px;padding:12px 16px;font-size:15px;margin:12px 0}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin:16px 0}
+.tool{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px;transition:transform .15s,border-color .15s}
+.tool:hover{transform:translateY(-2px);border-color:#4a3a33}
+.tool .th{display:flex;align-items:center;gap:10px;margin-bottom:6px}.tool .ic{font-size:26px;width:44px;height:44px;display:grid;place-items:center;border-radius:12px;background:var(--panel2)}
+.tool h3{margin:0;font-size:17px}.tool p{margin:0;font-size:14px;line-height:1.65;color:#d8cabd}
+.tag{display:inline-block;font-size:11px;font-weight:800;padding:2px 8px;border-radius:99px;margin-left:auto}
+.tag.free{background:rgba(60,207,122,.15);color:var(--green)}.tag.ad{background:rgba(208,36,44,.18);color:var(--red2)}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.toc a{padding:7px 13px;border-radius:99px;background:var(--panel);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:14px}
+.toc a:hover{border-color:var(--red)}
+.list a{display:block;padding:16px 18px;margin:10px 0;border-radius:16px;background:var(--panel);border:1px solid var(--line);text-decoration:none;color:var(--ink)}.list a b{display:block;font-size:17px;margin-bottom:2px}.list a span{color:var(--soft);font-size:14px}
+.list a:hover{border-color:var(--red)}
+h3+p{color:#d8cabd}
+footer{max-width:860px;margin:0 auto;padding:24px 20px 40px;border-top:1px solid var(--line);font-size:13px;color:var(--soft)}footer a{color:inherit}
+</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4380247693181950" crossorigin="anonymous"></script>
+
+<style id="fig-css">figure{margin:22px 0}figure img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line)}figcaption{font-size:13px;color:var(--soft);margin-top:6px}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "Petty Revenge", "url": "https://pettyrevenge.kr/about.html"}, "publisher": {"@type": "Organization", "name": "Petty Revenge"}, "image": "https://pettyrevenge.kr/og.png"}</script>
+<link rel="alternate" hreflang="ko" href="https://pettyrevenge.kr/blog/making-face.html">
+<link rel="alternate" hreflang="en" href="https://pettyrevenge.kr/en/blog/making-face.html">
+<link rel="alternate" hreflang="ja" href="https://pettyrevenge.kr/ja/blog/making-face.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://pettyrevenge.kr/zh/blog/making-face.html">
+<link rel="alternate" hreflang="x-default" href="https://pettyrevenge.kr/blog/making-face.html">
+<style id="i18n-css">.langsel{font:inherit;font-size:13px;color:var(--ink,#efe4d6);background:transparent;border:1px solid #4a3a33;border-radius:8px;padding:2px 4px;flex:none}.langsel option{color:#000}</style>
+</head>
+<body>
+<header class="top"><div><a class="logo" href="/?lang=en">Petty Revenge</a><select class="langsel" aria-label="Language" onchange="var v=this.value.split('|');try{localStorage.setItem('lang',v[0])}catch(e){}location.href=v[1]"><option value="ko|https://pettyrevenge.kr/blog/making-face.html">한국어</option><option value="en|https://pettyrevenge.kr/en/blog/making-face.html" selected>English</option><option value="ja|https://pettyrevenge.kr/ja/blog/making-face.html">日本語</option><option value="zh|https://pettyrevenge.kr/zh/blog/making-face.html">中文</option></select><a href="../guide.html">How to use</a><a href="../blog/">Stress Stories</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a></div></header>
+<main>
+<p><a href="./">← Stress Stories</a></p>
+<h1>How one photo becomes a squishy 3D head</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">By the maker of Petty Revenge</a> · <time datetime="2026-12-23">December 23, 2026</time></p>
+<p>Pick a photo in Petty Revenge and a few seconds later that face is sitting on a squishy 3D head. Here is what your browser does in those seconds, in order. The numbers come straight from the code running on this site.</p>
+<figure><img src="/img/head-before.jpg" alt="The default face, before any photo" width="960" height="640" loading="lazy"><figcaption>The default face, before any photo</figcaption></figure>
+<h2>One rule: the photo never leaves your device</h2>
+<p>This is a toy that handles other people's faces, so sending photos to a server was ruled out from the start. Instead, the face detection model is sent to you. Library and model together are about 2MB, downloaded once when you choose your first photo. That is why the first photo is slow and the second is quick.</p>
+<h2>Step 1: find 68 points</h2>
+<p>Large photos are shrunk to 1,600 pixels on the long side. Doing that in one jump looks rough, so it happens in several halvings. Then the face is located and 68 points are placed along the jaw, brows, eyes, nose and mouth. The line between the eyes gives the tilt of the head, and the distance between them gives the size.</p>
+<h2>Step 2: cut out the features, not the whole face</h2>
+<p>Paste the entire face and the jawline and background come along, so it looks like a mask. Only the middle part with brows, eyes, nose and mouth is kept, and its edge is feathered over 34 pixels.</p>
+<p>A seam still showed, because the light in the photo never matches the skin of the 3D head. The fix was a second, heavily blurred copy of the photo. Blur leaves only lighting and overall colour, so that difference gets pulled halfway toward the head's skin tone. Fine detail such as brows and creases stays put.</p>
+<h2>Step 3: give a flat photo a nose</h2>
+<p>The head is a sphere of roughly 23,000 points. With only a photo on it, the nose is flat. The 68 points are used to push out the nose tip, lips and chin and to press in the eye area slightly. Once light hits it from the side, it finally reads as a face.</p>
+<h2>Step 4: make a photo pout</h2>
+<p>Expressions are made by stretching the photo, not redrawing it. Extra points for the eyelids, mouth and outer frame are added, and the face is split into triangles. Raise the inner brow points and it looks worried; lower the mouth corners and it pouts. Redrawing every triangle each time is heavy on phones, so only those that moved more than 0.3 pixels are drawn.</p>
+<figure><img src="/img/head-after.jpg" alt="After nine hits with the squeaky hammer: drooping brows and tears" width="960" height="640" loading="lazy"><figcaption>After nine hits with the squeaky hammer: drooping brows and tears</figcaption></figure>
+<p>The face moves through four stages as the hits add up. It never looks injured, only sorrier and sillier.</p>
+<h2>The update I took back</h2>
+<p>At 4:29 pm on December 6, the default face went live in a realistic style with wrinkles, flushed cheeks and cold sweat. At 4:46 pm it was the round cartoon again. That version lasted 17 minutes.</p>
+<p>The wrinkles and blush stayed on photo faces; only the cartoon face was rolled back. So today a photo reacts in fine detail and the default face stays simple. The same change was worth keeping on one face and not on the other.</p>
+<h2>Still unsolved</h2>
+<ul>
+<li>Profiles and heads bowed low are often missed. When that happens, the middle of the photo is used and you line it up with sliders.</li>
+<li>Glasses are treated as part of the face, so the frames bend when the eyes close.</li>
+<li>Older phones may freeze briefly while running the 3D head and face detection together.</li>
+</ul>
+<div class="tip">Best results: one person, facing the camera, in good light, with the face large in the frame. For group photos, crop to a single face first.</div>
+<p>The sounds have their own story in <a href="making-sound.html">part 2</a>.</p>
+<h2>Sources</h2>
+<ul class="soft"><li><a href="https://github.com/justadudewhohacks/face-api.js" rel="noopener">face-api.js — TinyFaceDetector / 68-point landmarks</a></li><li><a href="https://threejs.org/" rel="noopener">three.js</a></li></ul>
+<h2>Read next</h2>
+<div class="list"><a href="making-sound.html"><b>Making a "boink" without a single recording</b><span>Making of Petty Revenge, part 2. How 40-plus sound effects are built in code, and how the silent iPhone problem was tracked down.</span></a><a href="stress-games.html"><b>Does hitting things calm you down? A hitting-game maker checks</b><span>Across 154 studies, hitting a bag did not reduce anger. So what is a hitting game good for? The unflattering results are included.</span></a><a href="why-popping-feels-good.html"><b>Why is popping bubble wrap so satisfying? Two studies that disagree</b><span>A 1992 study found popping bubble wrap calming. A 1994 study found the opposite. Plus: the bug that buried our pimples inside the cheek.</span></a></div>
+<a class="cta" href="/?lang=en">Try Petty Revenge</a>
+</main>
+<footer><a href="../about.html">About</a> · <a href="../terms.html">Terms of Service</a> · <a href="../privacy.html">Privacy Policy</a> · <a href="mailto:minkyung10271@gmail.com">Contact minkyung10271@gmail.com</a><br>© 2026 Petty Revenge. Stress relief with no blood.</footer>
+</body>
+</html>

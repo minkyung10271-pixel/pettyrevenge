@@ -1,81 +1,126 @@
 @@en
-TITLE: How Not to Reply When You're Angry: The 10-Minute Rule — Petty Revenge
-DESC: Messages sent in anger usually come back as regret. The 10-minute rule buys time for your feelings to settle.
-<p><a href="./">← Stress Stories</a></p><h1>How Not to Reply When You're Angry: The 10-Minute Rule</h1><p class="soft">Petty Revenge · December 2026</p>
-<p>"I have to say this right now." That certainty you feel when angry is usually wrong. Look again a few hours later and you'll find messages you didn't need to send and sentences you could have written more gently. So there's a very simple rule for when emotions surge: <b>send nothing for 10 minutes.</b></p>
-<h2>Why 10 minutes?</h2>
-<p>The strong physical reaction at the moment anger flares — your face getting hot, your heart racing, your hands tensing — usually doesn't last long. Unless you fan the flames by chewing it over again, it eases off within a few minutes. Ten minutes is long enough for that first wave to pass, and short enough that waiting during work doesn't feel like a burden.</p>
-<h2>What to do in those 10 minutes</h2>
-<h3>1 minute: Name it</h3>
-<p>Put a name to what you're feeling right now. More specific than "angry." Do you feel ignored, wronged, anxious? Just giving a feeling an accurate name creates a little distance between you and it.</p>
-<h3>3 minutes: Calm your body</h3>
-<p>Long exhales, a glass of cold water, getting up and walking. Your body has to calm down first for your thoughts to follow.</p>
-<h3>3 minutes: Write the version you won't send</h3>
-<p>Write everything you want to say. Swearing is fine — you're not sending it. A notes app, paper or the Death Notebook all work.</p>
-<h3>3 minutes: Think about what you really want</h3>
-<p>Think about what you really want to get out of this conversation. An apology? A changed schedule? For this not to happen again? Once the outcome you want is clear, the message you send becomes short and solid.</p>
-<h2>The message you write after 10 minutes</h2>
-<p>A message written after 10 minutes usually looks like this:</p>
+TITLE: How not to reply while angry: the 10-minute rule, with examples — Petty Revenge
+DESC: Messages sent in anger are hard to take back. How to spend ten minutes, before-and-after replies, and ready-made lines that buy you time.
+<p><a href="./">← Stress Stories</a></p>
+<h1>How not to reply while angry: the 10-minute rule, with examples</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">By the maker of Petty Revenge</a> · <time datetime="2026-12-23">December 23, 2026</time> (updated)</p>
+<p>"I have to say this right now." When you are angry, that certainty is often wrong. So keep one rule: send nothing for ten minutes. Ten is not a number science handed down. I picked it because you can wait that long even at work, and the first surge usually eases by then.</p>
+<h2>First, lines that buy time</h2>
+<p>When you are angry these will not come to you. Pick one and save it as a phone shortcut.</p>
 <ul>
-<li>One line of fact: "Today's meeting materials were changed without being shared."</li>
-<li>One line of impact: "So the content of my part of the presentation no longer matched."</li>
-<li>One line of request: "Next time, could you let me know once before making changes?"</li>
+<li>To your boss: "Got it. I'll put my thoughts together and reply by 3."</li>
+<li>To a colleague: "In a meeting now, I'll look at it right after."</li>
+<li>To a partner or family: "If I answer now it'll come out harsh. Let's talk tonight."</li>
+<li>Face to face: "Give me a second to think before I answer."</li>
 </ul>
-<p>When blame and assumptions ("You did that on purpose, didn't you?") drop out and only facts and requests remain, it's hard for the other person to get defensive.</p>
-<h2>If you're still angry</h2>
-<p>Even after sending a good message, you may not feel relieved. Responding like an adult doesn't mean your feelings are sorted out too. That's when you need somewhere safe to shake off what's left — exercise, karaoke, or swinging the squeaky hammer in Petty Revenge. Respond calmly; deal with the feelings separately. Separating those two is the real purpose of the 10-minute rule.</p>
+<p>Each one says when you will come back. Vanish without a word and the other person may feel ignored.</p>
+<h2>How to spend the ten minutes</h2>
+<p>The first three are for your body. Breathe out long and move somewhere else. Lowering arousal is what a large review found to reduce anger.</p>
+<p>The next four are for the reply you will not send. Write it in a notes app, never in the chat box, where a slip of the thumb sends it.</p>
+<p>The last three are for stepping back. In one experiment, people recalled something that had angered them. Emotions boiled up less when they watched it from a distance and asked why, compared with reliving it through their own eyes. Swapping names helps: "If Alex got this message, what would I tell Alex?"</p>
+<h2>Before and after</h2>
+<p>Example: your slides were changed without a word and then presented.</p>
+<ul>
+<li>Sent at once: "Why did you mess with my slides? Unbelievable."</li>
+<li>Ten minutes later: "The numbers in my part were changed in today's deck. I got a question and couldn't answer it. Please tell me before editing next time."</li>
+</ul>
+<p>The second one is not weaker. It says what happened, what it caused and what you want, which leaves less room to dodge. The order is fact, effect, request.</p>
+<h2>Three questions before you send</h2>
+<ul>
+<li>Would I be fine with someone else seeing a screenshot of this?</li>
+<li>Is there guesswork in it? "You did it on purpose" is a guess.</li>
+<li>Is what I want written in one sentence?</li>
+</ul>
+<div class="tip">If any answer bothers you, take another ten minutes. More things can wait until morning than you would think.</div>
+<h2>When not to wait</h2>
+<p>Safety issues and deadlines need an answer now. Send only the facts first and raise your feelings separately. If you are being threatened or harassed, this is not the time to polish a polite reply. Keep records and ask for help.</p>
+<h2>Sources</h2>
+<ul class="soft"><li><a href="https://pubmed.ncbi.nlm.nih.gov/16137257/" rel="noopener">Kross, Ayduk &amp; Mischel (2005), Psychological Science 16(9)</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/38518585/" rel="noopener">Kjærvik &amp; Bushman (2024), Clinical Psychology Review 109</a></li></ul>
+<p class="soft">This is general information and does not replace medical care or counselling.</p>
+<h2>Read next</h2>
+<div class="list"><a href="quick-relief.html"><b>Stress relief in under 5 minutes: pick by the time you have</b><span>Short stress relief sorted by 1, 3 or 5 minutes: the sighing exercise from a Stanford study, seated stretches, and a treat list to make in advance.</span></a><a href="anger-journal.html"><b>How to keep an anger journal: turn "ugh" into four lines</b><span>Naming a feeling changes how the brain responds, and writing helps a little on average. A four-line template you can copy, with an example.</span></a><a href="work-off.html"><b>Home, but your head is still at work: five minutes twice a day</b><span>Why unfinished tasks follow you home, what studies say about end-of-day notes and bedtime to-do lists, and an evening routine to copy.</span></a></div>
 <a class="cta" href="../">Try Petty Revenge</a>
 @@ja
-TITLE: 怒った時にすぐ返信しない方法：10分ルール — ささやかな仕返し
-DESC: 怒った状態で送ったメッセージは、たいてい後悔になって返ってきます。感情が落ち着く時間をかせぐ10分ルール。
-<p><a href="./">← ストレスのはなし</a></p><h1>怒った時にすぐ返信しない方法：10分ルール</h1><p class="soft">ささやかな仕返し · 2026年12月</p>
-<p>「これは絶対に今言わなきゃ」。怒った時に感じるこの確信は、たいてい間違っています。数時間後に見直すと、わざわざ送らなくてもよかったメッセージや、もう少しやわらかく書けたはずの文が残っていますよね。だから感情が大きく揺れた時に使う、とてもシンプルなルールがあります。<b>10分間は何も送らない。</b></p>
-<h2>なぜ10分なのか</h2>
-<p>怒りがこみ上げる瞬間の強い体の反応、つまり顔が熱くなり、心臓が速く打ち、手に力が入る状態は、たいてい長くは続きません。そのことをまたかみしめて火に油を注がなければ、数分でひと段落します。10分は、その最初の波が過ぎるのに十分で、仕事中に待つのも負担にならない時間です。</p>
-<h2>10分間にすること</h2>
-<h3>1分：名前をつける</h3>
-<p>今感じている気持ちに名前をつけてみましょう。「腹が立った」より具体的に。無視された気分なのか、悔しいのか、不安なのか。感情に正確な名前をつけるだけで、感情と自分の間に少し距離ができます。</p>
-<h3>3分：体を落ち着かせる</h3>
-<p>長く吐く呼吸、冷たい水を1杯、席を立って歩く。体が先に落ち着いてこそ、考えもついてきます。</p>
-<h3>3分：送らないバージョンを書く</h3>
-<p>言いたいことを全部書きましょう。悪口が混ざっても大丈夫。これは送らないので。メモ帳でも、紙でも、あの世の手帳でもかまいません。</p>
-<h3>3分：本当に望んでいることを考える</h3>
-<p>この会話で自分が本当に得たいものは何か考えてみましょう。相手が謝ること？予定が変わること？今後同じことが起きないこと？望む結果がはっきりすると、送るメッセージが短く、しっかりしたものになります。</p>
-<h2>10分後に書くメッセージ</h2>
-<p>10分後に書くメッセージは、たいていこんな形になります。</p>
+TITLE: 怒ったときにすぐ返信しない方法：10分ルールと例文 — ささやかな仕返し
+DESC: 怒ったまま送ったメッセージは取り消しにくいもの。10分の過ごし方、返信のビフォー・アフター、時間をかせぐ例文をまとめました。
+<p><a href="./">← ストレスのはなし</a></p>
+<h1>怒ったときにすぐ返信しない方法：10分ルールと例文</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">文・「ささやかな仕返し」の作者</a> · <time datetime="2026-12-23">2026年12月23日</time> 更新</p>
+<p>「これは今言わなきゃ」。怒ったときのこの確信は、よく外れます。だからルールをひとつだけ。10分間は何も送らない。10分は科学が決めた数字ではありません。仕事中でも待てて、最初の興奮が少し収まる長さとして選びました。</p>
+<h2>まず、時間をかせぐ文</h2>
+<p>怒っているときは、こんな言葉も浮かびません。ひとつ選んで、スマホの単語登録に入れておきましょう。</p>
 <ul>
-<li>事実を1行：「今日の会議資料が共有なしに変更されていました。」</li>
-<li>影響を1行：「そのため、わたしの担当部分の発表内容が合わなくなりました。」</li>
-<li>お願いを1行：「次回は修正前に一度だけ教えていただけますか？」</li>
+<li>上司に：「確認しました。整理して3時までにお返事します」</li>
+<li>同僚に：「今会議中なので、終わったら見ますね」</li>
+<li>恋人や家族に：「今返すとキツい言い方になりそう。夜に話そう」</li>
+<li>対面なら：「少し考えてから話します」</li>
 </ul>
-<p>非難や推測（「わざとですよね？」）が抜けて事実とお願いだけが残ると、相手も身構えにくくなります。</p>
-<h2>それでも怒りがおさまらなければ</h2>
-<p>うまくメッセージを送れても、スッキリしないことはあります。大人の対応をしたからといって、気持ちまで整理されるわけではありませんから。そんな時は、残った感情を安全に吹き飛ばす場所が必要です。運動でも、カラオケでも、「ささやかな仕返し」でピコピコハンマーを振り回すことでも。対応は落ち着いて、感情は別に解消する。この2つを切り離すことが、10分ルールの本当の目的です。</p>
-<a class="cta" href="../">ささやかな仕返しをやってみる</a>
+<p>共通点は、いつ返事するかを伝えていることです。黙って消えると、相手は無視されたと感じるかもしれません。</p>
+<h2>10分の使い方</h2>
+<p>最初の3分は体を落ち着かせます。長く息を吐き、場所を変えます。怒りを減らすには興奮を下げるほうが効果的だという分析があります。</p>
+<p>次の4分は、送らない返信を書きます。チャットの入力欄ではなくメモ帳に。入力欄だと、うっかり送ってしまいます。</p>
+<p>最後の3分は一歩離れて見ます。ある実験で腹の立った出来事を思い出してもらったところ、自分の目でもう一度体験するより、他人事のように離れて理由を考えたほうが、感情が沸き立ちにくいという結果でした。「友だちがこのメッセージを受け取ったら、何と言ってあげる？」と置き換えると簡単です。</p>
+<h2>送る前と後</h2>
+<p>例：自分の作った資料が、断りなく変えられて発表された。</p>
+<ul>
+<li>すぐ送った返信：「なんで勝手に変えたんですか？ありえないです」</li>
+<li>10分後の返信：「今日の資料で、私の担当部分の数字が変わっていました。質問されて答えられませんでした。次は修正前に教えてください」</li>
+</ul>
+<p>後のほうが弱いわけではありません。何が起き、何に困り、どうしてほしいかが入っているので、相手は言い逃れしにくくなります。順番は、事実・影響・お願いです。</p>
+<h2>送る前の3つの質問</h2>
+<ul>
+<li>誰かにスクリーンショットを見られても平気か？</li>
+<li>推測が混ざっていないか？「わざとですよね」は推測です。</li>
+<li>してほしいことが一文で書いてあるか？</li>
+</ul>
+<div class="tip">ひとつでも引っかかったら、もう10分。翌朝まで延ばしていいことは、思ったより多いものです。</div>
+<h2>待ってはいけないとき</h2>
+<p>安全や締め切りに関わることは、すぐ返事が必要です。まず事実だけを送り、気持ちの話は別にしましょう。脅しや嫌がらせを受けているなら、丁寧な返信を考えている場合ではありません。記録を残し、助けを求めてください。</p>
+<h2>参考資料</h2>
+<ul class="soft"><li><a href="https://pubmed.ncbi.nlm.nih.gov/16137257/" rel="noopener">Kross, Ayduk &amp; Mischel (2005), Psychological Science 16(9)</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/38518585/" rel="noopener">Kjærvik &amp; Bushman (2024), Clinical Psychology Review 109</a></li></ul>
+<p class="soft">この記事は一般的な情報で、診療や相談の代わりにはなりません。</p>
+<h2>続けて読む</h2>
+<div class="list"><a href="quick-relief.html"><b>5分以内のストレス解消法：1分・3分・5分で選ぶ</b><span>残り時間で選ぶ短いストレス解消法。スタンフォードの研究で使われた「ため息呼吸」、座ったままのストレッチ、先に作るごほうびリスト。</span></a><a href="anger-journal.html"><b>怒り日記の書き方：「ムカつく」を4行に変える</b><span>感情に名前をつけると脳の反応が変わるという研究と、書くことの現実的な効果。そのまま使える4行の型と例つき。</span></a><a href="work-off.html"><b>帰宅しても頭はまだ会社：退勤前の5分、寝る前の5分</b><span>終わらない仕事はなぜ夜までついてくるのか。退勤前のメモと寝る前のやることリストの研究、そのまま使える夜の手順。</span></a></div>
+<a class="cta" href="../">「ささやかな仕返し」で遊ぶ</a>
 @@zh
-TITLE: 生气时不立刻回消息的方法：10分钟法则 — 小小报复
-DESC: 生气时发出的消息大多会变成后悔。为情绪平复争取时间的10分钟法则。
-<p><a href="./">← 压力小故事</a></p><h1>生气时不立刻回消息的方法：10分钟法则</h1><p class="soft">小小报复 · 2026年12月</p>
-<p>"这个必须现在说。"生气时产生的这种笃定，大多是错的。几个小时后再看，总会留下一些其实不必发的消息、本可以写得更温和的句子。所以，在情绪激动时，有一条非常简单的规则：<b>10分钟内什么都不发。</b></p>
-<h2>为什么是10分钟</h2>
-<p>怒火上涌那一刻强烈的身体反应——脸发烫、心跳加速、手上用力——通常不会持续太久。只要不反复咀嚼、火上浇油，几分钟内就会缓下来。10分钟足够让第一波浪潮过去，在工作中等待也不会有太大负担。</p>
-<h2>这10分钟里做什么</h2>
-<h3>1分钟：给情绪取名字</h3>
-<p>给现在的感受取个名字。比"生气"更具体一点。是感觉被无视、委屈，还是不安？光是给情绪一个准确的名字，你和它之间就会拉开一点距离。</p>
-<h3>3分钟：让身体平静下来</h3>
-<p>长长地呼气、喝一杯冷水、起身走走。身体先平静下来，思绪才会跟上。</p>
-<h3>3分钟：写一个不发出去的版本</h3>
-<p>把想说的话全写下来。夹带脏话也没关系，反正不会发出去。备忘录、纸、阴间笔记本都可以。</p>
-<h3>3分钟：想想自己真正想要什么</h3>
-<p>想一想在这次对话里，你真正想得到的是什么。对方道歉？日程改变？以后不再发生同样的事？想要的结果清楚了，要发的消息就会简短而有力。</p>
-<h2>10分钟后写的消息</h2>
-<p>10分钟后写的消息，通常是这个样子：</p>
+TITLE: 生气时怎样忍住不马上回复：10分钟规则与例句 — 小小报复
+DESC: 生气时发出的消息很难收回。这里有10分钟的用法、发送前后的对比，以及可以直接用的缓兵之计。
+<p><a href="./">← 压力小故事</a></p>
+<h1>生气时怎样忍住不马上回复：10分钟规则与例句</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">文 · 小小报复的作者</a> · <time datetime="2026-12-23">2026年12月23日</time> 更新</p>
+<p>"这话必须现在说。"生气时的这种确信，常常是错的。所以只定一条规则：10分钟内什么都不发。10分钟不是科学规定的数字，之所以选它，是因为上班时也等得起，而且最初那股劲通常会缓下来一些。</p>
+<h2>先准备好争取时间的话</h2>
+<p>真生气时，这些话根本想不起来。挑一句，存进手机的快捷短语里。</p>
 <ul>
-<li>一行事实："今天的会议资料在没有共享的情况下被改了。"</li>
-<li>一行影响："所以我负责部分的汇报内容对不上了。"</li>
-<li>一行请求："下次修改前能先跟我说一声吗？"</li>
+<li>对上司："收到，我整理一下，3点前回复您。"</li>
+<li>对同事："现在在开会，结束后看。"</li>
+<li>对恋人或家人："现在回的话语气会很冲，晚上再聊。"</li>
+<li>面对面时："让我想一下再说。"</li>
 </ul>
-<p>去掉指责和揣测（"您是故意的吧？"），只留下事实和请求，对方也很难摆出防御姿态。</p>
-<h2>如果还是消不了气</h2>
-<p>就算消息发得很好，心里也可能还是不痛快。成熟地应对了，不代表情绪也整理好了。这时需要一个能安全释放剩余情绪的地方——运动、KTV，或者在"小小报复"里挥舞玩具锤都行。应对要冷静，情绪另外消化。把这两件事分开，才是10分钟法则真正的目的。</p>
-<a class="cta" href="../">试试小小报复</a>
+<p>共同点是都说了什么时候再回复。一声不吭地消失，对方可能会觉得被无视。</p>
+<h2>10分钟怎么用</h2>
+<p>前3分钟让身体平静下来。长长地呼气，换个地方。有大型分析指出，降低兴奋才是减少愤怒的有效方向。</p>
+<p>接下来4分钟，写一条不会发出去的回复。写在备忘录里，不要写在聊天输入框里，手一滑就发出去了。</p>
+<p>最后3分钟，退一步看。在一项实验中，让人回想生气的事，比起用自己的眼睛重新经历一遍，像看别人的事那样拉开距离去想原因，情绪没那么容易沸腾。换个名字问会更容易："如果是朋友收到这条消息，我会怎么劝他？"</p>
+<h2>发送前和发送后</h2>
+<p>举例：自己做的资料被悄悄改掉，还拿去做了汇报。</p>
+<ul>
+<li>马上发的："你凭什么乱改我的资料？太离谱了。"</li>
+<li>10分钟后发的："今天的资料里，我那部分的数字被改了。有人提问，我答不上来。下次修改前请告诉我一声。"</li>
+</ul>
+<p>后一条并不软弱。发生了什么、造成了什么问题、希望怎样，都写清楚了，对方反而不容易推脱。顺序是：事实、影响、请求。</p>
+<h2>发送前的三个问题</h2>
+<ul>
+<li>被别人截图看到也没关系吗？</li>
+<li>有没有掺进猜测？"你是故意的吧"就是猜测。</li>
+<li>我想要的，有没有用一句话写清楚？</li>
+</ul>
+<div class="tip">只要有一条过不去，就再等10分钟。能拖到明天早上的事，比想象中多。</div>
+<h2>不能等的情况</h2>
+<p>涉及安全或截止时间的事要马上回。先只发必要的事实，情绪另外再谈。如果正受到威胁或骚扰，就不是斟酌礼貌措辞的时候了，请保留记录并寻求帮助。</p>
+<h2>参考资料</h2>
+<ul class="soft"><li><a href="https://pubmed.ncbi.nlm.nih.gov/16137257/" rel="noopener">Kross, Ayduk &amp; Mischel (2005), Psychological Science 16(9)</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/38518585/" rel="noopener">Kjærvik &amp; Bushman (2024), Clinical Psychology Review 109</a></li></ul>
+<p class="soft">本文为一般信息，不能代替诊疗或心理咨询。</p>
+<h2>接着读</h2>
+<div class="list"><a href="quick-relief.html"><b>5分钟内的解压方法：按1分钟、3分钟、5分钟来选</b><span>按剩余时间挑选的短时解压法：斯坦福研究用过的叹气呼吸、坐着就能做的拉伸，以及提前准备的奖励清单。</span></a><a href="anger-journal.html"><b>愤怒日记怎么写：把"烦死了"变成四行字</b><span>给情绪命名会改变大脑反应，而书写的效果其实不大。附上可以直接照抄的四行模板和例子。</span></a><a href="work-off.html"><b>人下班了，脑子还在公司：下班前5分钟，睡觉前5分钟</b><span>没做完的事为什么会跟到晚上？关于下班前备忘和睡前待办清单的研究，以及可以照做的晚间流程。</span></a></div>
+<a class="cta" href="../">去玩小小报复</a>

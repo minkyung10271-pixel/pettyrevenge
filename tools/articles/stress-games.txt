@@ -1,0 +1,107 @@
+CAT: science
+SRC: Kjærvik & Bushman (2024), Clinical Psychology Review 109 | https://pubmed.ncbi.nlm.nih.gov/38518585/
+SRC: Ohio State News — Breathe, don't vent (2024) | https://news.osu.edu/breathe-dont-vent-turning-down-the-heat-is-key-to-managing-anger/
+@@ko
+TITLE: 때리면 화가 풀릴까? 때리는 게임 만든 사람이 찾아본 연구
+DESC: 연구 154편을 모아 보니 샌드백 때리기는 화를 줄이지 못했습니다. 그럼 때리는 게임은 뭘까요. 불리한 결과까지 그대로 적었습니다.
+뿅망치로 얼굴을 두드리는 사이트를 운영하면서 이런 글을 쓰는 게 좀 우습지만, 피해 갈 수 없는 질문입니다. 정말 때리면 화가 풀릴까요? 찾아본 결과는 이 사이트에 유리하지 않았습니다.
+## 연구 결과: 때리기는 화를 줄이지 못했다
+2024년에 나온 한 분석은 연구 154편, 참가자 1만 189명의 결과를 모았습니다. 활동을 두 가지로 나눴습니다. 심호흡이나 명상처럼 몸의 흥분을 낮추는 활동, 그리고 샌드백 치기나 달리기처럼 흥분을 높이는 활동입니다.
+흥분을 낮추는 쪽은 화와 공격성을 뚜렷하게 줄였습니다. 높이는 쪽은 전체적으로 효과가 없었고, 달리기는 오히려 화를 키우는 경향까지 있었습니다. "속 시원하게 터뜨려야 풀린다"는 말은 근거를 찾기 어려웠던 겁니다.
+## 그럼 왜 시원하다고 느낄까
+때리는 동안 기분이 나아지는 것과 화가 줄어드는 것은 다른 일입니다. 심장이 뛰고 힘을 쓰는 상태는 화가 난 몸과 비슷합니다. 그 상태로 미운 사람을 계속 떠올리면, 풀고 있는 게 아니라 연습하고 있는 셈이 될 수 있습니다.
+## 눈에 띈 예외: 놀이
+같은 분석에서 공놀이나 체육 수업처럼 놀이가 섞인 활동은 흥분을 낮추는 쪽으로 나타났습니다. 연구진은 즐거움이 섞이면 결과가 달라질 수 있다고 봤습니다.
+다만 이걸 "그러니 때리는 게임은 괜찮다"로 읽으면 안 됩니다. 웹 게임을 실험한 연구가 아니고, 소심한 응징의 효과를 잰 연구도 없습니다. 말할 수 있는 건 여기까지입니다. 세게 때리는 것보다 웃는 쪽에 기대를 거는 게 맞아 보입니다.
+## 그래서 이렇게 만들었다
+- 피와 상처, 진짜 무기를 뺐습니다. 맞으면 혹이 나고 코털이 뽑힙니다.
+- 세게 오래 때린다고 점수를 주지 않습니다. 순위표도 없습니다.
+- 간지럼, 방귀 쿠션처럼 때리지 않는 도구를 섞었습니다.
+- 사진이 든 결과를 SNS로 보내는 버튼은 만들지 않았습니다. 당사자에게 닿는 순간 놀이가 아니라 괴롭힘이 됩니다.
+## 화난 날 쓰는 순서
+연구 결과에 맞추면 순서는 이렇게 됩니다.
+- 먼저 숨. 코로 들이쉬고 입으로 길게 내쉬기를 1분만 합니다.
+- 그다음 놀이. 3분 정도, 웃음이 나오는 도구로 합니다.
+- 웃음이 안 나오면 멈추기. 이를 악물고 두드리고 있다면 오늘은 이 놀이가 맞지 않는 날입니다.
+- 마지막으로 한 줄. 무엇 때문에 화가 났는지 적고 창을 닫습니다.
+> 스스로 확인하는 법: 끄고 나서 그 사람 생각이 줄었나요, 늘었나요? 늘었다면 다음엔 게임 대신 숨 고르기부터 하세요.
+## 이럴 땐 게임으로 안 됩니다
+매일 같은 사람 때문에 화가 나거나, 실제로 누군가를 해치고 싶은 마음이 든다면 놀이로 다룰 일이 아닙니다. 그 상황에서 벗어날 방법을 찾고, 믿을 만한 사람이나 상담 기관에 이야기하세요. 당장 위험하다면 경찰이나 응급 기관에 연락해야 합니다.
+@@en
+TITLE: Does hitting things calm you down? A hitting-game maker checks
+DESC: Across 154 studies, hitting a bag did not reduce anger. So what is a hitting game good for? The unflattering results are included.
+It is a little absurd to run a site where you bop faces with a squeaky hammer and then write this, but the question is hard to dodge. Does hitting things really let anger out? The answer did not flatter this site.
+## The finding: hitting did not reduce anger
+An analysis published in 2024 pooled 154 studies with 10,189 participants. It split activities into two groups: those that lower bodily arousal, such as deep breathing and meditation, and those that raise it, such as hitting a bag or jogging.
+The calming group clearly reduced anger and aggression. The arousing group had no effect overall, and jogging even tended to make anger worse. "Let it all out" turned out to be hard to back up.
+## Then why does it feel good?
+Feeling better while you hit is not the same as being less angry. A pounding heart and tense muscles look a lot like anger. Keep picturing the person you resent in that state and you may be rehearsing the anger, not releasing it.
+## One interesting exception: play
+In the same analysis, activities with play in them, such as ball sports and PE classes, went the calming way. The researchers suggested that adding fun may change the outcome.
+That does not mean hitting games are proven fine. Nobody tested a web toy there, and no study has measured Petty Revenge. The most I can say is that laughing looks like a better bet than hitting harder.
+## What that changed here
+- No blood, wounds or real weapons. A hit gives you a bump or a plucked nose hair.
+- No points for hitting harder or longer, and no leaderboard.
+- Tools that do not hit at all, like tickling and the whoopee cushion.
+- No button for posting a result with a photo to social media. Once it reaches the person, it is bullying and not play.
+## An order for angry days
+Going by the research, this order makes sense.
+- Breathe first. In through the nose, long and slow out through the mouth, for one minute.
+- Then play. About three minutes, with whichever tool makes you laugh.
+- Stop if you are not laughing. If your jaw is clenched, this is the wrong day for it.
+- Finish with one line. Write what made you angry, then close the tab.
+> Check yourself: after you closed it, did you think about that person less or more? If more, skip the game next time and start with breathing.
+## When a game is not the answer
+If the same person makes you angry every day, or you feel you might really hurt someone, this is not something to play away. Look for a way out of the situation and talk to someone you trust or a counsellor. If there is immediate danger, contact the police or emergency services.
+@@ja
+TITLE: 叩けば怒りは消える？叩くゲームの作者が研究を調べてみた
+DESC: 154本の研究をまとめると、サンドバッグ叩きは怒りを減らしていませんでした。では叩くゲームは何なのか。不利な結果もそのまま書きます。
+ピコピコハンマーで顔を叩くサイトを運営しながらこんな記事を書くのもおかしな話ですが、避けて通れない疑問です。叩けば本当に怒りは消えるのでしょうか。調べた結果は、このサイトに有利ではありませんでした。
+## 結果：叩いても怒りは減らなかった
+2024年に発表された分析は、154本の研究、参加者10,189人の結果をまとめたものです。活動を、深呼吸や瞑想のように体の興奮を下げるものと、サンドバッグ叩きやジョギングのように上げるものに分けました。
+下げる活動は、怒りと攻撃性をはっきり減らしました。上げる活動は全体として効果がなく、ジョギングはむしろ怒りを強める傾向さえありました。「思いきり吐き出せばスッキリする」という話は、裏づけが見つかりにくかったのです。
+## ではなぜスッキリするのか
+叩いている間に気分がよくなることと、怒りが減ることは別です。心臓が速く打ち、力が入った状態は、怒っている体とよく似ています。そのまま憎い相手を思い浮かべ続けると、発散ではなく練習になりかねません。
+## 目を引いた例外：遊び
+同じ分析で、球技や体育の授業のように遊びの混じった活動は、興奮を下げる側に出ました。研究者たちは、楽しさが加わると結果が変わる可能性があると見ています。
+ただし「だから叩くゲームは大丈夫」とは読めません。Webゲームを試した研究ではなく、「ささやかな仕返し」の効果を測った研究もありません。言えるのは、強く叩くより笑うほうに期待したほうがよさそうだ、というところまでです。
+## だからこう作った
+- 血や傷、本物の武器を外しました。叩くとたんこぶができ、鼻毛が抜けます。
+- 強く長く叩いても点数は出ません。ランキングもありません。
+- くすぐりやブーブークッションなど、叩かない道具を混ぜました。
+- 写真入りの結果をSNSに送るボタンは作りませんでした。本人に届いた瞬間、遊びではなくいじめになるからです。
+## 怒った日の順番
+研究に合わせると、順番はこうなります。
+- まず呼吸。鼻から吸って口から長く吐くのを1分だけ。
+- 次に遊び。笑える道具で3分ほど。
+- 笑えなければやめる。歯を食いしばって叩いているなら、今日は向いていない日です。
+- 最後に一行。何に怒ったのかを書いて、画面を閉じます。
+> 確かめ方：閉じたあと、その人のことを考える時間は減りましたか、増えましたか？増えたなら、次はゲームより呼吸から始めてください。
+## ゲームでは足りないとき
+毎日同じ人に腹が立つ、本当に誰かを傷つけてしまいそうだと感じるなら、遊びで扱うことではありません。その状況から離れる方法を探し、信頼できる人や相談機関に話してください。差し迫った危険があるときは、警察や救急に連絡してください。
+@@zh
+TITLE: 打一顿就能消气吗？做打人游戏的人去查了研究
+DESC: 汇总154项研究后发现，打沙袋并不能减少怒气。那打人的小游戏算什么？对本站不利的结果也照实写出来。
+一边运营用玩具锤敲脸的网站，一边写这种文章，有点好笑，但这个问题躲不开：打一顿真的能消气吗？查到的结果，对本站并不有利。
+## 结论：打，并没有让怒气减少
+2024年发表的一项分析汇总了154项研究、10189名参与者。它把活动分成两类：深呼吸、冥想等降低身体兴奋的活动，以及打沙袋、慢跑等提高兴奋的活动。
+降低兴奋的一类明显减少了愤怒和攻击性。提高兴奋的一类总体没有效果，慢跑甚至有让怒气变大的倾向。"发泄出来就好了"这句话，很难找到依据。
+## 那为什么会觉得痛快？
+打的时候心情变好，和怒气真的减少，是两回事。心跳加快、浑身用力，跟生气时的身体很像。在这种状态下一直想着讨厌的人，可能不是在释放，而是在练习生气。
+## 值得注意的例外：玩
+在同一项分析里，球类运动、体育课这类带有玩耍成分的活动，反而偏向降低兴奋。研究者认为，加入乐趣可能会改变结果。
+但这不能理解成"所以打人游戏没问题"。那项分析没有测试网页小游戏，也没有研究测量过"小小报复"的效果。能说的只有：与其打得更狠，不如指望笑出来。
+## 所以做成了这样
+- 去掉了血、伤口和真正的武器。挨打只会鼓包、被拔鼻毛。
+- 打得更狠更久也没有分数，更没有排行榜。
+- 加入了挠痒痒、放屁坐垫这类不打人的道具。
+- 没有做把带照片的结果发到社交媒体的按钮。一旦传到本人那里，就不是玩笑而是霸凌了。
+## 生气那天的使用顺序
+按照研究结果，顺序应该是这样。
+- 先呼吸。鼻子吸气，嘴巴慢慢长长地呼气，做一分钟。
+- 再玩。挑一个能让你笑的道具，玩三分钟左右。
+- 笑不出来就停。如果是咬着牙在敲，今天就不适合玩这个。
+- 最后写一行。写下为什么生气，然后关掉页面。
+> 自我检查：关掉之后，你想那个人的时间变少了还是变多了？变多了的话，下次先别玩，从呼吸开始。
+## 游戏解决不了的时候
+如果每天都因为同一个人生气，或者觉得自己真的可能伤害别人，就不该靠玩来处理。请想办法离开那个处境，找信得过的人或咨询机构聊聊。有紧急危险时，请联系警察或急救部门。

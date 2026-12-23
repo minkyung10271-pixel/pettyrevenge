@@ -1,0 +1,111 @@
+CAT: making
+SRC: face-api.js — TinyFaceDetector / 68-point landmarks | https://github.com/justadudewhohacks/face-api.js
+SRC: three.js | https://threejs.org/
+@@ko
+TITLE: 사진 한 장이 말랑한 3D 머리가 되기까지
+DESC: 소심한 응징 제작기 1편. 얼굴 사진을 서버로 보내지 않고 브라우저 안에서 3D 머리에 입히는 과정과, 17분 만에 되돌린 실패담.
+소심한 응징에서 사진을 고르면 몇 초 뒤 그 얼굴이 말랑한 3D 머리 위에 올라가 있습니다. 그 몇 초 동안 브라우저 안에서 벌어지는 일을 순서대로 적었습니다. 숫자는 지금 사이트에서 돌아가는 코드에서 그대로 가져왔습니다.
+!img /img/head-before.jpg | 사진을 넣기 전의 기본 얼굴
+## 조건 하나: 사진은 기기 밖으로 나가지 않는다
+남의 얼굴을 다루는 놀이라서, 사진을 서버로 보내는 구조는 처음부터 뺐습니다. 대신 얼굴 인식 모델을 사용자의 브라우저로 내려보냅니다. 라이브러리와 모델을 합쳐 약 2MB이고, 첫 사진을 고를 때 한 번만 받습니다. 첫 사진만 느리고 두 번째부터 빠른 이유가 이것입니다.
+## 1단계: 얼굴에서 점 68개 찾기
+큰 사진은 긴 변을 1,600픽셀로 줄입니다. 한 번에 줄이면 거칠어져서, 절반씩 여러 번 나눠 줄입니다. 그다음 얼굴 위치를 찾고, 턱선·눈썹·눈·코·입을 따라 점 68개를 찍습니다. 두 눈의 중심을 이은 선으로 고개가 기운 각도를 재고, 눈 사이 거리로 크기를 맞춥니다.
+## 2단계: 얼굴 전체가 아니라 이목구비만 오리기
+얼굴을 통째로 붙이면 턱선과 배경이 따라와서 가면을 쓴 것처럼 보입니다. 그래서 눈썹·눈·코·입이 있는 가운데 부분만 오리고 가장자리를 34픽셀 폭으로 흐리게 녹였습니다.
+그래도 경계가 보였습니다. 사진 속 조명과 3D 머리의 피부색이 다르기 때문입니다. 해결책은 사진을 아주 흐리게 만든 복사본을 하나 더 두는 것이었습니다. 흐린 복사본에는 조명과 전체 색만 남으니, 그 차이를 머리 피부색 쪽으로 절반만 끌어당깁니다. 주름이나 눈썹 같은 세부는 그대로 두고 색만 맞춰집니다.
+## 3단계: 평평한 사진에 코 세우기
+머리는 점 약 2만 3천 개로 된 공입니다. 거기에 사진만 입히면 코가 납작합니다. 그래서 68개 점의 위치를 이용해 코끝과 입술, 턱은 조금 밀어 올리고 눈 주변은 살짝 눌렀습니다. 옆에서 빛을 받으면 그제야 얼굴처럼 보입니다.
+## 4단계: 사진이 울상을 짓게 하기
+표정은 사진을 새로 그리는 게 아니라 잡아당겨서 만듭니다. 68개 점에 눈꺼풀, 입 주변, 바깥 테두리 점을 더해 얼굴을 삼각형 조각으로 나눕니다. 눈썹 안쪽 점을 올리면 걱정하는 얼굴, 입꼬리 점을 내리면 울상이 됩니다. 모든 조각을 매번 다시 그리면 휴대폰이 버거워하므로, 0.3픽셀 넘게 움직인 조각만 그립니다.
+!img /img/head-after.jpg | 뿅망치 아홉 대 뒤. 눈썹이 처지고 눈물이 맺힌다
+표정은 맞은 정도에 따라 네 단계로 바뀝니다. 많이 때려도 다치는 묘사는 없고, 더 불쌍하고 우스워질 뿐입니다.
+## 되돌린 것: 사실적인 만화 얼굴
+12월 6일 오후 4시 29분, 사진이 없을 때 나오는 기본 얼굴을 사실적으로 바꿔 올렸습니다. 주름, 홍조, 식은땀까지 그렸습니다. 그리고 4시 46분에 원래의 동그란 얼굴로 되돌렸습니다. 17분짜리 업데이트였던 셈입니다.
+사진 얼굴에 넣은 주름과 홍조는 그대로 남겼습니다. 되돌린 건 만화 얼굴뿐입니다. 그래서 지금은 사진을 넣으면 섬세하게, 안 넣으면 단순하게 반응합니다. 같은 변경이라도 어느 얼굴에 넣느냐에 따라 남길지 말지가 갈렸습니다.
+## 아직 못 푼 것
+- 옆얼굴과 고개를 푹 숙인 사진은 잘 못 찾습니다. 못 찾으면 사진 가운데를 그대로 붙이고 슬라이더로 맞추게 했습니다.
+- 안경은 얼굴의 일부로 붙어서, 눈을 감을 때 안경테도 함께 휩니다.
+- 오래된 휴대폰은 3D 머리와 얼굴 인식을 함께 돌릴 때 잠깐 멈출 수 있습니다.
+> 잘 나오는 사진은 정면, 밝은 곳, 얼굴이 크게 나온 한 명 사진입니다. 단체 사진이라면 얼굴만 잘라서 넣어 보세요.
+소리를 만든 이야기는 [2편](making-sound.html)에 있습니다.
+@@en
+TITLE: How one photo becomes a squishy 3D head
+DESC: Making of Petty Revenge, part 1. Wrapping a face onto a 3D head without the photo ever leaving your browser, plus one update that lasted 17 minutes.
+Pick a photo in Petty Revenge and a few seconds later that face is sitting on a squishy 3D head. Here is what your browser does in those seconds, in order. The numbers come straight from the code running on this site.
+!img /img/head-before.jpg | The default face, before any photo
+## One rule: the photo never leaves your device
+This is a toy that handles other people's faces, so sending photos to a server was ruled out from the start. Instead, the face detection model is sent to you. Library and model together are about 2MB, downloaded once when you choose your first photo. That is why the first photo is slow and the second is quick.
+## Step 1: find 68 points
+Large photos are shrunk to 1,600 pixels on the long side. Doing that in one jump looks rough, so it happens in several halvings. Then the face is located and 68 points are placed along the jaw, brows, eyes, nose and mouth. The line between the eyes gives the tilt of the head, and the distance between them gives the size.
+## Step 2: cut out the features, not the whole face
+Paste the entire face and the jawline and background come along, so it looks like a mask. Only the middle part with brows, eyes, nose and mouth is kept, and its edge is feathered over 34 pixels.
+A seam still showed, because the light in the photo never matches the skin of the 3D head. The fix was a second, heavily blurred copy of the photo. Blur leaves only lighting and overall colour, so that difference gets pulled halfway toward the head's skin tone. Fine detail such as brows and creases stays put.
+## Step 3: give a flat photo a nose
+The head is a sphere of roughly 23,000 points. With only a photo on it, the nose is flat. The 68 points are used to push out the nose tip, lips and chin and to press in the eye area slightly. Once light hits it from the side, it finally reads as a face.
+## Step 4: make a photo pout
+Expressions are made by stretching the photo, not redrawing it. Extra points for the eyelids, mouth and outer frame are added, and the face is split into triangles. Raise the inner brow points and it looks worried; lower the mouth corners and it pouts. Redrawing every triangle each time is heavy on phones, so only those that moved more than 0.3 pixels are drawn.
+!img /img/head-after.jpg | After nine hits with the squeaky hammer: drooping brows and tears
+The face moves through four stages as the hits add up. It never looks injured, only sorrier and sillier.
+## The update I took back
+At 4:29 pm on December 6, the default face went live in a realistic style with wrinkles, flushed cheeks and cold sweat. At 4:46 pm it was the round cartoon again. That version lasted 17 minutes.
+The wrinkles and blush stayed on photo faces; only the cartoon face was rolled back. So today a photo reacts in fine detail and the default face stays simple. The same change was worth keeping on one face and not on the other.
+## Still unsolved
+- Profiles and heads bowed low are often missed. When that happens, the middle of the photo is used and you line it up with sliders.
+- Glasses are treated as part of the face, so the frames bend when the eyes close.
+- Older phones may freeze briefly while running the 3D head and face detection together.
+> Best results: one person, facing the camera, in good light, with the face large in the frame. For group photos, crop to a single face first.
+The sounds have their own story in [part 2](making-sound.html).
+@@ja
+TITLE: 写真1枚がぷにぷにの3D頭になるまで
+DESC: 「ささやかな仕返し」制作記その1。写真を端末の外に出さずに3Dの頭へかぶせる仕組みと、17分で元に戻した失敗の話。
+写真を選ぶと、数秒後にはその顔がぷにぷにの3D頭に乗っています。その数秒間にブラウザの中で起きていることを、順番に書きました。数字はいまこのサイトで動いているコードからそのまま取っています。
+!img /img/head-before.jpg | 写真を入れる前の基本の顔
+## 条件はひとつ：写真を端末の外に出さない
+他人の顔を扱う遊びなので、写真をサーバーに送る作りは最初から外しました。代わりに、顔認識モデルのほうを利用者のブラウザへ届けます。ライブラリとモデルを合わせて約2MB、最初の写真を選んだときに一度だけ読み込みます。1枚目だけ遅く、2枚目から速いのはこのためです。
+## ステップ1：68個の点を見つける
+大きな写真は長辺を1,600ピクセルに縮めます。一気に縮めると粗くなるので、半分ずつ何回かに分けます。次に顔の位置を探し、あご・眉・目・鼻・口に沿って68個の点を打ちます。両目を結ぶ線で傾きを、目と目の距離で大きさを合わせます。
+## ステップ2：顔全体ではなく目鼻口だけを切り抜く
+顔を丸ごと貼ると、輪郭や背景までついてきてお面のようになります。そこで眉・目・鼻・口のある中央だけを残し、縁を34ピクセルの幅でぼかしました。
+それでも境目は見えました。写真の照明と3D頭の肌色が違うからです。解決策は、強くぼかした写真のコピーをもう1枚使うことでした。ぼかすと照明と全体の色だけが残るので、その差を頭の肌色のほうへ半分だけ寄せます。眉やしわなどの細部はそのままです。
+## ステップ3：平らな写真に鼻を立てる
+頭は約2万3千個の点でできた球です。写真を貼っただけでは鼻がぺたんこなので、68個の点をもとに鼻先・唇・あごを少し押し出し、目のまわりを少しへこませました。横から光が当たると、ようやく顔らしく見えます。
+## ステップ4：写真にべそをかかせる
+表情は描き直すのではなく、写真を引っぱって作ります。まぶた・口のまわり・外枠の点を足して、顔を三角形に分けます。眉の内側を上げると困り顔、口角を下げるとべそかき顔です。毎回すべてを描くとスマホには重いので、0.3ピクセルより大きく動いた三角形だけを描きます。
+!img /img/head-after.jpg | ピコピコハンマー9発後。眉が下がり、涙がたまる
+表情は叩かれた量に応じて4段階で変わります。けがの描写はなく、どんどん情けなく、おかしくなるだけです。
+## 元に戻したもの：リアルな基本の顔
+12月6日の午後4時29分、写真がないときの基本の顔を、しわ・赤み・冷や汗まで描いたリアルなものに替えて公開しました。そして4時46分、元の丸い顔に戻しました。17分だけのアップデートです。
+写真の顔に入れたしわや赤みは残しました。戻したのはマンガの顔だけです。だから今は、写真を入れると細かく、入れなければ単純に反応します。同じ変更でも、どちらの顔に入れるかで残すかどうかが分かれました。
+## まだ解けていないこと
+- 横顔や深くうつむいた写真は見つけにくいです。その場合は写真の中央を貼り、スライダーで合わせます。
+- メガネは顔の一部として貼られるので、目を閉じるとフレームも曲がります。
+- 古いスマホでは、3D頭と顔認識を同時に動かすとき一瞬止まることがあります。
+> きれいに仕上がるのは、正面・明るい場所・顔が大きく写った一人の写真です。集合写真は顔だけ切り抜いてから使ってください。
+音作りの話は[その2](making-sound.html)にあります。
+@@zh
+TITLE: 一张照片是怎么变成软软的3D头的
+DESC: "小小报复"制作记第一篇：照片不离开浏览器，也能贴到3D头上；还有一次只活了17分钟的更新。
+在"小小报复"里选一张照片，几秒后那张脸就出现在软软的3D头上了。这几秒里浏览器做了什么，下面按顺序写出来。文中的数字都直接取自本站正在运行的代码。
+!img /img/head-before.jpg | 放照片之前的默认脸
+## 唯一的条件：照片不离开你的设备
+这个小玩具处理的是别人的脸，所以一开始就排除了把照片传到服务器的做法，改为把人脸识别模型送到用户的浏览器里。程序库加模型约2MB，只在选第一张照片时下载一次。所以第一张慢，第二张起就快了。
+## 第一步：找出68个点
+大照片会先把长边缩到1600像素。一次缩到位会很粗糙，所以每次缩一半，分几次完成。然后定位人脸，沿着下巴、眉毛、眼睛、鼻子和嘴标出68个点。两眼连线用来判断头歪了多少，两眼距离用来确定大小。
+## 第二步：只剪五官，不剪整张脸
+整张脸贴上去，脸型轮廓和背景也会跟过来，看着像戴了面具。所以只保留眉眼鼻口所在的中间部分，边缘用34像素的宽度虚化。
+但接缝还是看得出来，因为照片里的光线和3D头的肤色不一样。解决办法是再准备一份模糊得很厉害的副本。模糊之后只剩下光线和整体颜色，把这部分差异往头部肤色拉近一半，眉毛、细纹等细节保持不变。
+## 第三步：给平面照片立起鼻子
+这颗头是由大约2.3万个点组成的球。只贴照片的话鼻子是扁的，所以利用那68个点，把鼻尖、嘴唇、下巴稍微往外推，眼睛周围稍微往里压。侧面打上光，才终于像一张脸。
+## 第四步：让照片露出哭相
+表情不是重新画的，而是把照片拉伸出来的。再加上眼皮、嘴周和外框的点，把脸分成许多三角形。抬高眉头就是担心，压低嘴角就是委屈。每次全部重画手机吃不消，所以只画移动超过0.3像素的三角形。
+!img /img/head-after.jpg | 挨了九下玩具锤之后：眉毛耷拉，眼泪汪汪
+表情会随着挨打的程度分四个阶段变化。没有受伤的画面，只会越来越可怜、越来越好笑。
+## 撤回的更新：写实版默认脸
+12月6日下午4点29分，默认脸换成了写实风格，连皱纹、红晕、冷汗都画了。4点46分，又改回了原来的圆脸。这次更新只活了17分钟。
+加在照片脸上的皱纹和红晕保留了下来，撤回的只有卡通脸。所以现在放了照片，反应就细腻；不放照片，就保持简单。同样的改动，放在哪张脸上，决定了它去还是留。
+## 还没解决的问题
+- 侧脸和低头的照片常常识别不出来。这时会直接用照片中间部分，再用滑块对齐。
+- 眼镜会被当成脸的一部分，闭眼时镜框也跟着弯。
+- 旧手机同时运行3D头和人脸识别时，可能会卡一下。
+> 效果最好的照片：单人、正脸、光线充足、脸够大。合影请先裁出一张脸再用。
+声音的制作过程在[第二篇](making-sound.html)。

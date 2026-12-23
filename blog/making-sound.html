@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>녹음 파일 하나 없이 &quot;뿅&quot; 소리 만들기 — 소심한 응징</title>
+<meta name="description" content="소심한 응징 제작기 2편. 효과음 40여 개를 녹음 없이 코드로 만든 방법과, 아이폰에서 소리가 안 나던 문제를 잡은 과정.">
+<link rel="canonical" href="https://pettyrevenge.kr/blog/making-sound.html">
+<meta property="og:title" content="녹음 파일 하나 없이 &quot;뿅&quot; 소리 만들기 — 소심한 응징"><meta property="og:description" content="소심한 응징 제작기 2편. 효과음 40여 개를 녹음 없이 코드로 만든 방법과, 아이폰에서 소리가 안 나던 문제를 잡은 과정."><meta property="og:type" content="article">
+<style>
+:root{color-scheme:dark;--bg:#0c0908;--panel:#17110f;--panel2:#1f1714;--ink:#efe4d6;--soft:#a8968a;--line:#2e2420;--red:#d0242c;--red2:#ff4a52;--green:#3ccf7a;--gold:#ffd23a}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% -10%,rgba(160,20,28,.25),transparent 55%),var(--bg);color:var(--ink);font:16px/1.8 "Noto Sans KR",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+header.top{position:sticky;top:0;z-index:10;background:rgba(12,9,8,.85);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.top div{max-width:860px;margin:0 auto;padding:12px 20px;display:flex;flex-wrap:nowrap;gap:16px;align-items:center;overflow-x:auto;scrollbar-width:none}header.top div::-webkit-scrollbar{display:none}header.top a{white-space:nowrap}
+@media(max-width:480px){header.top div{gap:12px;padding:11px 16px}header.top a{font-size:13px}header.top .logo{font-size:17px}}
+header.top .logo{font-weight:900;color:var(--red2);text-decoration:none;font-size:19px;margin-right:auto;letter-spacing:-.02em}
+header.top a{color:var(--ink);text-decoration:none;font-size:14px;opacity:.85}header.top a:hover{opacity:1;color:var(--red2)}
+main{max-width:860px;margin:0 auto;padding:30px 20px 60px}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.25;margin:0 0 8px;letter-spacing:-.02em}
+h2{font-size:22px;margin:44px 0 12px;line-height:1.4;display:flex;align-items:center;gap:10px;letter-spacing:-.01em}
+h2 .n{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--red);color:#fff;font-size:17px;flex:none}
+h3{font-size:17px;margin:22px 0 4px}
+p{margin:0 0 12px}.soft{color:var(--soft);font-size:15px}a{color:var(--red2)}
+ul{padding-left:1.2em}li{margin:4px 0}b{color:#fff}
+.cta{display:inline-block;margin:20px 0 0;padding:14px 26px;border-radius:14px;background:var(--red);color:#fff!important;text-decoration:none;font-weight:800;box-shadow:0 10px 30px -10px rgba(208,36,44,.7)}
+.cta:hover{background:#e02b34}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:24px;align-items:center;margin-bottom:10px}
+.hero img{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;border-radius:20px;border:1px solid var(--line);box-shadow:0 20px 50px -20px #000}
+@media(max-width:700px){.hero{grid-template-columns:1fr}}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px 16px}
+.step .e{font-size:30px;line-height:1}.step b{display:block;margin:8px 0 2px;font-size:17px}.step span{color:var(--soft);font-size:14px;line-height:1.6}
+@media(max-width:600px){.steps{grid-template-columns:1fr}}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px 20px;margin:12px 0}
+.tip{background:linear-gradient(135deg,rgba(60,207,122,.10),rgba(60,207,122,.03));border:1px solid rgba(60,207,122,.3);border-radius:14px;padding:12px 16px;font-size:15px;margin:12px 0}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin:16px 0}
+.tool{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px;transition:transform .15s,border-color .15s}
+.tool:hover{transform:translateY(-2px);border-color:#4a3a33}
+.tool .th{display:flex;align-items:center;gap:10px;margin-bottom:6px}.tool .ic{font-size:26px;width:44px;height:44px;display:grid;place-items:center;border-radius:12px;background:var(--panel2)}
+.tool h3{margin:0;font-size:17px}.tool p{margin:0;font-size:14px;line-height:1.65;color:#d8cabd}
+.tag{display:inline-block;font-size:11px;font-weight:800;padding:2px 8px;border-radius:99px;margin-left:auto}
+.tag.free{background:rgba(60,207,122,.15);color:var(--green)}.tag.ad{background:rgba(208,36,44,.18);color:var(--red2)}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.toc a{padding:7px 13px;border-radius:99px;background:var(--panel);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:14px}
+.toc a:hover{border-color:var(--red)}
+.list a{display:block;padding:16px 18px;margin:10px 0;border-radius:16px;background:var(--panel);border:1px solid var(--line);text-decoration:none;color:var(--ink)}.list a b{display:block;font-size:17px;margin-bottom:2px}.list a span{color:var(--soft);font-size:14px}
+.list a:hover{border-color:var(--red)}
+h3+p{color:#d8cabd}
+footer{max-width:860px;margin:0 auto;padding:24px 20px 40px;border-top:1px solid var(--line);font-size:13px;color:var(--soft)}footer a{color:inherit}
+</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4380247693181950" crossorigin="anonymous"></script>
+
+<style id="fig-css">figure{margin:22px 0}figure img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line)}figcaption{font-size:13px;color:var(--soft);margin-top:6px}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "Petty Revenge", "url": "https://pettyrevenge.kr/about.html"}, "publisher": {"@type": "Organization", "name": "Petty Revenge"}, "image": "https://pettyrevenge.kr/og.png"}</script>
+<link rel="alternate" hreflang="ko" href="https://pettyrevenge.kr/blog/making-sound.html">
+<link rel="alternate" hreflang="en" href="https://pettyrevenge.kr/en/blog/making-sound.html">
+<link rel="alternate" hreflang="ja" href="https://pettyrevenge.kr/ja/blog/making-sound.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://pettyrevenge.kr/zh/blog/making-sound.html">
+<link rel="alternate" hreflang="x-default" href="https://pettyrevenge.kr/blog/making-sound.html">
+<style id="i18n-css">.langsel{font:inherit;font-size:13px;color:var(--ink,#efe4d6);background:transparent;border:1px solid #4a3a33;border-radius:8px;padding:2px 4px;flex:none}.langsel option{color:#000}</style>
+</head>
+<body>
+<header class="top"><div><a class="logo" href=".././">소심한 응징</a><select class="langsel" aria-label="Language" onchange="var v=this.value.split('|');try{localStorage.setItem('lang',v[0])}catch(e){}location.href=v[1]"><option value="ko|https://pettyrevenge.kr/blog/making-sound.html" selected>한국어</option><option value="en|https://pettyrevenge.kr/en/blog/making-sound.html">English</option><option value="ja|https://pettyrevenge.kr/ja/blog/making-sound.html">日本語</option><option value="zh|https://pettyrevenge.kr/zh/blog/making-sound.html">中文</option></select><a href="../guide.html">사용법·도구</a><a href="../blog/">스트레스 이야기</a><a href="../faq.html">FAQ</a><a href="../about.html">소개</a></div></header>
+<main>
+<p><a href="./">← 스트레스 이야기</a></p>
+<h1>녹음 파일 하나 없이 "뿅" 소리 만들기</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">글 · 소심한 응징 만든 사람</a> · <time datetime="2026-12-23">2026년 12월 23일</time></p>
+<p>소심한 응징에는 효과음 녹음 파일이 하나도 없습니다. 뿅망치도, 슬리퍼도, 재채기도 누르는 순간 브라우저가 계산해서 냅니다. 40개가 넘는 소리를 이렇게 만든 이유와 방법, 그리고 아이폰에서 막혔던 이야기입니다.</p>
+<figure><img src="/img/head-hammer.jpg" alt="뿅망치가 닿는 순간 네 겹의 소리가 함께 난다" width="960" height="640" loading="lazy"><figcaption>뿅망치가 닿는 순간 네 겹의 소리가 함께 난다</figcaption></figure>
+<h2>왜 녹음을 안 썼나</h2>
+<ul>
+<li>가볍습니다. 소리 파일을 내려받을 필요가 없습니다.</li>
+<li>매번 다릅니다. 같은 녹음을 열 번 연달아 틀면 금방 기계처럼 들립니다. 계산해서 내면 높낮이를 조금씩 흔들 수 있습니다.</li>
+<li>우습게 만들기 쉽습니다. 진짜 때리는 소리는 이 놀이에 너무 무겁습니다.</li>
+</ul>
+<h2>뿅망치 소리 뜯어보기</h2>
+<p>"뿅"은 짧은 소리 네 겹입니다.</p>
+<ul>
+<li>삑: 높이가 650에서 1,500헤르츠로 0.05초 만에 뛰어오릅니다. 고무가 눌리는 느낌은 여기서 나옵니다.</li>
+<li>떨림: 그 위에 1초에 38번 흔들리는 떨림을 얹습니다. 빼면 그냥 전자음이 됩니다.</li>
+<li>쿵: 190에서 70헤르츠로 떨어지는 낮은 소리입니다. 귀에 잘 안 들려도 없으면 때린 느낌이 사라집니다.</li>
+<li>칙: 아주 짧은 잡음입니다. 닿는 순간을 또렷하게 해 줍니다.</li>
+</ul>
+<p>전체 높이는 때릴 때마다 0.85배에서 1.2배 사이로 바뀝니다. 그래서 연달아 두드려도 똑같은 "뿅"은 거의 없습니다.</p>
+<h2>슬리퍼와 핀셋은 어떻게 다른가</h2>
+<p>슬리퍼의 "착"은 음이 아니라 잡음이 주인공입니다. 넓게 퍼진 잡음에서 가운데 높이만 남겨 0.075초 동안 터뜨립니다. 핀셋의 "뾱"은 반대로 잡음이 거의 없고, 1,100에서 160헤르츠로 뚝 떨어지는 음 하나가 핵심입니다. 올라가면 "뿅", 떨어지면 "뾱"에 가깝게 들립니다.</p>
+<p>딱밤은 손가락을 누르고 있는 동안 똑딱 소리가 점점 높고 빨라집니다. 화면을 안 봐도 힘이 모이는 걸 귀로 알 수 있습니다.</p>
+<h2>아이폰은 조용했다</h2>
+<p>12월 5일 저녁, 아이폰에서 때리는 소리가 안 난다는 걸 알고 7분 사이에 업데이트를 세 번 올렸습니다. 브라우저는 사용자가 화면을 누르기 전까지 소리를 막아 두고, 아이폰은 무음 스위치까지 웹 소리에 영향을 줍니다.</p>
+<ul>
+<li>화면을 누를 때마다 잠긴 소리를 다시 깨우게 했습니다.</li>
+<li>이 페이지의 소리는 알림음이 아니라 "재생" 종류라고 브라우저에 알려, 지원하는 버전에서는 무음 모드에서도 나게 했습니다.</li>
+<li>그래도 원인을 알 수 없을 때를 위해 진단 화면을 만들었습니다. 서로 다른 방식의 "삐" 버튼 두 개가 있어서, 어느 쪽이 막혔는지 바로 알 수 있습니다.</li>
+</ul>
+<p>진단 화면에는 소리 장치가 켜졌는지, 몇 번 재생을 시도했는지, 어떤 오류가 났는지도 글자로 나옵니다. 소리 문제는 눈에 안 보여서, 이렇게 보이게 만들어 두면 추측을 줄일 수 있습니다.</p>
+<h2>"으악"은 누구 목소리일까</h2>
+<p>맞을 때 나오는 "아야!", "미안해!"는 휴대폰에 들어 있는 읽어주기 음성입니다. 그래서 기기마다 목소리가 다릅니다. 도구 소리보다 작게 하고 조금 빠르고 높게 읽혀서, 아파하는 사람보다 만화 인물에 가깝게 들리도록 했습니다.</p>
+<div class="tip">소리가 안 난다면 왼쪽 위 소리 버튼을 먼저 보고, 화면을 한 번 두드린 다음 도구를 써 보세요.</div>
+<p>얼굴을 입히는 과정은 <a href="making-face.html">1편</a>에 있습니다.</p>
+<h2>참고한 자료</h2>
+<ul class="soft"><li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API" rel="noopener">MDN — Web Audio API</a></li><li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Vibration_API" rel="noopener">MDN — Vibration API</a></li></ul>
+<h2>이어서 읽기</h2>
+<div class="list"><a href="making-face.html"><b>사진 한 장이 말랑한 3D 머리가 되기까지</b><span>소심한 응징 제작기 1편. 얼굴 사진을 서버로 보내지 않고 브라우저 안에서 3D 머리에 입히는 과정과, 17분 만에 되돌린 실패담.</span></a><a href="stress-games.html"><b>때리면 화가 풀릴까? 때리는 게임 만든 사람이 찾아본 연구</b><span>연구 154편을 모아 보니 샌드백 때리기는 화를 줄이지 못했습니다. 그럼 때리는 게임은 뭘까요. 불리한 결과까지 그대로 적었습니다.</span></a><a href="why-popping-feels-good.html"><b>뽁뽁이는 왜 터뜨릴수록 기분이 좋을까: 서로 반대인 두 연구</b><span>뽁뽁이를 터뜨리면 차분해진다는 1992년 연구와, 오히려 불안이 높았다는 1994년 연구. 그리고 여드름이 볼살 속에 파묻혔던 버그 이야기.</span></a></div>
+<a class="cta" href="../">소심한 응징 해보기</a>
+</main>
+<footer><a href="../about.html">서비스 소개</a> · <a href="../terms.html">이용약관</a> · <a href="../privacy.html">개인정보처리방침</a> · <a href="mailto:minkyung10271@gmail.com">문의 minkyung10271@gmail.com</a><br>© 2026 소심한 응징. 피 안 나는 스트레스 해소.</footer>
+</body>
+</html>

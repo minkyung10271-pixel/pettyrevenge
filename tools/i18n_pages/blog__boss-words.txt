@@ -1,54 +1,129 @@
 @@en
-TITLE: When Your Boss's Remark Replays All Day — Petty Revenge
-DESC: If something said in a meeting keeps coming back after work, here's a way to sort out hurtful words in your mind.
-<p><a href="./">← Stress Stories</a></p><h1>When Your Boss's Remark Replays All Day</h1><p class="soft">Petty Revenge · December 2026</p>
-<p>"You still haven't finished this?" "Try thinking before you work." Some remarks are short, yet they replay in your head all day — sometimes for days. The scene pops up in the shower and before you fall asleep, and thoughts of what you should have said back keep chasing each other. Replaying the same scene is a very common reaction, but if it goes on for a long time, your body and mind wear out easily.</p>
-<h2>1. Separate what was said from your interpretation</h2>
-<p>First, write down the exact sentence you heard. Then, below it, write how you took it. For example, what you heard might be "Redo this," while your interpretation is "They think I'm incompetent." Separating the two, you may find that much of the hurt came from the interpretation. Of course, it may have truly been rude — and noticing that matters too.</p>
-<h2>2. Separate the feedback from the attitude</h2>
-<p>A boss's words usually mix two things: feedback about the work, and the attitude it was delivered with. The feedback part you can accept and fix; the attitude part may be their problem. Telling yourself, "I'll take the content on board and leave the tone with them," makes the same words feel much lighter.</p>
-<h2>3. Write your rebuttal just once</h2>
-<p>If you keep arguing back in your head, write it out properly on paper once instead. Once you've written everything you wanted to say, there's less reason to repeat it in your head. As you write, you may also find yourself separating what actually needs to be said from what was just venting.</p>
-<h2>4. Set a "thinking time" after work</h2>
-<p>If it keeps coming back, rather than forcing it away, schedule it. "I'll think about this for just 15 minutes at 9 PM." If it pops up before then, postpone it: "I'll think about it at 9." Forbidding a thought makes it come back more, but scheduling it reassures your mind a little.</p>
-<h2>5. If it keeps happening, keep a record</h2>
-<p>If it's not a one-time slip but similar remarks keep repeating, note the date, situation and what was said. It helps you sort out your feelings, and it gives you evidence when you later talk to a trusted coworker or someone in HR. If demeaning remarks keep happening, it's right to ask for help instead of enduring it alone.</p>
-<h2>In short</h2>
-<p>Chewing over hurtful words isn't because you're weak — it's because those words touched something important to you. Separate what was said from your interpretation, separate feedback from attitude, write your rebuttal only once, and schedule a time to think. Any feelings left over, it's fine to tap them away on screen, bonk by bonk.</p>
+TITLE: When one remark from your boss loops all day — Petty Revenge
+DESC: Brooding and sorting out are different things. An exercise in stepping back, a three-way split for hurtful remarks, and lines for asking the next day.
+<p><a href="./">← Stress Stories</a></p>
+<h1>When one remark from your boss loops all day</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">By the maker of Petty Revenge</a> · <time datetime="2026-12-23">December 23, 2026</time> (updated)</p>
+<p>"You still haven't finished this?" It took three seconds, and it replays on the way home and in the shower. The comeback you missed arrives every night. Forcing yourself to forget is hard. Changing how you replay it is easier.</p>
+<h2>Brooding is not sorting</h2>
+<p>Thinking about the same event sometimes makes you angrier and sometimes settles it. A 2005 experiment looked at the difference. People recalled something that angered them, either stepping back into the moment or watching from afar. When they asked why, those watching from afar boiled up less.</p>
+<p>So asking "why?" was not the problem. Asking it from the middle of the scene was.</p>
+<h2>Watch it on the ceiling camera</h2>
+<p>Picture the scene filmed by a camera on the office ceiling. You are in the picture, and so is your boss. Describe it using your own name.</p>
+<ul>
+<li>From inside: "He thinks I'm useless, and everyone heard."</li>
+<li>From the ceiling: "Jamie hands over the file. The manager looks at the clock while speaking. The manager presents in 30 minutes."</li>
+</ul>
+<p>This is not about excusing your boss. Just check whether you can see something you could not see from inside.</p>
+<h2>Split the remark in three</h2>
+<p>What was said: "Try thinking before you work."</p>
+<ul>
+<li>Use: there was a wrong number. Fix it.</li>
+<li>Ask: they never said what was missing. Find out.</li>
+<li>Bin: the verdict that you do not think. One number does not justify it.</li>
+</ul>
+<p>Any box may stay empty. The point is that the remark stops circling as one lump while you sort it.</p>
+<h2>Lines for the next day</h2>
+<p>Many remarks loop because they were vague. A short check can end it.</p>
+<ul>
+<li>"About yesterday, I took it to mean I should double-check the figures. Is that right?"</li>
+<li>"For the next version, what would you like to see first?"</li>
+</ul>
+<p>Save "Why did you say it like that?" for later. It tends to put people on the defensive.</p>
+<h2>Give it an appointment</h2>
+<p>If it keeps coming back, postpone it: "Ten minutes at nine." When nine comes, really sit down and fill in the three boxes. Sometimes there is little left to write.</p>
+<div class="tip">If you want to say it all, say it to the default face on screen. If you feel angrier after closing it, that was brooding.</div>
+<h2>When the situation is the problem</h2>
+<p>If the insults keep coming, tidying up your own feelings will not be enough. Write down dates and exact words and talk to a colleague you trust or HR. If the thought of work keeps you awake or makes you ill, please see a doctor or counsellor.</p>
+<h2>Sources</h2>
+<ul class="soft"><li><a href="https://pubmed.ncbi.nlm.nih.gov/16137257/" rel="noopener">Kross, Ayduk &amp; Mischel (2005), Psychological Science 16(9)</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2747112" rel="noopener">Kross &amp; Ayduk — self-distancing and rumination (review)</a></li></ul>
+<p class="soft">This is general information and does not replace medical care or counselling.</p>
+<h2>Read next</h2>
+<div class="list"><a href="office-stress.html"><b>Quiet stress relief at work, sorted by situation</b><span>In a meeting, right after a rude email, back at your desk, at lunch. What you can do in each moment without anyone noticing.</span></a><a href="after-fight.html"><b>When someone close lets you down: how to bring it up</b><span>Why "I see your side, and here's mine" starts fewer fights. A study on opening lines, plus examples for partners, friends and family.</span></a><a href="group-chat.html"><b>Less group chat stress: a 20-minute tidy-up in four piles</b><span>For when you can't mute everything. Sort your chats into four piles, plus short lines for leaving, declining and replying late.</span></a></div>
 <a class="cta" href="../">Try Petty Revenge</a>
 @@ja
-TITLE: 上司のひと言が一日中頭から離れない時 — ささやかな仕返し
-DESC: 会議で言われたひと言が退勤後もずっと浮かんでくるなら。傷ついた言葉を心の中で整理する手順を紹介します。
-<p><a href="./">← ストレスのはなし</a></p><h1>上司のひと言が一日中頭から離れない時</h1><p class="soft">ささやかな仕返し · 2026年12月</p>
-<p>「これまだできてないの？」「ちょっとは考えて仕事して」。短いひと言なのに、一日中、長ければ何日も頭の中で再生される言葉があります。シャワー中も寝る前もその場面が浮かび、あの時こう言い返せばよかったという考えが次々とつながっていきますよね。同じ場面をくり返し思い出すのはとてもよくある反応ですが、長く続くと心も体も疲れやすくなります。</p>
-<h2>1. 言われた言葉と自分の解釈を分ける</h2>
-<p>まず、実際に言われた文をそのまま書いてみましょう。そしてその下に、自分がその言葉をどう受け取ったかを書きます。たとえば言われたのは「これやり直して」なのに、自分の解釈は「わたしは無能だと思われているんだ」かもしれません。2つを分けてみると、傷のかなりの部分が解釈から来ていたと気づくこともあります。もちろん本当に失礼な言葉だったこともあり、それに気づくことも大切です。</p>
-<h2>2. フィードバックと態度を切り離す</h2>
-<p>上司の言葉には、たいてい2つのものが混ざっています。仕事へのフィードバックと、それを伝える態度。フィードバックの部分は受け止めて直せばよく、態度の部分はその人の問題かもしれません。「内容は参考にして、口調はその人のものとして置いておく」と整理すると、同じ言葉がずっと軽く感じられます。</p>
-<h2>3. 反論文は一度だけ書く</h2>
-<p>頭の中でずっと反論しているなら、いっそ紙に一度ちゃんと書いてみましょう。言いたかったことを最後まで全部書くと、同じ言葉を頭の中でくり返す理由が減ります。書いているうちに、実際に伝えるべき言葉と、ただの憂さ晴らしだった言葉が分かれてくることもあります。</p>
-<h2>4. 退勤後は「考える時間」を決めておく</h2>
-<p>そのことが何度も浮かぶなら、無理に消そうとするより時間を決めましょう。「夜9時に15分だけこのことを考える」。それより前に浮かんだら「9時に考えよう」と先延ばしにします。考えるのを禁止するともっと浮かびますが、時間を決めておくと頭が少し安心します。</p>
-<h2>5. くり返されるなら記録を残す</h2>
-<p>一度のミスではなく似たような言葉がくり返されるなら、日付と状況、言われた言葉を記録しておきましょう。気持ちの整理にも役立ちますし、あとで信頼できる同僚や人事担当者と話す時の根拠になります。人格をおとしめる言葉が続くなら、ひとりで耐えずに助けを求めるのが正解です。</p>
-<h2>まとめ</h2>
-<p>傷ついた言葉を何度もかみしめてしまうのは、あなたが弱いからではなく、その言葉があなたにとって大切な何かに触れたからです。言われた言葉と解釈を分け、フィードバックと態度を切り離し、反論文は一度だけ書き、考える時間を決めておきましょう。それでも残った気持ちは、画面の中でポコッ、ポコッと吹き飛ばしてもいいんです。</p>
-<a class="cta" href="../">ささやかな仕返しをやってみる</a>
+TITLE: 上司のひと言が一日中頭を回るとき — ささやかな仕返し
+DESC: くよくよ考えるのと整理するのは別のこと。一歩離れて見る練習、言葉を3つに分ける表、翌日に確認するための例文まで。
+<p><a href="./">← ストレスのはなし</a></p>
+<h1>上司のひと言が一日中頭を回るとき</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">文・「ささやかな仕返し」の作者</a> · <time datetime="2026-12-23">2026年12月23日</time> 更新</p>
+<p>「まだ終わってないの？」。3秒の言葉が、帰り道でもシャワー中でも再生されます。言えなかった返事が毎晩浮かぶことも。無理に忘れるより、再生のしかたを変えるほうが簡単です。</p>
+<h2>くよくよと整理は違う</h2>
+<p>同じことを思い出しても、もっと腹が立つときと、整理がつくときがあります。2005年の実験がその違いを調べました。腹が立った出来事を思い出すとき、片方はその瞬間に入り込み、もう片方は遠くから眺めました。理由を考えたとき、遠くから見たほうが感情は沸き立ちにくかったのです。</p>
+<p>「なぜ？」という問いが悪いのではなく、場面の真ん中に立って問うのが問題だったわけです。</p>
+<h2>天井のカメラで見直す</h2>
+<p>その場面を、オフィスの天井のカメラで見ていると想像します。画面には自分も上司もいます。そして自分を名前で呼びながら説明します。</p>
+<ul>
+<li>中から見ると：「無能だと思われた。みんなに聞かれた」</li>
+<li>天井から見ると：「美咲が資料を渡す。課長は時計を見ながら話す。課長は30分後に発表がある」</li>
+</ul>
+<p>上司を許そうという話ではありません。中からは見えなかったものが見えるか、確かめるだけです。</p>
+<h2>ひと言を3つに分ける</h2>
+<p>言われた言葉：「少しは考えて仕事して」</p>
+<ul>
+<li>使うもの：資料に間違った数字があった。直す。</li>
+<li>聞くもの：何が足りないのか言われていない。確認する。</li>
+<li>捨てるもの：考えていないという評価。数字ひとつで言えることではない。</li>
+</ul>
+<p>どの欄が空でもかまいません。分けている間、言葉がひとかたまりで回るのを止めるのが目的です。</p>
+<h2>翌日に確認する文</h2>
+<p>頭を回る言葉の多くは、意味があいまいです。短く確認すれば終わることもあります。</p>
+<ul>
+<li>「昨日のお話、数字の確認をもっと、という意味だと理解しましたが、合っていますか？」</li>
+<li>「次の資料では、どの点を先にご覧になりたいですか？」</li>
+</ul>
+<p>「昨日はなぜあんな言い方を？」は相手を身構えさせやすいので、取っておきましょう。</p>
+<h2>考える時間を決めておく</h2>
+<p>それでも浮かぶなら「9時に10分だけ」と予約して先送りします。時間が来たら本当に座って、3つの欄を書きます。いざ座ると、書くことがあまりない日もあります。</p>
+<div class="tip">思いきり言いたいなら、画面の中の基本の顔にどうぞ。ただ、閉じたあとにもっと腹が立つなら、それはくよくよのほうです。</div>
+<h2>言葉ではなく状況が問題のとき</h2>
+<p>一度の失言ではなく、似た侮辱が続くなら、自分の気持ちの整理だけでは足りません。日付と言われた言葉をそのまま書き、信頼できる同僚や人事に話してください。仕事を考えるだけで眠れない、体調が悪くなるという場合は、受診や相談をおすすめします。</p>
+<h2>参考資料</h2>
+<ul class="soft"><li><a href="https://pubmed.ncbi.nlm.nih.gov/16137257/" rel="noopener">Kross, Ayduk &amp; Mischel (2005), Psychological Science 16(9)</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2747112" rel="noopener">Kross &amp; Ayduk — self-distancing and rumination (review)</a></li></ul>
+<p class="soft">この記事は一般的な情報で、診療や相談の代わりにはなりません。</p>
+<h2>続けて読む</h2>
+<div class="list"><a href="office-stress.html"><b>会社でバレずにストレスを逃がす方法：場面別ガイド</b><span>会議中、腹の立つメールの直後、席に戻ったとき、昼休み。会社で怒りがわく場面ごとに、気づかれずにできることをまとめました。</span></a><a href="after-fight.html"><b>近い人に傷ついたとき：恋人・友だち・家族への切り出し方</b><span>「あなたの気持ちもわかる、でも私はこう」がなぜケンカになりにくいのか。最初の一文の研究と、相手別の例文。</span></a><a href="group-chat.html"><b>グループチャット疲れを減らす：4つに分ける20分の整理</b><span>通知を全部は切れない人へ。グループを4種類に分ける手順と、退出・断り・遅い返信に使える短い例文集。</span></a></div>
+<a class="cta" href="../">「ささやかな仕返し」で遊ぶ</a>
 @@zh
 TITLE: 上司的一句话在脑子里转了一整天 — 小小报复
-DESC: 如果开会时听到的一句话下班后还不停浮现，这里介绍在心里整理伤人话语的步骤。
-<p><a href="./">← 压力小故事</a></p><h1>上司的一句话在脑子里转了一整天</h1><p class="soft">小小报复 · 2026年12月</p>
-<p>"这个还没做完？""干活前先动动脑子。"明明只是短短一句话，却在脑子里回放一整天，甚至好几天。洗澡时、睡前，那个场面都会浮现，"当时应该这样怼回去"的念头一个接一个。反复回想同一个场面是很常见的反应，但持续太久，身心都会很容易疲惫。</p>
-<h2>1. 把听到的话和自己的解读分开</h2>
-<p>先把实际听到的那句话原原本本写下来。再在下面写下你是怎么理解这句话的。比如，听到的是"这个重做一下"，你的解读却可能是"他觉得我很无能"。把两者分开后，你也许会发现，伤害有很大一部分来自解读。当然，那句话也可能确实很无礼，察觉到这一点同样重要。</p>
-<h2>2. 把反馈和态度分开</h2>
-<p>上司的话里通常混着两样东西：对工作的反馈，以及说这话的态度。反馈的部分接受并改正就好，态度的部分可能是对方的问题。告诉自己"内容我参考，语气留给他自己"，同样的话听起来就会轻很多。</p>
-<h2>3. 反驳的话只写一次</h2>
-<p>如果脑子里一直在反驳，不如在纸上认真写一次。把想说的话全部写完，就没那么多理由在脑子里反复念叨了。写着写着，还会分清哪些是真正需要说出口的话，哪些只是在发泄。</p>
-<h2>4. 下班后定好"思考时间"</h2>
-<p>如果那件事总是冒出来，与其硬要忘掉，不如定个时间。"晚上9点，只想这件事15分钟。"在那之前冒出来，就推迟到"9点再想"。禁止去想反而会想得更多，定好时间，大脑会安心一些。</p>
-<h2>5. 如果反复发生，就留下记录</h2>
-<p>如果不是一次失误，而是类似的话反复出现，就把日期、情况和听到的话记下来。这有助于整理情绪，以后和信任的同事或人事负责人沟通时也有依据。如果贬低人格的话一直持续，别一个人硬扛，寻求帮助才是对的。</p>
-<h2>总结</h2>
-<p>反复咀嚼伤人的话，不是因为你软弱，而是因为那句话触碰到了对你很重要的东西。把听到的话和解读分开，把反馈和态度分开，反驳只写一次，定好思考的时间。剩下的情绪，在屏幕里咚、咚地敲掉也没关系。</p>
-<a class="cta" href="../">试试小小报复</a>
+DESC: 反复咀嚼和整理是两回事。这里有退一步看的练习、把话拆成三份的方法，以及第二天用来确认的句子。
+<p><a href="./">← 压力小故事</a></p>
+<h1>上司的一句话在脑子里转了一整天</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">文 · 小小报复的作者</a> · <time datetime="2026-12-23">2026年12月23日</time> 更新</p>
+<p>"这个还没做完？"三秒钟的一句话，下班路上、洗澡时都在重播，当时没说出口的反驳每晚都冒出来。与其逼自己忘记，不如换一种重播方式，反而更容易。</p>
+<h2>反复咀嚼不等于整理</h2>
+<p>想起同一件事，有时越想越气，有时却理清了。2005年的一项实验研究了其中的差别：让人回想生气的事，一组重新走进那个瞬间，另一组像旁观者一样从远处看。思考原因时，从远处看的人情绪没那么沸腾。</p>
+<p>所以问题不在于问"为什么"，而在于站在那个场景正中央去问。</p>
+<h2>用天花板上的摄像头重看一遍</h2>
+<p>想象那一幕是办公室天花板上的摄像头拍下来的。画面里有你，也有上司。然后用自己的名字来描述。</p>
+<ul>
+<li>从里面看："他觉得我没用，大家都听到了。"</li>
+<li>从天花板看："小雨递上资料，组长看着表说话。组长30分钟后要做汇报。"</li>
+</ul>
+<p>这不是要你体谅上司，只是看看能不能发现从里面看不到的东西。</p>
+<h2>把一句话拆成三份</h2>
+<p>听到的话："做事动动脑子。"</p>
+<ul>
+<li>有用的：资料里有个数字错了，改掉。</li>
+<li>要问的：没说清哪里不够，去确认。</li>
+<li>该扔的："没脑子"这个评价，一个数字撑不起这种话。</li>
+</ul>
+<p>哪一栏空着都没关系。目的是在拆分的过程中，让这句话不再整团地打转。</p>
+<h2>第二天用来确认的句子</h2>
+<p>很多在脑子里打转的话，其实是意思含糊。简短确认一下，有时就结束了。</p>
+<ul>
+<li>"昨天您说的，我理解为要再仔细核对数字，对吗？"</li>
+<li>"下一版资料，您希望先看到哪部分？"</li>
+</ul>
+<p>"您昨天为什么那样说？"容易让对方防备，先留着别用。</p>
+<h2>给它约个时间</h2>
+<p>还是会想起来的话，就约到"9点，只想10分钟"。到点了真的坐下来，把三栏写完。有时一坐下，反而没什么可写的。</p>
+<div class="tip">想痛快说一通，就对着屏幕上的默认脸说。但如果关掉之后更气了，那就是在反复咀嚼。</div>
+<h2>问题不在话，而在处境</h2>
+<p>如果不是一次失言，而是类似的羞辱不断发生，光整理自己的心情是不够的。把日期和原话记下来，找信得过的同事或人事谈谈。如果一想到上班就睡不着、身体不舒服，建议去看医生或做咨询。</p>
+<h2>参考资料</h2>
+<ul class="soft"><li><a href="https://pubmed.ncbi.nlm.nih.gov/16137257/" rel="noopener">Kross, Ayduk &amp; Mischel (2005), Psychological Science 16(9)</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2747112" rel="noopener">Kross &amp; Ayduk — self-distancing and rumination (review)</a></li></ul>
+<p class="soft">本文为一般信息，不能代替诊疗或心理咨询。</p>
+<h2>接着读</h2>
+<div class="list"><a href="office-stress.html"><b>在公司悄悄解压：按场景分类的应对表</b><span>开会时、刚收到气人的邮件、回到工位、午休时间。把在公司生气的各种时刻，和不被发现的应对方法逐一整理。</span></a><a href="after-fight.html"><b>被亲近的人伤到时：对恋人、朋友、家人怎么开口</b><span>为什么"我懂你的感受，但我是这样想的"不容易吵起来？关于第一句话的研究，以及对不同对象可以直接用的例句。</span></a><a href="group-chat.html"><b>减轻群聊压力：分成四类的20分钟整理法</b><span>没法把通知全关掉的人看这里：把群分成四类的步骤，以及退群、婉拒、晚回复时可以用的短句。</span></a></div>
+<a class="cta" href="../">去玩小小报复</a>

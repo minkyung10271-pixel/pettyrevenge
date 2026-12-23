@@ -1,81 +1,129 @@
 @@en
-TITLE: 10 Ways to Relieve Stress in 5 Minutes — Petty Revenge
-DESC: Quick stress-relief tricks you can try right now, even with no time or money.
-<p><a href="./">← Stress Stories</a></p><h1>10 Ways to Relieve Stress in 5 Minutes</h1><p class="soft">Petty Revenge · December 2026</p>
-<p>It can feel like relieving stress requires a trip or a whole day off, but in reality even a 10-minute lunch break is tight. So I picked only <b>things that take under 5 minutes</b>. Doing just one is great, or bundle two or three you like.</p>
-<h2>With your body</h2>
+TITLE: Stress relief in under 5 minutes: pick by the time you have — Petty Revenge
+DESC: Short stress relief sorted by 1, 3 or 5 minutes: the sighing exercise from a Stanford study, seated stretches, and a treat list to make in advance.
+<p><a href="./">← Stress Stories</a></p>
+<h1>Stress relief in under 5 minutes: pick by the time you have</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">By the maker of Petty Revenge</a> · <time datetime="2026-12-23">December 23, 2026</time> (updated)</p>
+<p>Most stress advice assumes you have time. So this list is sorted by minutes, not by method. See how many you have and pick just one.</p>
+<h2>1 minute: sigh properly</h2>
+<p>Stanford researchers compared several breathing exercises and meditation, five minutes a day for a month. The biggest lift in mood came from "cyclic sighing", which stretches the out-breath. It is simple.</p>
 <ul>
-<li><b>Breathe out long</b> — Breathe in for a count of four, then breathe out slowly for six or eight. The longer the exhale, the looser your body feels. Five rounds take one minute.</li>
-<li><b>Shrug and drop</b> — Pull your shoulders up to your ears, hold for 3 seconds, then let them drop. Under stress, your shoulders are often raised without you noticing.</li>
-<li><b>Wash your hands in cold water</b> — 30 seconds of cool water up to your wrists. It works nicely as a mood-switch button.</li>
-<li><b>Walk one flight of stairs up and down</b> — Moving briefly interrupts the thoughts circling in your head for a moment.</li>
+<li>Breathe in through your nose.</li>
+<li>At the top, take one more short breath to fill your chest.</li>
+<li>Breathe out slowly through your mouth until it is all gone.</li>
 </ul>
-<h2>With your mind</h2>
+<p>The study used five minutes; when rushed, do five or six rounds. That is not a claim that one minute works as well, only that it is an easy place to start. If you feel dizzy, stop and breathe normally.</p>
+<h2>3 minutes: release four tight spots</h2>
+<p>Anger tightens the same places without asking. Stay seated and work from the top down.</p>
 <ul>
-<li><b>Name five things you can see</b> — A cup, a window, a yellow sticky note… Naming what's in front of you brings your thoughts back to the here and now.</li>
-<li><b>Write three lines of worry</b> — Put the worries in your head on paper in three lines. Just getting them out makes them feel lighter.</li>
-<li><b>Write a message you won't send</b> — Write everything you wanted to say in a notes app, then close it without saving.</li>
+<li>Jaw: part your teeth and let your tongue go loose. Many people only now notice they were clenching.</li>
+<li>Shoulders: up to your ears for three seconds, then drop. Three times.</li>
+<li>Neck: tilt your ear slowly toward your shoulder, 15 seconds a side, no bouncing.</li>
+<li>Hands: make fists for five seconds, open wide, shake them out.</li>
 </ul>
-<h2>With your mood</h2>
+<p>Go only as far as feels good and stop if it hurts. If you already have neck or back trouble, see a professional first.</p>
+<h2>5 minutes: move somewhere else</h2>
+<p>Stay where you got angry and the scene keeps replaying. Fetch some water or take one flight of stairs. Walk slowly instead of running: in <a href="stress-games.html">research on anger and exercise</a>, hard jogging did not bring anger down. Leave your phone behind. Rereading the message as you walk defeats the point.</p>
+<h2>A list to make on a good day</h2>
+<p>Once you are worn out, nothing nice comes to mind. So write the list when you feel fine, in three columns.</p>
 <ul>
-<li><b>One favorite song</b> — Put on your earphones for exactly one song. Even better if you can sing along.</li>
-<li><b>One funny video</b> — Make a "funny stuff" bookmarks folder so you can pull it out when you need it.</li>
-<li><b>One round of something silly</b> — Ten boinks with the squeaky hammer in Petty Revenge. Once you snicker, your anger will have dropped a notch.</li>
+<li>5 minutes, for example: one favourite song, a hot tea, one funny video</li>
+<li>30 minutes, for example: a long shower, a local café, an old show you loved</li>
+<li>Weekend, for example: sleeping without an alarm, that exhibition, a day without notifications</li>
 </ul>
-<h2>In short</h2>
-<p>Stress doesn't vanish all at once, but making frequent 5-minute breathers slows how fast it builds up. Today, just pick one of these and try it.</p>
+<p>One test decides what goes in: will you still feel all right about it the next day? Heavy drinking and impulse shopping usually fail.</p>
+<div class="tip">Do not try all three. Once stress relief becomes a to-do item, it is one more stress.</div>
+<h2>When five minutes is not enough</h2>
+<p>If sleep or appetite has been off for weeks and daily life feels hard, quick tricks may not be what you need. Talk to a doctor or counsellor.</p>
+<h2>Sources</h2>
+<ul class="soft"><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947" rel="noopener">Balban et al. (2023), Cell Reports Medicine 4(1)</a></li><li><a href="https://stanmed.stanford.edu/cyclic-sighing-stress-relief/" rel="noopener">Stanford Medicine — Cyclic sighing</a></li></ul>
+<p class="soft">This is general information and does not replace medical care or counselling.</p>
+<h2>Read next</h2>
+<div class="list"><a href="ten-minute-rule.html"><b>How not to reply while angry: the 10-minute rule, with examples</b><span>Messages sent in anger are hard to take back. How to spend ten minutes, before-and-after replies, and ready-made lines that buy you time.</span></a><a href="anger-journal.html"><b>How to keep an anger journal: turn "ugh" into four lines</b><span>Naming a feeling changes how the brain responds, and writing helps a little on average. A four-line template you can copy, with an example.</span></a><a href="work-off.html"><b>Home, but your head is still at work: five minutes twice a day</b><span>Why unfinished tasks follow you home, what studies say about end-of-day notes and bedtime to-do lists, and an evening routine to copy.</span></a></div>
 <a class="cta" href="../">Try Petty Revenge</a>
 @@ja
-TITLE: 5分でできるストレス解消法10選 — ささやかな仕返し
-DESC: 時間もお金もない時に、今すぐ試せる短いストレス解消法を集めました。
-<p><a href="./">← ストレスのはなし</a></p><h1>5分でできるストレス解消法10選</h1><p class="soft">ささやかな仕返し · 2026年12月</p>
-<p>ストレス解消には旅行や丸一日の休みが必要な気がしますが、現実はお昼休みの10分さえギリギリですよね。そこで<b>5分以内で終わる方法</b>だけを選びました。ひとつだけでもいいし、気に入ったものを2〜3個組み合わせてもOKです。</p>
-<h2>体でほぐす</h2>
+TITLE: 5分以内のストレス解消法：1分・3分・5分で選ぶ — ささやかな仕返し
+DESC: 残り時間で選ぶ短いストレス解消法。スタンフォードの研究で使われた「ため息呼吸」、座ったままのストレッチ、先に作るごほうびリスト。
+<p><a href="./">← ストレスのはなし</a></p>
+<h1>5分以内のストレス解消法：1分・3分・5分で選ぶ</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">文・「ささやかな仕返し」の作者</a> · <time datetime="2026-12-23">2026年12月23日</time> 更新</p>
+<p>ストレス解消のアドバイスは、たいてい時間がある人向けです。そこで方法ではなく、残り時間で分けました。今何分あるかを見て、ひとつだけ選んでください。</p>
+<h2>1分あるとき：ちゃんとため息をつく</h2>
+<p>スタンフォードの研究チームは、1日5分・1か月間、いくつかの呼吸法と瞑想を比べました。気分がいちばん良くなったのは、吐く息を長くする「ため息呼吸」でした。やり方は簡単です。</p>
 <ul>
-<li><b>息を長く吐く</b> — 4つ数えながら吸って、6つか8つ数えながらゆっくり吐きます。吐く息が長いほど体がゆるむ感じがします。5回で1分です。</li>
-<li><b>肩をすくめてストン</b> — 肩を耳まで引き上げて3秒キープし、ストンと落とします。ストレスを受けると、知らないうちに肩が上がっていることが多いんです。</li>
-<li><b>冷たい水で手を洗う</b> — 手首まで冷たい水に30秒。気分転換のスイッチとして使えます。</li>
-<li><b>階段を1階分上り下りする</b> — 少し体を動かすと、頭の中をぐるぐる回っていた考えがいったん途切れます。</li>
+<li>鼻から息を吸う。</li>
+<li>最後にもう一度短く吸って、胸を満たす。</li>
+<li>口からゆっくり、全部出るまで吐く。</li>
 </ul>
-<h2>頭でほぐす</h2>
+<p>研究では5分間でしたが、急ぐときは5、6回でもかまいません。1分で同じ効果が出るという意味ではなく、始めやすい長さという意味です。めまいがしたらやめて、普段の呼吸に戻してください。</p>
+<h2>3分あるとき：こわばる4か所をゆるめる</h2>
+<p>怒ると知らないうちに力が入る場所があります。座ったまま、上から順にゆるめます。</p>
 <ul>
-<li><b>今見えるものを5つ言う</b> — コップ、窓、黄色い付せん…目の前のものに名前をつけると、考えが「今ここ」に戻ってきます。</li>
-<li><b>心配ごとを3行書く</b> — 頭の中の心配を紙に3行で書き出しましょう。外に出しておくだけで軽くなります。</li>
-<li><b>送らないメッセージを書く</b> — 言いたかったことをメモアプリに全部書いて、保存せずに閉じる。</li>
+<li>あご：上下の歯を離し、舌の力を抜く。食いしばっていたことに気づきます。</li>
+<li>肩：耳まで上げて3秒、ストンと落とす。3回。</li>
+<li>首：耳を肩のほうへゆっくり傾けて片側15秒。反動はつけません。</li>
+<li>手：5秒握って大きく開き、ぶらぶら振る。</li>
 </ul>
-<h2>気分でほぐす</h2>
+<p>気持ちいい範囲で行い、痛ければやめてください。もともと首や腰に痛みがある人は、先に受診を。</p>
+<h2>5分あるとき：場所を変える</h2>
+<p>怒った場所にいると、同じ場面が繰り返し浮かびます。水をくみに行く、階段を1階分上り下りする、で十分です。走るより、ゆっくり歩くのがおすすめです。<a href="stress-games.html">怒りと運動の研究</a>では、息の上がるジョギングは怒りを減らしませんでした。スマホは置いていきましょう。歩きながらあのメッセージを読み返しては意味がありません。</p>
+<h2>元気な日に作っておくリスト</h2>
+<p>疲れてからでは、何をすれば気分が良くなるか思いつきません。だからリストは元気な日に、3つに分けて作ります。</p>
 <ul>
-<li><b>好きな曲を1曲</b> — イヤホンをしてちょうど1曲。一緒に歌えたらもっといいです。</li>
-<li><b>おもしろ動画をひとつ</b> — ブックマークに「おもしろ」フォルダを作っておけば、いざという時すぐ取り出せます。</li>
-<li><b>くだらない遊びを1回</b> — 「ささやかな仕返し」でピコピコハンマー10発。フッと笑えたら、怒りが一段下がっているはず。</li>
+<li>5分の例：好きな曲を1曲、温かいお茶、笑える動画を1本</li>
+<li>30分の例：長めのシャワー、近所のカフェ、昔好きだった番組</li>
+<li>週末の例：目覚ましなしで寝る、行きそびれた展示、通知なしの1日</li>
 </ul>
-<h2>まとめ</h2>
-<p>ストレスは一度には消えませんが、5分の息抜きをこまめに作ると、たまるスピードがゆっくりになります。今日はこの中からひとつだけ選んでやってみてください。</p>
-<a class="cta" href="../">ささやかな仕返しをやってみる</a>
+<p>選ぶ基準はひとつ、翌日も気分がいいかどうか。飲みすぎや衝動買いはたいていここで落ちます。</p>
+<div class="tip">3つ全部やろうとしないでください。ストレス解消が「やること」になったら、それもストレスです。</div>
+<h2>5分では足りないとき</h2>
+<p>何週間も睡眠や食事が乱れ、日常がつらいなら、短いコツで耐える段階ではないかもしれません。病院や相談機関で話してみてください。</p>
+<h2>参考資料</h2>
+<ul class="soft"><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947" rel="noopener">Balban et al. (2023), Cell Reports Medicine 4(1)</a></li><li><a href="https://stanmed.stanford.edu/cyclic-sighing-stress-relief/" rel="noopener">Stanford Medicine — Cyclic sighing</a></li></ul>
+<p class="soft">この記事は一般的な情報で、診療や相談の代わりにはなりません。</p>
+<h2>続けて読む</h2>
+<div class="list"><a href="ten-minute-rule.html"><b>怒ったときにすぐ返信しない方法：10分ルールと例文</b><span>怒ったまま送ったメッセージは取り消しにくいもの。10分の過ごし方、返信のビフォー・アフター、時間をかせぐ例文をまとめました。</span></a><a href="anger-journal.html"><b>怒り日記の書き方：「ムカつく」を4行に変える</b><span>感情に名前をつけると脳の反応が変わるという研究と、書くことの現実的な効果。そのまま使える4行の型と例つき。</span></a><a href="work-off.html"><b>帰宅しても頭はまだ会社：退勤前の5分、寝る前の5分</b><span>終わらない仕事はなぜ夜までついてくるのか。退勤前のメモと寝る前のやることリストの研究、そのまま使える夜の手順。</span></a></div>
+<a class="cta" href="../">「ささやかな仕返し」で遊ぶ</a>
 @@zh
-TITLE: 5分钟就能做的10种解压方法 — 小小报复
-DESC: 没时间也没钱时，马上就能试的简短解压方法合集。
-<p><a href="./">← 压力小故事</a></p><h1>5分钟就能做的10种解压方法</h1><p class="soft">小小报复 · 2026年12月</p>
-<p>总觉得解压得去旅行或者好好休息一天，可现实是连午休10分钟都很紧张。所以我只挑了<b>5分钟内就能做完的方法</b>。做一个就好，也可以把喜欢的两三个搭配起来。</p>
-<h2>用身体释放</h2>
+TITLE: 5分钟内的解压方法：按1分钟、3分钟、5分钟来选 — 小小报复
+DESC: 按剩余时间挑选的短时解压法：斯坦福研究用过的叹气呼吸、坐着就能做的拉伸，以及提前准备的奖励清单。
+<p><a href="./">← 压力小故事</a></p>
+<h1>5分钟内的解压方法：按1分钟、3分钟、5分钟来选</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">文 · 小小报复的作者</a> · <time datetime="2026-12-23">2026年12月23日</time> 更新</p>
+<p>解压建议大多是说给有时间的人听的。所以这里不按方法分，而是按剩下几分钟来分。看看现在有几分钟，只选一个就好。</p>
+<h2>有1分钟：好好叹一口气</h2>
+<p>斯坦福的研究团队让人每天做5分钟、持续一个月，比较了几种呼吸法和冥想。情绪改善最多的，是把呼气拉长的"叹气呼吸"。做法很简单。</p>
 <ul>
-<li><b>长长地呼气</b> — 数到四吸气，再数到六或八慢慢呼气。呼气越长，身体越放松。做五次就是一分钟。</li>
-<li><b>耸肩再放下</b> — 把肩膀提到耳朵那么高，坚持3秒后猛地放下。压力大的时候，肩膀常常不知不觉就耸起来了。</li>
-<li><b>用冷水洗手</b> — 冷水冲到手腕处30秒。很适合当作切换心情的开关。</li>
-<li><b>上下走一层楼梯</b> — 稍微动一动身体，脑子里打转的念头就会暂时中断。</li>
+<li>用鼻子吸气。</li>
+<li>吸到最后，再短短补吸一口，把胸腔填满。</li>
+<li>用嘴慢慢呼气，直到全部呼完。</li>
 </ul>
-<h2>用头脑释放</h2>
+<p>研究里做的是5分钟，赶时间的话做五六次也行。这不是说1分钟效果一样，只是这个长度容易开始。如果头晕就停下来，恢复平常的呼吸。</p>
+<h2>有3分钟：松开四个发紧的地方</h2>
+<p>生气时，有些地方会不知不觉用力。坐着，从上到下依次放松。</p>
 <ul>
-<li><b>说出眼前的五样东西</b> — 杯子、窗户、黄色便利贴……给眼前的东西叫出名字，思绪就会回到"此时此地"。</li>
-<li><b>写三行烦恼</b> — 把脑子里的烦恼在纸上写成三行。光是拿出来放着，就没那么沉重了。</li>
-<li><b>写一条不发出去的消息</b> — 把想说的话全写进备忘录，然后不保存直接关掉。</li>
+<li>下巴：上下牙分开，舌头放松。很多人这时才发现自己一直咬着牙。</li>
+<li>肩膀：耸到耳边停3秒，然后一下放下，做三次。</li>
+<li>脖子：耳朵慢慢靠向肩膀，每边15秒，不要弹动。</li>
+<li>手：握拳5秒，张开，甩一甩。</li>
 </ul>
-<h2>用心情释放</h2>
+<p>舒服为止，疼就停。本来脖子或腰就有问题的人，最好先去看医生。</p>
+<h2>有5分钟：换个地方</h2>
+<p>待在生气的地方，那一幕会反复重演。去接杯水，或者上下一层楼梯。建议慢慢走，不要跑：在<a href="stress-games.html">关于愤怒与运动的研究</a>里，气喘吁吁的慢跑并没有让怒气减少。手机留在座位上，边走边重读那条消息，就白换地方了。</p>
+<h2>心情好的时候先列好清单</h2>
+<p>真累的时候，根本想不起做什么会好受些。所以要趁心情不错时列清单，分成三栏。</p>
 <ul>
-<li><b>听一首喜欢的歌</b> — 戴上耳机，就听一首。能跟着唱就更好了。</li>
-<li><b>看一个搞笑视频</b> — 在收藏夹里建一个"搞笑"文件夹，需要时马上就能拿出来。</li>
-<li><b>玩一局幼稚的游戏</b> — 在"小小报复"里用玩具锤敲十下。扑哧一笑之后，怒气就降了一格。</li>
+<li>5分钟的例子：一首喜欢的歌、一杯热茶、一个搞笑视频</li>
+<li>30分钟的例子：洗个长长的澡、去附近的咖啡馆、重看一集老综艺</li>
+<li>周末的例子：不设闹钟睡觉、一直想看的展、没有通知的一天</li>
 </ul>
-<h2>总结</h2>
-<p>压力不会一下子消失，但经常给自己留5分钟的喘息空间，就能减缓压力积累的速度。今天就从中挑一个试试吧。</p>
-<a class="cta" href="../">试试小小报复</a>
+<p>标准只有一个：第二天还会觉得舒服吗？喝多和冲动购物大多过不了这一关。</p>
+<div class="tip">别想着三个都做。解压一旦变成待办事项，它本身就成了压力。</div>
+<h2>5分钟不够用的时候</h2>
+<p>如果几个星期都睡不好、吃不好，日常生活很吃力，可能就不是小技巧能撑过去的阶段了。请找医生或咨询机构聊聊。</p>
+<h2>参考资料</h2>
+<ul class="soft"><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947" rel="noopener">Balban et al. (2023), Cell Reports Medicine 4(1)</a></li><li><a href="https://stanmed.stanford.edu/cyclic-sighing-stress-relief/" rel="noopener">Stanford Medicine — Cyclic sighing</a></li></ul>
+<p class="soft">本文为一般信息，不能代替诊疗或心理咨询。</p>
+<h2>接着读</h2>
+<div class="list"><a href="ten-minute-rule.html"><b>生气时怎样忍住不马上回复：10分钟规则与例句</b><span>生气时发出的消息很难收回。这里有10分钟的用法、发送前后的对比，以及可以直接用的缓兵之计。</span></a><a href="anger-journal.html"><b>愤怒日记怎么写：把"烦死了"变成四行字</b><span>给情绪命名会改变大脑反应，而书写的效果其实不大。附上可以直接照抄的四行模板和例子。</span></a><a href="work-off.html"><b>人下班了，脑子还在公司：下班前5分钟，睡觉前5分钟</b><span>没做完的事为什么会跟到晚上？关于下班前备忘和睡前待办清单的研究，以及可以照做的晚间流程。</span></a></div>
+<a class="cta" href="../">去玩小小报复</a>

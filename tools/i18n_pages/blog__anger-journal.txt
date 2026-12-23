@@ -1,63 +1,150 @@
 @@en
-TITLE: How to Keep an Anger Journal: Using the Death Notebook Properly — Petty Revenge
-DESC: Why just writing down what made you angry calms you down, and 4 steps to an effective anger journal.
-<p><a href="./">← Stress Stories</a></p><h1>How to Keep an Anger Journal: Using the Death Notebook Properly</h1><p class="soft">Petty Revenge · December 2026</p>
-<p>Writing a name and a reason in Petty Revenge's Death Notebook is a joke. But writing down what made you angry does have a serious effect. The idea that expressing feelings in writing helps sort out your mind has been around for a long time. Here's a short, practical way to keep an anger journal.</p>
-<h2>Why writing it down helps</h2>
-<p>Anger in your head has no shape, so it keeps growing. The same scene replays, and what you should have said keeps coming back. When you write it down, that vague lump is held in the frame of sentences. Sentences have a beginning and an end, so once you're done, you get a sense of "that's it for now." And as you write, you naturally sort out what happened in order, separating feelings from facts.</p>
-<h2>4 steps to an anger journal</h2>
-<h3>Step 1: Write only the facts</h3>
-<p>Write what happened as if a camera recorded it. "My manager looked at my report and sighed." Don't add interpretation ("They looked down on me") yet.</p>
-<h3>Step 2: Pour out your feelings</h3>
-<p>Now pour out all your interpretations and feelings. It's unfair, it's infuriating, I hope all their nose hairs get plucked. No one will see it, so there's no need to be polite.</p>
-<h3>Step 3: Find what's under the feeling</h3>
-<p>Underneath anger there's usually another feeling. The hurt of wanting recognition and not getting it, anxiety about making mistakes, or just exhaustion. If anger is the outer coat, this is the feeling underneath. Find it and you'll see what you really need.</p>
-<h3>Step 4: One small action for next time</h3>
-<p>Finish by writing one very small action you can take, like "Show the next report once at the draft stage." If there's nothing to do, "Tonight I'll just shake it off and sleep" is a great ending too.</p>
-<h2>After you write</h2>
-<p>You don't need to reread what you wrote. Tearing it up or deleting it is fine. The goal isn't record-keeping — it's getting it out. If writing by hand is a hassle, a phone notes app works, and if you want to make it playful, write a long reason in the Death Notebook. Watching the head topple over once you're done might make you laugh a little.</p>
-<h2>A word of caution</h2>
-<p>An anger journal isn't for chewing over the same thing again and again. If you're writing the same anger about the same person and the same thing every day, it may be a problem that's hard to solve with writing. In that case, we recommend thinking about ways to change the situation itself, or talking with someone you trust or a counselor.</p>
+TITLE: How to keep an anger journal: turn "ugh" into four lines — Petty Revenge
+DESC: Naming a feeling changes how the brain responds, and writing helps a little on average. A four-line template you can copy, with an example.
+<p><a href="./">← Stress Stories</a></p>
+<h1>How to keep an anger journal: turn "ugh" into four lines</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">By the maker of Petty Revenge</a> · <time datetime="2026-12-23">December 23, 2026</time> (updated)</p>
+<p>Writing names in the Death Notebook is a joke, but there is some evidence for writing down what made you angry. The effect is smaller than people often claim. Here is how much it helps and how to do it.</p>
+<h2>What naming a feeling does</h2>
+<p>In a 2007 UCLA study, people looked at photos of angry or frightened faces and put a name to the emotion. Activity in the amygdala, a brain area that reacts quickly to emotion, dropped compared with other ways of looking. Lieberman, who led the study, also said such effects are likely to be modest.</p>
+<h2>Being honest about the size</h2>
+<p>An analysis of 146 experiments on writing or talking out feelings found a real but small average effect, a correlation of 0.075. This is not something that transforms everyone. It is something nearly free that helps a little on average.</p>
+<h2>What hides inside "ugh"</h2>
+<p>Choose the word before you write. The same "ugh" can need very different things.</p>
+<ul>
+<li>Wronged: you need a chance to set the facts straight.</li>
+<li>Hurt: you need someone to acknowledge how you feel.</li>
+<li>On edge: you need one thing you can decide now.</li>
+<li>Embarrassed: you need time. Others forget sooner than you expect.</li>
+<li>Worn out: you need sleep, not a solution.</li>
+</ul>
+<h2>The four lines</h2>
+<p>Copy this into your notes app.</p>
+<ul>
+<li>What happened: only what a camera would have caught.</li>
+<li>Feeling: a specific word, like those above.</li>
+<li>What I wanted: what you wished to hear or see happen.</li>
+<li>Next small step: one thing you can do. If there is none, write "Going to bed."</li>
+</ul>
+<h2>Example</h2>
+<ul>
+<li>What happened: I was speaking in the meeting when my manager moved to the next item.</li>
+<li>Feeling: embarrassed, and a bit wronged.</li>
+<li>What I wanted: "Let's come back to that later."</li>
+<li>Next small step: write my point in three lines and email it tomorrow morning.</li>
+</ul>
+<p>Notice the first line does not say "ignored me". That is an interpretation; the camera only saw someone move on. Take the interpretation out and the next step starts to show.</p>
+<h2>Writing that makes it worse</h2>
+<ul>
+<li>The same event in the same words every day. That is rewinding, not sorting.</li>
+<li>Ending on self-blame. Always finish with an action or with rest.</li>
+<li>Posting it somewhere with a real name or photo. A diary is only a diary while it is private.</li>
+</ul>
+<div class="tip">If you feel worse after writing, stop. Serious accidents or violence are safer to work through with a professional than alone on paper.</div>
+<p>On days when a journal feels like too much, just write a long reason in the Death Notebook. "Cut me off in the meeting" already counts as line one.</p>
+<h2>Sources</h2>
+<ul class="soft"><li><a href="https://pubmed.ncbi.nlm.nih.gov/17576282/" rel="noopener">Lieberman et al. (2007), Putting feelings into words, Psychological Science 18(5)</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/17073523/" rel="noopener">Frattaroli (2006), Experimental disclosure meta-analysis, Psychological Bulletin 132(6)</a></li></ul>
+<p class="soft">This is general information and does not replace medical care or counselling.</p>
+<h2>Read next</h2>
+<div class="list"><a href="quick-relief.html"><b>Stress relief in under 5 minutes: pick by the time you have</b><span>Short stress relief sorted by 1, 3 or 5 minutes: the sighing exercise from a Stanford study, seated stretches, and a treat list to make in advance.</span></a><a href="ten-minute-rule.html"><b>How not to reply while angry: the 10-minute rule, with examples</b><span>Messages sent in anger are hard to take back. How to spend ten minutes, before-and-after replies, and ready-made lines that buy you time.</span></a><a href="work-off.html"><b>Home, but your head is still at work: five minutes twice a day</b><span>Why unfinished tasks follow you home, what studies say about end-of-day notes and bedtime to-do lists, and an evening routine to copy.</span></a></div>
 <a class="cta" href="../">Try Petty Revenge</a>
 @@ja
-TITLE: 怒り日記の書き方：あの世の手帳を正しく使う方法 — ささやかな仕返し
-DESC: 腹が立ったことを書くだけで心が落ち着く理由と、効果的な怒り日記を書く4つのステップ。
-<p><a href="./">← ストレスのはなし</a></p><h1>怒り日記の書き方：あの世の手帳を正しく使う方法</h1><p class="soft">ささやかな仕返し · 2026年12月</p>
-<p>「ささやかな仕返し」のあの世の手帳に名前と理由を書くのは冗談です。でも、腹が立ったことを文字にすること自体には真面目な効果があります。感情を文章で表現することが心の整理に役立つという話は、昔からありました。ここでは短くて実用的な怒り日記の書き方を紹介します。</p>
-<h2>なぜ書くと楽になるのか</h2>
-<p>頭の中の怒りは形がないので、どんどん大きくなります。同じ場面がくり返し再生され、あの時言うべきだった言葉が浮かび続けますよね。文字にすると、そのぼんやりした塊が文という枠に収まります。文には始まりと終わりがあるので、書き終えると「とりあえずここまで」という感覚が生まれます。また書いているうちに、何があったかを自然と順番に整理するので、感情と事実が分かれていきます。</p>
-<h2>怒り日記の4ステップ</h2>
-<h3>ステップ1：事実だけを書く</h3>
-<p>何があったかを、カメラで撮ったように書いてみましょう。「チーム長がわたしの報告書を見てため息をついた」。解釈（「わたしを見下した」）はまだ入れません。</p>
-<h3>ステップ2：感情を思いきり書く</h3>
-<p>ここで解釈と感情を全部吐き出しましょう。悔しい、イライラする、あの人の鼻毛なんか全部抜けてしまえばいい。誰も見ないので、お行儀よくする必要はありません。</p>
-<h3>ステップ3：感情の下にあるものを探す</h3>
-<p>怒りの下には、たいてい別の感情が隠れています。認めてほしかったのに認めてもらえなかった寂しさ、ミスしないか不安な気持ち、疲れきった状態。怒りが上着なら、これは下着のような感情です。これを見つけると、自分が本当に必要としているものが見えてきます。</p>
-<h3>ステップ4：次にできる小さな行動をひとつ</h3>
-<p>「次の報告書は下書きの段階で一度見てもらう」のように、自分にできるごく小さな行動をひとつ書いて締めくくりましょう。何もすることがなければ「今日はもう吹っ切って寝る」も立派な締めくくりです。</p>
-<h2>書いたあとは</h2>
-<p>書き終えた日記は読み返さなくてもかまいません。破り捨てても消してもOK。目的は記録ではなく、外に出すことですから。手書きが面倒ならスマホのメモ帳でもいいし、お遊びっぽくやりたいなら、あの世の手帳に理由を長く書いてみてください。書き終えて頭がバタンと倒れるのを見ると、ちょっと笑えてきます。</p>
-<h2>注意すること</h2>
-<p>怒り日記は、同じことをくり返しかみしめるためのものではありません。毎日同じ人、同じことについて同じ怒りを書いているなら、それは書くことでは解決しにくい問題かもしれません。そんな時は状況そのものを変える方法を考えたり、信頼できる人やカウンセラーと話してみたりすることをおすすめします。</p>
-<a class="cta" href="../">ささやかな仕返しをやってみる</a>
+TITLE: 怒り日記の書き方：「ムカつく」を4行に変える — ささやかな仕返し
+DESC: 感情に名前をつけると脳の反応が変わるという研究と、書くことの現実的な効果。そのまま使える4行の型と例つき。
+<p><a href="./">← ストレスのはなし</a></p>
+<h1>怒り日記の書き方：「ムカつく」を4行に変える</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">文・「ささやかな仕返し」の作者</a> · <time datetime="2026-12-23">2026年12月23日</time> 更新</p>
+<p>あの世の手帳に名前を書くのは冗談ですが、腹の立ったことを書くことには根拠があります。ただ、よく言われるほど大きな効果ではありません。どのくらい役立ち、どう書けばいいかをまとめました。</p>
+<h2>名前をつけると起きること</h2>
+<p>2007年のUCLAの研究では、参加者が怒った顔やおびえた顔の写真を見て、その感情に名前をつけました。すると、感情に素早く反応する扁桃体の活動が、ほかの見方をしたときより下がりました。研究を率いたリーバーマンは、こうした効果は控えめだろうとも述べています。</p>
+<h2>効果の大きさは正直に</h2>
+<p>気持ちを書いたり話したりする実験146件をまとめた分析では、平均の効果は確かにあるものの小さく、相関係数で0.075でした。誰もが劇的に良くなる方法ではなく、お金も時間もほとんどかからず、平均すると少し役立つ方法と考えるのが正確です。</p>
+<h2>「ムカつく」の中身</h2>
+<p>書く前に、まず言葉を選びます。同じ「ムカつく」でも、必要なものは違います。</p>
+<ul>
+<li>理不尽だ：事実を正す機会が必要です。</li>
+<li>さみしい、傷ついた：気持ちをわかってもらう言葉が必要です。</li>
+<li>焦っている：今決められることがひとつ必要です。</li>
+<li>恥ずかしい：時間が必要です。人は思ったより早く忘れます。</li>
+<li>疲れた：解決策ではなく睡眠が必要です。</li>
+</ul>
+<h2>4行の型</h2>
+<p>メモ帳にそのまま写して使ってください。</p>
+<ul>
+<li>あったこと：カメラに映ることだけを書く。</li>
+<li>感情：上の言葉のように具体的に。</li>
+<li>望んでいたこと：聞きたかった言葉、起きてほしかったこと。</li>
+<li>次の一歩：自分にできる小さなことをひとつ。なければ「今日は寝る」。</li>
+</ul>
+<h2>例</h2>
+<ul>
+<li>あったこと：会議で話している途中、上司が次の議題に進んだ。</li>
+<li>感情：恥ずかしかった。少し理不尽だと思った。</li>
+<li>望んでいたこと：「その話はあとでまた」のひと言。</li>
+<li>次の一歩：言えなかった内容を3行にまとめ、明日の午前にメールする。</li>
+</ul>
+<p>1行目に「無視された」と書いていないのがポイントです。それは解釈で、カメラには議題を進める姿しか映りません。解釈を外すと、次の一歩が見えてきます。</p>
+<h2>かえって悪くなる書き方</h2>
+<ul>
+<li>毎日同じ出来事を同じ言葉で書く。整理ではなく巻き戻しです。</li>
+<li>自分を責める言葉で終わる。最後の行は必ず行動か休息で終えましょう。</li>
+<li>実名や写真を入れてどこかに載せる。日記は自分だけが見るから日記です。</li>
+</ul>
+<div class="tip">書いてつらくなったらやめてください。大きな事故や暴力の体験は、ひとりで書くより専門家と一緒に扱うほうが安全です。</div>
+<p>日記が重い日は、あの世の手帳に理由だけ長めに書いてもかまいません。「会議で話をさえぎった」と書いた時点で、もう1行目は書けています。</p>
+<h2>参考資料</h2>
+<ul class="soft"><li><a href="https://pubmed.ncbi.nlm.nih.gov/17576282/" rel="noopener">Lieberman et al. (2007), Putting feelings into words, Psychological Science 18(5)</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/17073523/" rel="noopener">Frattaroli (2006), Experimental disclosure meta-analysis, Psychological Bulletin 132(6)</a></li></ul>
+<p class="soft">この記事は一般的な情報で、診療や相談の代わりにはなりません。</p>
+<h2>続けて読む</h2>
+<div class="list"><a href="quick-relief.html"><b>5分以内のストレス解消法：1分・3分・5分で選ぶ</b><span>残り時間で選ぶ短いストレス解消法。スタンフォードの研究で使われた「ため息呼吸」、座ったままのストレッチ、先に作るごほうびリスト。</span></a><a href="ten-minute-rule.html"><b>怒ったときにすぐ返信しない方法：10分ルールと例文</b><span>怒ったまま送ったメッセージは取り消しにくいもの。10分の過ごし方、返信のビフォー・アフター、時間をかせぐ例文をまとめました。</span></a><a href="work-off.html"><b>帰宅しても頭はまだ会社：退勤前の5分、寝る前の5分</b><span>終わらない仕事はなぜ夜までついてくるのか。退勤前のメモと寝る前のやることリストの研究、そのまま使える夜の手順。</span></a></div>
+<a class="cta" href="../">「ささやかな仕返し」で遊ぶ</a>
 @@zh
-TITLE: 怎么写愤怒日记：正确使用阴间笔记本的方法 — 小小报复
-DESC: 为什么光是写下生气的事就能平静下来，以及有效写愤怒日记的4个步骤。
-<p><a href="./">← 压力小故事</a></p><h1>怎么写愤怒日记：正确使用阴间笔记本的方法</h1><p class="soft">小小报复 · 2026年12月</p>
-<p>在"小小报复"的阴间笔记本上写名字和原因，是开玩笑的。但把生气的事写下来这件事本身，确实有正经的效果。用文字表达情绪有助于整理内心，这种说法由来已久。这里介绍一种简短实用的愤怒日记写法。</p>
-<h2>为什么写下来会好一些</h2>
-<p>脑子里的怒气没有形状，所以会越来越大。同一个场面反复回放，当时该说的话不断浮现。写成文字，那团模糊的东西就被装进了句子的框架里。句子有开头有结尾，写完就会有"先到这里"的感觉。而且写的过程中，你会自然地按顺序整理发生了什么，情绪和事实就分开了。</p>
-<h2>愤怒日记4步骤</h2>
-<h3>第1步：只写事实</h3>
-<p>像摄像机拍下来那样，写下发生了什么。"组长看了我的报告，叹了口气。"先别加入解读（"他看不起我"）。</p>
-<h3>第2步：尽情写出情绪</h3>
-<p>现在把解读和情绪全倒出来。好委屈、好烦、真希望他的鼻毛全被拔光。反正没人看，不用装斯文。</p>
-<h3>第3步：找出情绪底下的东西</h3>
-<p>愤怒底下通常还垫着别的情绪。想被认可却没被认可的失落、怕出错的不安、累到极点的状态。如果愤怒是外套，这就是贴身的那层情绪。找到它，就能看清自己真正需要什么。</p>
-<h3>第4步：下次能做的一个小行动</h3>
-<p>写下一个自己能做到的很小的行动作为结尾，比如"下次报告在草稿阶段就先给他看一次"。如果什么都做不了，"今天就甩掉烦恼睡觉"也是很好的结尾。</p>
-<h2>写完之后</h2>
-<p>写完的日记不用再读。撕掉或删掉都可以。目的不是记录，而是把它拿出来。手写嫌麻烦的话，用手机备忘录也行；想玩得轻松一点，就在阴间笔记本里把原因写长一点。写完看着那个头扑通倒下，也许会有点想笑。</p>
-<h2>注意事项</h2>
-<p>愤怒日记不是用来反复咀嚼同一件事的。如果你每天都在为同一个人、同一件事写同样的愤怒，那可能是很难靠写作解决的问题。这时，建议想想如何改变处境本身，或者和信任的人、心理咨询师聊聊。</p>
-<a class="cta" href="../">试试小小报复</a>
+TITLE: 愤怒日记怎么写：把"烦死了"变成四行字 — 小小报复
+DESC: 给情绪命名会改变大脑反应，而书写的效果其实不大。附上可以直接照抄的四行模板和例子。
+<p><a href="./">← 压力小故事</a></p>
+<h1>愤怒日记怎么写：把"烦死了"变成四行字</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">文 · 小小报复的作者</a> · <time datetime="2026-12-23">2026年12月23日</time> 更新</p>
+<p>往阴间笔记本上写名字是玩笑，但把生气的事写下来，确实有些依据。只是效果没有常说的那么大。这篇整理了到底有多少帮助，以及怎么写。</p>
+<h2>给情绪命名会发生什么</h2>
+<p>2007年UCLA的一项研究里，参与者看着愤怒或害怕的面孔照片，并给那种情绪命名。结果，对情绪反应很快的脑区杏仁核，活动比用其他方式看照片时更低。带领研究的利伯曼也说过，这类效果大概比较有限。</p>
+<h2>效果有多大，照实说</h2>
+<p>一项分析汇总了146个把感受写出来或说出来的实验，平均效果确实存在，但很小，相关系数为0.075。它不是人人见效的妙方，而是几乎不花钱、不花时间，平均来说有一点帮助的方法。</p>
+<h2>"烦死了"里面装着什么</h2>
+<p>写之前先选词。同样是"烦"，需要的东西却不同。</p>
+<ul>
+<li>冤枉：需要一个澄清事实的机会。</li>
+<li>委屈、失落：需要有人懂你的感受。</li>
+<li>焦躁：需要一件现在就能决定的事。</li>
+<li>丢脸：需要时间。别人忘得比你想的快。</li>
+<li>累了：需要睡觉，不是解决方案。</li>
+</ul>
+<h2>四行模板</h2>
+<p>直接抄到备忘录里用。</p>
+<ul>
+<li>发生的事：只写摄像机能拍到的。</li>
+<li>情绪：像上面那样写具体的词。</li>
+<li>我希望的：当时想听到的话，或希望发生的事。</li>
+<li>下一小步：自己能做的一件小事。没有的话就写"今天先睡觉"。</li>
+</ul>
+<h2>例子</h2>
+<ul>
+<li>发生的事：开会时我正在说话，组长直接进入了下一个议题。</li>
+<li>情绪：丢脸，还有点冤枉。</li>
+<li>我希望的：一句"这个等会儿再说"。</li>
+<li>下一小步：把没说完的内容写成三行，明天上午发邮件。</li>
+</ul>
+<p>关键在于第一行没有写"无视我"。那是解读，摄像机只拍到他换了议题。去掉解读，下一步才会浮现。</p>
+<h2>越写越糟的写法</h2>
+<ul>
+<li>每天用同样的话写同一件事。那不是整理，是倒带。</li>
+<li>以责怪自己结尾。最后一行一定要是行动或休息。</li>
+<li>写上真名、配上照片发到网上。日记只有自己看时才是日记。</li>
+</ul>
+<div class="tip">如果写完更难受，就停下来。经历过重大事故或暴力的人，与其独自书写，不如和专业人士一起处理更安全。</div>
+<p>觉得写日记太沉重的日子，在阴间笔记本里把理由写长一点也行。写下"开会时打断我说话"的那一刻，第一行就已经写好了。</p>
+<h2>参考资料</h2>
+<ul class="soft"><li><a href="https://pubmed.ncbi.nlm.nih.gov/17576282/" rel="noopener">Lieberman et al. (2007), Putting feelings into words, Psychological Science 18(5)</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/17073523/" rel="noopener">Frattaroli (2006), Experimental disclosure meta-analysis, Psychological Bulletin 132(6)</a></li></ul>
+<p class="soft">本文为一般信息，不能代替诊疗或心理咨询。</p>
+<h2>接着读</h2>
+<div class="list"><a href="quick-relief.html"><b>5分钟内的解压方法：按1分钟、3分钟、5分钟来选</b><span>按剩余时间挑选的短时解压法：斯坦福研究用过的叹气呼吸、坐着就能做的拉伸，以及提前准备的奖励清单。</span></a><a href="ten-minute-rule.html"><b>生气时怎样忍住不马上回复：10分钟规则与例句</b><span>生气时发出的消息很难收回。这里有10分钟的用法、发送前后的对比，以及可以直接用的缓兵之计。</span></a><a href="work-off.html"><b>人下班了，脑子还在公司：下班前5分钟，睡觉前5分钟</b><span>没做完的事为什么会跟到晚上？关于下班前备忘和睡前待办清单的研究，以及可以照做的晚间流程。</span></a></div>
+<a class="cta" href="../">去玩小小报复</a>

@@ -1,0 +1,92 @@
+CAT: practice
+SRC: Smit (2016), Successfully leaving work at work | https://experts.bentley.edu/en/publications/successfully-leaving-work-at-work-the-self-regulatory-underpinnin-8/
+SRC: Uitdewilligen et al. (2022), goal setting and detachment | https://cris.maastrichtuniversity.nl/files/122839297/Uitdewilligen_2022_Do_Goal_Setting_and_Implementation.pdf
+SRC: Scullin et al. (2018), Bedtime writing, J. Exp. Psychology: General 147(1) | https://pmc.ncbi.nlm.nih.gov/articles/PMC5758411
+@@ko
+TITLE: 퇴근했는데 머리는 아직 회사일 때: 퇴근 전 5분, 자기 전 5분
+DESC: 끝내지 못한 일은 왜 저녁까지 따라올까. 퇴근 직전 메모와 잠들기 전 할 일 목록에 관한 연구, 그리고 그대로 따라 하는 저녁 순서.
+퇴근은 했는데 내일 할 일과 오늘 실수가 저녁 내내 따라올 때가 있습니다. 의지가 약해서가 아닙니다. 끝내지 못한 일은 원래 머리에 잘 남습니다. 글로 내려놓는 시간을 하루에 두 번, 5분씩만 만들어 봅시다.
+## 끝내지 못한 일이 따라온다
+심리학자 브랜던 스미트는 직장인 103명에게 하루의 목표와 저녁에 떠오른 생각을 물었습니다. 끝낸 일보다 끝내지 못한 일이, 그중에서도 중요한 일이 저녁까지 더 따라왔습니다. 끝내지 못한 일을 언제, 어디서, 어떻게 할지 적게 했더니 평소 일 생각을 잘 못 끊던 사람들은 일에서 더 잘 벗어났습니다.
+다만 늘 그런 건 아닙니다. 2022년에 비슷한 방법을 시험한 다른 연구에서는 기대했던 효과가 나오지 않았습니다. 잘 맞는 사람이 있고 아닌 사람이 있으니, 일주일만 써 보고 판단하면 됩니다.
+## 퇴근 전 5분: 언제, 어디서, 어떻게
+"보고서 마무리"라고만 적으면 머리는 안심하지 않습니다. 내일의 내가 그대로 따라 할 만큼 적으세요.
+- 덜 좋은 메모: 보고서 마무리
+- 좋은 메모: 내일 9시 30분, 자리에서, 3쪽 표에 11월 숫자부터 채우기
+세 개까지만 적습니다. 열 개를 적으면 메모가 아니라 새 걱정거리가 됩니다.
+## 집에 도착해서: 문 하나 만들기
+회사와 집 사이에 늘 같은 행동을 하나 끼워 넣으세요. 옷 갈아입기, 샤워, 동네 한 바퀴처럼 매일 할 수 있는 것이면 됩니다. 업무 메신저 알림은 이때 끕니다. 급한 연락을 꼭 받아야 한다면 "정말 급하면 전화 주세요"라고 미리 말해 두는 편이 하루 종일 확인하는 것보다 낫습니다.
+## 자기 전 5분: 한 일 말고 할 일
+2018년 베일러대 연구진은 18~30세 57명을 수면실에서 재우며 비교했습니다. 한쪽은 앞으로 할 일을, 다른 쪽은 이미 끝낸 일을 5분 동안 적었습니다. 할 일을 적은 쪽이 평균 9분쯤 빨리 잠들었고, 구체적으로 적을수록 더 빨랐습니다.
+"오늘 이만큼 했다"고 뿌듯해하는 쪽이 잘 잘 것 같은데 반대였습니다. 젊은 사람 57명을 하룻밤 본 결과라 모두에게 맞는다고 할 수는 없지만, 종이 한 장이면 해 볼 수 있습니다. 화면 불빛 대신 종이에 적는 걸 권합니다.
+## 그래도 잠이 안 오면
+- 시계를 돌려 놓습니다. 남은 시간을 계산할수록 잠이 깹니다.
+- 한참 뒤척였다면 일어나서 어두운 조명 아래 지루한 걸 읽고, 졸리면 돌아갑니다.
+- 낮에 들은 말이 맴돌면 [분노 일기 네 줄](anger-journal.html)만 쓰고 덮습니다.
+> 몇 주 넘게 잠들기 어렵거나 낮 생활이 힘들다면 병원에서 상담해 보세요. 불면증은 치료 방법이 있습니다.
+@@en
+TITLE: Home, but your head is still at work: five minutes twice a day
+DESC: Why unfinished tasks follow you home, what studies say about end-of-day notes and bedtime to-do lists, and an evening routine to copy.
+You have left the office, but tomorrow's tasks and today's mistakes come along all evening. That is not weak willpower. Unfinished things naturally stick in the mind. Try setting them down on paper twice a day, five minutes each.
+## Unfinished work follows you
+Psychologist Brandon Smit asked 103 employees about their daily goals and what crossed their minds at night. Unfinished tasks followed them home more than finished ones, especially important ones. Writing down when, where and how they would finish helped people who usually struggle to switch off.
+It does not always work. A 2022 study that tried a similar approach did not find the effect it hoped for. It suits some people and not others, so try it for a week and judge for yourself.
+## Five minutes before leaving: when, where, how
+Write only "finish report" and your mind will not relax. Write it so tomorrow's you can simply follow along.
+- Weak note: finish report
+- Good note: 9:30 tomorrow, at my desk, start with the November figures in the table on page 3
+Three items at most. Ten items is not a note, it is a new worry.
+## Once home: build a doorway
+Put the same small act between work and home every day: change clothes, shower, walk round the block. Turn off work chat notifications at that moment. If you must be reachable, saying "call me if it's truly urgent" beats checking all evening.
+## Five minutes before bed: what's next, not what's done
+In 2018, Baylor University researchers had 57 people aged 18 to 30 sleep in a lab. Half spent five minutes writing what they had to do, half what they had already finished. The to-do group fell asleep about nine minutes sooner on average, and the more specific the list, the faster.
+You might expect the "look what I achieved" group to sleep better. It was the reverse. One night with 57 young adults does not settle it for everyone, but it costs one sheet of paper to try. I suggest paper over a glowing screen.
+## Still awake?
+- Turn the clock away. Counting the hours left wakes you up.
+- After tossing for a while, get up, read something dull in dim light, and go back when sleepy.
+- If someone's words keep circling, write the [four-line anger journal](anger-journal.html) and close it.
+> If you have had trouble sleeping for weeks or your days are suffering, see a doctor. Insomnia can be treated.
+@@ja
+TITLE: 帰宅しても頭はまだ会社：退勤前の5分、寝る前の5分
+DESC: 終わらない仕事はなぜ夜までついてくるのか。退勤前のメモと寝る前のやることリストの研究、そのまま使える夜の手順。
+退勤したのに、明日の仕事と今日のミスが一晩中ついてくることがあります。意志が弱いからではありません。終わっていないことは、もともと頭に残りやすいのです。書いて手放す時間を、1日2回、5分ずつ作ってみましょう。
+## 終わらない仕事はついてくる
+心理学者ブランドン・スミットは、会社員103人に1日の目標と夜に浮かんだ考えを尋ねました。終えた仕事より終えていない仕事、とくに大事な仕事のほうが夜までついてきました。いつ・どこで・どうやるかを書いてもらうと、ふだん切り替えが苦手な人は仕事から離れやすくなりました。
+ただし、いつも効くとは限りません。2022年に似た方法を試した別の研究では、期待した効果は出ませんでした。合う人と合わない人がいるので、1週間試して判断しましょう。
+## 退勤前の5分：いつ、どこで、どうやって
+「報告書を仕上げる」だけでは頭は安心しません。明日の自分がそのまま動けるように書きます。
+- 惜しいメモ：報告書を仕上げる
+- 良いメモ：明日9時半、自分の席で、3ページの表に11月の数字から入れる
+3つまでにします。10個書いたら、メモではなく新しい心配ごとです。
+## 帰宅したら：扉をひとつ作る
+会社と家の間に、毎日同じ行動をひとつはさみます。着替え、シャワー、近所を一周など、毎日できるもので十分です。仕事のチャット通知はこのとき切ります。緊急の連絡が必要なら、一晩中確認するより「本当に急ぎなら電話してください」と伝えておくほうが楽です。
+## 寝る前の5分：やったことより、やること
+2018年、ベイラー大学の研究チームは18〜30歳の57人に研究室で眠ってもらいました。片方はこれからやることを、もう片方は終えたことを5分間書きました。やることを書いたほうが平均9分ほど早く眠り、具体的に書くほど早くなりました。
+「今日はこれだけやった」と満足するほうが眠れそうですが、逆でした。若い57人の一晩の結果なので全員に当てはまるとは言えませんが、紙1枚で試せます。光る画面より紙がおすすめです。
+## それでも眠れないとき
+- 時計を裏返す。残り時間を数えるほど目が覚めます。
+- しばらく寝返りを打ったら起きて、暗めの明かりで退屈なものを読み、眠くなったら戻る。
+- 昼間の言葉が頭を回るなら、[怒り日記の4行](anger-journal.html)だけ書いて閉じる。
+> 何週間も寝つけない、昼間の生活がつらいという場合は受診してください。不眠症には治療法があります。
+@@zh
+TITLE: 人下班了，脑子还在公司：下班前5分钟，睡觉前5分钟
+DESC: 没做完的事为什么会跟到晚上？关于下班前备忘和睡前待办清单的研究，以及可以照做的晚间流程。
+人已经下班，明天的事和今天的失误却跟了一整晚。这不是意志力差，没做完的事本来就容易留在脑子里。不妨每天两次、每次5分钟，把它们写下来放下。
+## 没做完的事会跟着你
+心理学家布兰登·斯米特询问了103名上班族每天的目标，以及晚上想到了什么。比起做完的事，没做完的、尤其是重要的事，更容易跟到晚上。让他们写下什么时候、在哪里、怎么做之后，平时很难从工作中抽离的人更容易放下了。
+不过并非总是有效。2022年另一项研究试了类似的方法，没有得到预期的效果。有人适合有人不适合，先试一周再判断就好。
+## 下班前5分钟：何时、何地、怎么做
+只写"完成报告"，大脑不会放心。要写到明天的自己能直接照做的程度。
+- 不够好的备忘：完成报告
+- 好的备忘：明天9点半，在工位上，先把11月的数字填进第3页的表格
+最多写三条。写十条就不是备忘，而是新的烦恼了。
+## 到家之后：造一扇门
+在公司和家之间，每天插入一个固定的小动作：换衣服、洗澡、在小区走一圈，只要每天做得到就行。这时把工作群的通知关掉。如果必须能联系到你，提前说一句"真有急事请打电话"，比整晚盯着手机强。
+## 睡前5分钟：写要做的，不是做完的
+2018年，贝勒大学的研究团队让57名18到30岁的人在睡眠实验室过夜。一半人花5分钟写接下来要做的事，另一半写已经完成的事。写待办的一组平均早睡着约9分钟，而且写得越具体，睡得越快。
+按理说"今天做了这么多"的满足感更助眠，结果却相反。这只是57名年轻人一晚的结果，不能说对所有人都适用，但一张纸就能试。建议用纸，别用发光的屏幕。
+## 还是睡不着的话
+- 把时钟转过去。越算还能睡几小时，越清醒。
+- 翻来覆去很久的话就起来，在昏暗的灯光下读点无聊的东西，困了再回去。
+- 白天听到的话一直打转，就写下[愤怒日记的四行](anger-journal.html)，然后合上。
+> 如果连续几周难以入睡，或白天的生活受到影响，请去看医生。失眠是可以治疗的。

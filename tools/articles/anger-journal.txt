@@ -1,0 +1,135 @@
+CAT: practice
+SRC: Lieberman et al. (2007), Putting feelings into words, Psychological Science 18(5) | https://pubmed.ncbi.nlm.nih.gov/17576282/
+SRC: Frattaroli (2006), Experimental disclosure meta-analysis, Psychological Bulletin 132(6) | https://pubmed.ncbi.nlm.nih.gov/17073523/
+@@ko
+TITLE: 분노 일기 쓰는 법: "짜증나"를 네 줄로 바꾸기
+DESC: 감정에 이름을 붙이면 뇌의 반응이 달라진다는 연구와, 글쓰기 효과의 현실적인 크기. 그대로 따라 쓰는 네 줄 양식과 예시를 담았습니다.
+저승 수첩에 이름을 적는 건 장난이지만, 화난 일을 글로 적는 데는 근거가 있습니다. 다만 흔히 말하는 만큼 대단한 효과는 아닙니다. 얼마나 도움이 되는지, 어떻게 쓰면 되는지 정리했습니다.
+## 이름을 붙이면 생기는 일
+2007년 UCLA 연구에서는 참가자들이 화나거나 무서운 표정의 사진을 보면서 그 감정에 이름을 붙였습니다. 그러자 감정에 빠르게 반응하는 뇌 부위인 편도체의 활동이 다른 방식으로 볼 때보다 줄었습니다. 이 연구를 이끈 리버먼은 이런 효과가 크지는 않을 거라고도 말했습니다.
+## 효과의 크기는 솔직하게
+감정을 글로 털어놓는 실험 146건을 모은 분석에서 평균 효과는 분명히 있었지만 작았습니다. 상관계수로 0.075입니다. 누구나 확 좋아지는 방법이 아니라, 돈과 시간이 거의 안 들고 평균적으로 조금 도움이 되는 방법이라고 보면 맞습니다.
+## "짜증나" 안에 들어 있는 것
+네 줄을 쓰기 전에 단어부터 고릅니다. 같은 "짜증나"라도 필요한 게 다릅니다.
+- 억울하다: 사실을 바로잡을 기회가 필요합니다.
+- 서운하다: 내 마음을 알아주는 말이 필요합니다.
+- 초조하다: 지금 정할 수 있는 것 하나가 필요합니다.
+- 창피하다: 시간이 필요합니다. 남들은 생각보다 빨리 잊습니다.
+- 지쳤다: 해결책 말고 잠이 필요합니다.
+## 네 줄 양식
+메모장에 그대로 복사해 쓰세요.
+- 있었던 일: 카메라에 찍힌 것만 적습니다.
+- 감정: 위의 단어처럼 구체적으로 적습니다.
+- 바랐던 것: 그때 듣고 싶었던 말이나 일어났으면 했던 일을 적습니다.
+- 다음 한 걸음: 내가 할 수 있는 작은 일 하나. 없으면 "오늘은 잔다"라고 씁니다.
+## 예시
+- 있었던 일: 회의에서 내가 말하는 중에 팀장이 다음 안건으로 넘어갔다.
+- 감정: 창피했고, 조금 억울했다.
+- 바랐던 것: "그 얘기는 이따 다시 하자"는 한마디.
+- 다음 한 걸음: 못 한 이야기를 세 줄로 써서 내일 오전에 메일로 보낸다.
+첫 줄에 "무시했다"라고 쓰지 않은 게 핵심입니다. 무시했다는 건 해석이고, 카메라에는 안건을 넘기는 모습만 찍힙니다. 해석을 빼면 다음 걸음이 보이기 시작합니다.
+## 오히려 나빠지는 쓰기
+- 매일 같은 사건을 같은 말로 씁니다. 정리가 아니라 되감기입니다.
+- 자기를 탓하는 말로 끝납니다. 마지막 줄은 꼭 행동이나 휴식으로 끝내세요.
+- 실명과 사진을 넣어 어딘가에 올립니다. 일기는 혼자 볼 때만 일기입니다.
+> 쓰고 나서 더 힘들다면 멈추세요. 특히 큰 사고나 폭력을 겪은 일은 혼자 쓰기보다 상담 전문가와 함께 다루는 편이 안전합니다.
+일기가 부담스러운 날엔 저승 수첩에 사유만 길게 적어도 됩니다. "회의 중에 내 말 끊음"이라고 쓰는 순간, 이미 첫 줄은 쓴 셈입니다.
+@@en
+TITLE: How to keep an anger journal: turn "ugh" into four lines
+DESC: Naming a feeling changes how the brain responds, and writing helps a little on average. A four-line template you can copy, with an example.
+Writing names in the Death Notebook is a joke, but there is some evidence for writing down what made you angry. The effect is smaller than people often claim. Here is how much it helps and how to do it.
+## What naming a feeling does
+In a 2007 UCLA study, people looked at photos of angry or frightened faces and put a name to the emotion. Activity in the amygdala, a brain area that reacts quickly to emotion, dropped compared with other ways of looking. Lieberman, who led the study, also said such effects are likely to be modest.
+## Being honest about the size
+An analysis of 146 experiments on writing or talking out feelings found a real but small average effect, a correlation of 0.075. This is not something that transforms everyone. It is something nearly free that helps a little on average.
+## What hides inside "ugh"
+Choose the word before you write. The same "ugh" can need very different things.
+- Wronged: you need a chance to set the facts straight.
+- Hurt: you need someone to acknowledge how you feel.
+- On edge: you need one thing you can decide now.
+- Embarrassed: you need time. Others forget sooner than you expect.
+- Worn out: you need sleep, not a solution.
+## The four lines
+Copy this into your notes app.
+- What happened: only what a camera would have caught.
+- Feeling: a specific word, like those above.
+- What I wanted: what you wished to hear or see happen.
+- Next small step: one thing you can do. If there is none, write "Going to bed."
+## Example
+- What happened: I was speaking in the meeting when my manager moved to the next item.
+- Feeling: embarrassed, and a bit wronged.
+- What I wanted: "Let's come back to that later."
+- Next small step: write my point in three lines and email it tomorrow morning.
+Notice the first line does not say "ignored me". That is an interpretation; the camera only saw someone move on. Take the interpretation out and the next step starts to show.
+## Writing that makes it worse
+- The same event in the same words every day. That is rewinding, not sorting.
+- Ending on self-blame. Always finish with an action or with rest.
+- Posting it somewhere with a real name or photo. A diary is only a diary while it is private.
+> If you feel worse after writing, stop. Serious accidents or violence are safer to work through with a professional than alone on paper.
+On days when a journal feels like too much, just write a long reason in the Death Notebook. "Cut me off in the meeting" already counts as line one.
+@@ja
+TITLE: 怒り日記の書き方：「ムカつく」を4行に変える
+DESC: 感情に名前をつけると脳の反応が変わるという研究と、書くことの現実的な効果。そのまま使える4行の型と例つき。
+あの世の手帳に名前を書くのは冗談ですが、腹の立ったことを書くことには根拠があります。ただ、よく言われるほど大きな効果ではありません。どのくらい役立ち、どう書けばいいかをまとめました。
+## 名前をつけると起きること
+2007年のUCLAの研究では、参加者が怒った顔やおびえた顔の写真を見て、その感情に名前をつけました。すると、感情に素早く反応する扁桃体の活動が、ほかの見方をしたときより下がりました。研究を率いたリーバーマンは、こうした効果は控えめだろうとも述べています。
+## 効果の大きさは正直に
+気持ちを書いたり話したりする実験146件をまとめた分析では、平均の効果は確かにあるものの小さく、相関係数で0.075でした。誰もが劇的に良くなる方法ではなく、お金も時間もほとんどかからず、平均すると少し役立つ方法と考えるのが正確です。
+## 「ムカつく」の中身
+書く前に、まず言葉を選びます。同じ「ムカつく」でも、必要なものは違います。
+- 理不尽だ：事実を正す機会が必要です。
+- さみしい、傷ついた：気持ちをわかってもらう言葉が必要です。
+- 焦っている：今決められることがひとつ必要です。
+- 恥ずかしい：時間が必要です。人は思ったより早く忘れます。
+- 疲れた：解決策ではなく睡眠が必要です。
+## 4行の型
+メモ帳にそのまま写して使ってください。
+- あったこと：カメラに映ることだけを書く。
+- 感情：上の言葉のように具体的に。
+- 望んでいたこと：聞きたかった言葉、起きてほしかったこと。
+- 次の一歩：自分にできる小さなことをひとつ。なければ「今日は寝る」。
+## 例
+- あったこと：会議で話している途中、上司が次の議題に進んだ。
+- 感情：恥ずかしかった。少し理不尽だと思った。
+- 望んでいたこと：「その話はあとでまた」のひと言。
+- 次の一歩：言えなかった内容を3行にまとめ、明日の午前にメールする。
+1行目に「無視された」と書いていないのがポイントです。それは解釈で、カメラには議題を進める姿しか映りません。解釈を外すと、次の一歩が見えてきます。
+## かえって悪くなる書き方
+- 毎日同じ出来事を同じ言葉で書く。整理ではなく巻き戻しです。
+- 自分を責める言葉で終わる。最後の行は必ず行動か休息で終えましょう。
+- 実名や写真を入れてどこかに載せる。日記は自分だけが見るから日記です。
+> 書いてつらくなったらやめてください。大きな事故や暴力の体験は、ひとりで書くより専門家と一緒に扱うほうが安全です。
+日記が重い日は、あの世の手帳に理由だけ長めに書いてもかまいません。「会議で話をさえぎった」と書いた時点で、もう1行目は書けています。
+@@zh
+TITLE: 愤怒日记怎么写：把"烦死了"变成四行字
+DESC: 给情绪命名会改变大脑反应，而书写的效果其实不大。附上可以直接照抄的四行模板和例子。
+往阴间笔记本上写名字是玩笑，但把生气的事写下来，确实有些依据。只是效果没有常说的那么大。这篇整理了到底有多少帮助，以及怎么写。
+## 给情绪命名会发生什么
+2007年UCLA的一项研究里，参与者看着愤怒或害怕的面孔照片，并给那种情绪命名。结果，对情绪反应很快的脑区杏仁核，活动比用其他方式看照片时更低。带领研究的利伯曼也说过，这类效果大概比较有限。
+## 效果有多大，照实说
+一项分析汇总了146个把感受写出来或说出来的实验，平均效果确实存在，但很小，相关系数为0.075。它不是人人见效的妙方，而是几乎不花钱、不花时间，平均来说有一点帮助的方法。
+## "烦死了"里面装着什么
+写之前先选词。同样是"烦"，需要的东西却不同。
+- 冤枉：需要一个澄清事实的机会。
+- 委屈、失落：需要有人懂你的感受。
+- 焦躁：需要一件现在就能决定的事。
+- 丢脸：需要时间。别人忘得比你想的快。
+- 累了：需要睡觉，不是解决方案。
+## 四行模板
+直接抄到备忘录里用。
+- 发生的事：只写摄像机能拍到的。
+- 情绪：像上面那样写具体的词。
+- 我希望的：当时想听到的话，或希望发生的事。
+- 下一小步：自己能做的一件小事。没有的话就写"今天先睡觉"。
+## 例子
+- 发生的事：开会时我正在说话，组长直接进入了下一个议题。
+- 情绪：丢脸，还有点冤枉。
+- 我希望的：一句"这个等会儿再说"。
+- 下一小步：把没说完的内容写成三行，明天上午发邮件。
+关键在于第一行没有写"无视我"。那是解读，摄像机只拍到他换了议题。去掉解读，下一步才会浮现。
+## 越写越糟的写法
+- 每天用同样的话写同一件事。那不是整理，是倒带。
+- 以责怪自己结尾。最后一行一定要是行动或休息。
+- 写上真名、配上照片发到网上。日记只有自己看时才是日记。
+> 如果写完更难受，就停下来。经历过重大事故或暴力的人，与其独自书写，不如和专业人士一起处理更安全。
+觉得写日记太沉重的日子，在阴间笔记本里把理由写长一点也行。写下"开会时打断我说话"的那一刻，第一行就已经写好了。

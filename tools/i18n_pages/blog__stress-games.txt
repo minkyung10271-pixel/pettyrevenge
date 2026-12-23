@@ -1,54 +1,117 @@
 @@en
-TITLE: Stress-Relief Games: 5 Principles for Playing Them Healthily — Petty Revenge
-DESC: Principles worth remembering when you blow off steam with games about hitting and smashing.
-<p><a href="./">← Stress Stories</a></p><h1>Stress-Relief Games: 5 Principles for Playing Them Healthily</h1><p class="soft">Petty Revenge · December 2026</p>
-<p>Punching a pillow, playing a smashing game, screaming. These are common things people do when angry. But these outlets don't always help. Depending on how you do them, you may feel better — or end up even angrier. Here are the principles I thought about while making Petty Revenge.</p>
-<h2>1. There should be laughter in it</h2>
-<p>Recreating your anger as is and hitting harder and harder can be closer to practicing anger. The more you rage, the more used to raging you get. But when the results are ridiculous, it's a different story. Seeing a bump boing up on someone's head, their nose hairs plucked, or them giggling from a tickle turns anger into laughter. That's why Petty Revenge has only cartoonish reactions instead of blood or wounds.</p>
-<h2>2. Keep it short, with an end</h2>
-<p>Stress-relief play is best kept short and then finished. Shake it off for about 10 minutes, then wrap up with "that's it for today." Play that goes on endlessly easily turns from relief into avoidance.</p>
-<h2>3. Don't let it reach real people</h2>
-<p>This is the most important principle. On-screen play should end on screen. The moment you send the result screen to the person or post it in a group chat where many people see it, it stops being stress relief and becomes harassment. Even if it was a joke to you, the person receiving it may feel threatened or insulted. That's why Petty Revenge's share feature sends only numbers, without the photo.</p>
-<h2>4. Move your body, too</h2>
-<p>Tapping the screen is fine, but when you can, pair it with activities that move your body more. Exercise that makes you sweat a little — brisk walking, climbing stairs, jumping rope — is effective at using up energy built up by stress. Think of the game as the start button and exercise as the finish.</p>
-<h2>5. If it keeps happening, look at the cause</h2>
-<p>If you're uploading the same person's photo every day, it's time to think seriously about that relationship or situation. Play is only a brief breather; it doesn't solve the problem. Consider whether it's something you can talk through, a relationship you need distance from, or a situation where you should ask for help. If it's too much to handle alone, getting help from people around you or a counseling service is a brave choice.</p>
-<h2>In short</h2>
-<p>Good stress relief leaves you feeling lighter afterward, hurts no one, and brings no regrets the next day. Petty, silly and short. That's plenty.</p>
+TITLE: Does hitting things calm you down? A hitting-game maker checks — Petty Revenge
+DESC: Across 154 studies, hitting a bag did not reduce anger. So what is a hitting game good for? The unflattering results are included.
+<p><a href="./">← Stress Stories</a></p>
+<h1>Does hitting things calm you down? A hitting-game maker checks</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">By the maker of Petty Revenge</a> · <time datetime="2026-12-23">December 23, 2026</time> (updated)</p>
+<p>It is a little absurd to run a site where you bop faces with a squeaky hammer and then write this, but the question is hard to dodge. Does hitting things really let anger out? The answer did not flatter this site.</p>
+<h2>The finding: hitting did not reduce anger</h2>
+<p>An analysis published in 2024 pooled 154 studies with 10,189 participants. It split activities into two groups: those that lower bodily arousal, such as deep breathing and meditation, and those that raise it, such as hitting a bag or jogging.</p>
+<p>The calming group clearly reduced anger and aggression. The arousing group had no effect overall, and jogging even tended to make anger worse. "Let it all out" turned out to be hard to back up.</p>
+<h2>Then why does it feel good?</h2>
+<p>Feeling better while you hit is not the same as being less angry. A pounding heart and tense muscles look a lot like anger. Keep picturing the person you resent in that state and you may be rehearsing the anger, not releasing it.</p>
+<h2>One interesting exception: play</h2>
+<p>In the same analysis, activities with play in them, such as ball sports and PE classes, went the calming way. The researchers suggested that adding fun may change the outcome.</p>
+<p>That does not mean hitting games are proven fine. Nobody tested a web toy there, and no study has measured Petty Revenge. The most I can say is that laughing looks like a better bet than hitting harder.</p>
+<h2>What that changed here</h2>
+<ul>
+<li>No blood, wounds or real weapons. A hit gives you a bump or a plucked nose hair.</li>
+<li>No points for hitting harder or longer, and no leaderboard.</li>
+<li>Tools that do not hit at all, like tickling and the whoopee cushion.</li>
+<li>No button for posting a result with a photo to social media. Once it reaches the person, it is bullying and not play.</li>
+</ul>
+<h2>An order for angry days</h2>
+<p>Going by the research, this order makes sense.</p>
+<ul>
+<li>Breathe first. In through the nose, long and slow out through the mouth, for one minute.</li>
+<li>Then play. About three minutes, with whichever tool makes you laugh.</li>
+<li>Stop if you are not laughing. If your jaw is clenched, this is the wrong day for it.</li>
+<li>Finish with one line. Write what made you angry, then close the tab.</li>
+</ul>
+<div class="tip">Check yourself: after you closed it, did you think about that person less or more? If more, skip the game next time and start with breathing.</div>
+<h2>When a game is not the answer</h2>
+<p>If the same person makes you angry every day, or you feel you might really hurt someone, this is not something to play away. Look for a way out of the situation and talk to someone you trust or a counsellor. If there is immediate danger, contact the police or emergency services.</p>
+<h2>Sources</h2>
+<ul class="soft"><li><a href="https://pubmed.ncbi.nlm.nih.gov/38518585/" rel="noopener">Kjærvik &amp; Bushman (2024), Clinical Psychology Review 109</a></li><li><a href="https://news.osu.edu/breathe-dont-vent-turning-down-the-heat-is-key-to-managing-anger/" rel="noopener">Ohio State News — Breathe, don't vent (2024)</a></li></ul>
+<p class="soft">This is general information and does not replace medical care or counselling.</p>
+<h2>Read next</h2>
+<div class="list"><a href="why-popping-feels-good.html"><b>Why is popping bubble wrap so satisfying? Two studies that disagree</b><span>A 1992 study found popping bubble wrap calming. A 1994 study found the opposite. Plus: the bug that buried our pimples inside the cheek.</span></a><a href="quick-relief.html"><b>Stress relief in under 5 minutes: pick by the time you have</b><span>Short stress relief sorted by 1, 3 or 5 minutes: the sighing exercise from a Stanford study, seated stretches, and a treat list to make in advance.</span></a><a href="ten-minute-rule.html"><b>How not to reply while angry: the 10-minute rule, with examples</b><span>Messages sent in anger are hard to take back. How to spend ten minutes, before-and-after replies, and ready-made lines that buy you time.</span></a></div>
 <a class="cta" href="../">Try Petty Revenge</a>
 @@ja
-TITLE: ストレス解消ゲーム、健康的に楽しむための5つの原則 — ささやかな仕返し
-DESC: 叩いたり壊したりするゲームでストレスを発散する時に覚えておきたい原則。
-<p><a href="./">← ストレスのはなし</a></p><h1>ストレス解消ゲーム、健康的に楽しむための5つの原則</h1><p class="soft">ささやかな仕返し · 2026年12月</p>
-<p>枕を叩く、壊すゲームをする、叫ぶ。腹が立った時によくする行動ですよね。でも、こうした発散方法がいつも役に立つとは限りません。やり方しだいで気分が晴れることもあれば、かえって怒りが大きくなることもあります。「ささやかな仕返し」を作りながら考えた原則をまとめてみました。</p>
-<h2>1. 笑いが混ざっていること</h2>
-<p>怒りをそのまま再現して、もっと強く叩くやり方は、怒りを練習することに近いかもしれません。怒るほど怒ることに慣れてしまうんです。一方、結果がこっけいなら話は別です。頭にたんこぶがポコッとでき、鼻毛が抜かれ、くすぐられてケラケラ笑う姿を見ると、怒りが笑いに変わります。だから「ささやかな仕返し」には、血や傷のかわりにマンガのような反応だけを入れました。</p>
-<h2>2. 短く、終わりがあること</h2>
-<p>ストレス解消のための遊びは、短くやって終えるのがいいです。10分くらい吹き飛ばしたら「今日はここまで」と締めくくる。終わりなく続く遊びは、発散ではなく逃避になりがちです。</p>
-<h2>3. 実在の人に届かないこと</h2>
-<p>いちばん大事な原則です。画面の中の遊びは画面の中で終わらせること。結果画面を本人に送ったり、大勢が見るグループチャットに投稿したりした瞬間、それはストレス解消ではなくいじめになります。自分は冗談のつもりでも、受け取る人には脅しや侮辱に感じられるかもしれないからです。「ささやかな仕返し」の共有機能が、写真なしで数字だけを送る理由です。</p>
-<h2>4. 体も一緒に動かすこと</h2>
-<p>画面を叩くのもいいですが、できれば体を大きく動かす活動と組み合わせましょう。速歩き、階段のぼり、縄跳びのように少し汗をかく運動は、ストレスでたまったエネルギーを使うのに効果的です。ゲームはスタートボタン、運動は仕上げと考えてもいいですね。</p>
-<h2>5. くり返されるなら原因を見ること</h2>
-<p>毎日同じ人の写真を上げているなら、その関係や状況について真剣に考える時です。遊びはほんの一息つくためのもので、問題を解決してはくれません。話し合いで解決できることなのか、距離を置くべき関係なのか、助けを求めるべき状況なのかを見てみましょう。ひとりで抱えきれないなら、周りの人や相談機関の助けを借りるのも勇気ある選択です。</p>
-<h2>まとめ</h2>
-<p>いいストレス解消とは、終わったあとに気分が軽くなり、誰も傷つかず、翌日に後悔がないものです。ささやかに、こっけいに、短く。それで十分です。</p>
-<a class="cta" href="../">ささやかな仕返しをやってみる</a>
+TITLE: 叩けば怒りは消える？叩くゲームの作者が研究を調べてみた — ささやかな仕返し
+DESC: 154本の研究をまとめると、サンドバッグ叩きは怒りを減らしていませんでした。では叩くゲームは何なのか。不利な結果もそのまま書きます。
+<p><a href="./">← ストレスのはなし</a></p>
+<h1>叩けば怒りは消える？叩くゲームの作者が研究を調べてみた</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">文・「ささやかな仕返し」の作者</a> · <time datetime="2026-12-23">2026年12月23日</time> 更新</p>
+<p>ピコピコハンマーで顔を叩くサイトを運営しながらこんな記事を書くのもおかしな話ですが、避けて通れない疑問です。叩けば本当に怒りは消えるのでしょうか。調べた結果は、このサイトに有利ではありませんでした。</p>
+<h2>結果：叩いても怒りは減らなかった</h2>
+<p>2024年に発表された分析は、154本の研究、参加者10,189人の結果をまとめたものです。活動を、深呼吸や瞑想のように体の興奮を下げるものと、サンドバッグ叩きやジョギングのように上げるものに分けました。</p>
+<p>下げる活動は、怒りと攻撃性をはっきり減らしました。上げる活動は全体として効果がなく、ジョギングはむしろ怒りを強める傾向さえありました。「思いきり吐き出せばスッキリする」という話は、裏づけが見つかりにくかったのです。</p>
+<h2>ではなぜスッキリするのか</h2>
+<p>叩いている間に気分がよくなることと、怒りが減ることは別です。心臓が速く打ち、力が入った状態は、怒っている体とよく似ています。そのまま憎い相手を思い浮かべ続けると、発散ではなく練習になりかねません。</p>
+<h2>目を引いた例外：遊び</h2>
+<p>同じ分析で、球技や体育の授業のように遊びの混じった活動は、興奮を下げる側に出ました。研究者たちは、楽しさが加わると結果が変わる可能性があると見ています。</p>
+<p>ただし「だから叩くゲームは大丈夫」とは読めません。Webゲームを試した研究ではなく、「ささやかな仕返し」の効果を測った研究もありません。言えるのは、強く叩くより笑うほうに期待したほうがよさそうだ、というところまでです。</p>
+<h2>だからこう作った</h2>
+<ul>
+<li>血や傷、本物の武器を外しました。叩くとたんこぶができ、鼻毛が抜けます。</li>
+<li>強く長く叩いても点数は出ません。ランキングもありません。</li>
+<li>くすぐりやブーブークッションなど、叩かない道具を混ぜました。</li>
+<li>写真入りの結果をSNSに送るボタンは作りませんでした。本人に届いた瞬間、遊びではなくいじめになるからです。</li>
+</ul>
+<h2>怒った日の順番</h2>
+<p>研究に合わせると、順番はこうなります。</p>
+<ul>
+<li>まず呼吸。鼻から吸って口から長く吐くのを1分だけ。</li>
+<li>次に遊び。笑える道具で3分ほど。</li>
+<li>笑えなければやめる。歯を食いしばって叩いているなら、今日は向いていない日です。</li>
+<li>最後に一行。何に怒ったのかを書いて、画面を閉じます。</li>
+</ul>
+<div class="tip">確かめ方：閉じたあと、その人のことを考える時間は減りましたか、増えましたか？増えたなら、次はゲームより呼吸から始めてください。</div>
+<h2>ゲームでは足りないとき</h2>
+<p>毎日同じ人に腹が立つ、本当に誰かを傷つけてしまいそうだと感じるなら、遊びで扱うことではありません。その状況から離れる方法を探し、信頼できる人や相談機関に話してください。差し迫った危険があるときは、警察や救急に連絡してください。</p>
+<h2>参考資料</h2>
+<ul class="soft"><li><a href="https://pubmed.ncbi.nlm.nih.gov/38518585/" rel="noopener">Kjærvik &amp; Bushman (2024), Clinical Psychology Review 109</a></li><li><a href="https://news.osu.edu/breathe-dont-vent-turning-down-the-heat-is-key-to-managing-anger/" rel="noopener">Ohio State News — Breathe, don't vent (2024)</a></li></ul>
+<p class="soft">この記事は一般的な情報で、診療や相談の代わりにはなりません。</p>
+<h2>続けて読む</h2>
+<div class="list"><a href="why-popping-feels-good.html"><b>プチプチはなぜつぶすほど気持ちいい？正反対の2つの研究</b><span>プチプチをつぶすと落ち着くという1992年の研究と、逆に不安が高かったという1994年の研究。そしてニキビが頬に埋もれていたバグの話。</span></a><a href="quick-relief.html"><b>5分以内のストレス解消法：1分・3分・5分で選ぶ</b><span>残り時間で選ぶ短いストレス解消法。スタンフォードの研究で使われた「ため息呼吸」、座ったままのストレッチ、先に作るごほうびリスト。</span></a><a href="ten-minute-rule.html"><b>怒ったときにすぐ返信しない方法：10分ルールと例文</b><span>怒ったまま送ったメッセージは取り消しにくいもの。10分の過ごし方、返信のビフォー・アフター、時間をかせぐ例文をまとめました。</span></a></div>
+<a class="cta" href="../">「ささやかな仕返し」で遊ぶ</a>
 @@zh
-TITLE: 解压游戏，健康享受的5个原则 — 小小报复
-DESC: 用打打砸砸的游戏解压时值得记住的原则。
-<p><a href="./">← 压力小故事</a></p><h1>解压游戏，健康享受的5个原则</h1><p class="soft">小小报复 · 2026年12月</p>
-<p>打枕头、玩砸东西的游戏、大喊大叫。这些都是生气时常做的事。可是这类发泄方式并不总是有帮助。做法不同，有时心情会变好，有时反而更生气。这里整理了我在做"小小报复"时思考过的几条原则。</p>
-<h2>1. 要带点笑</h2>
-<p>原封不动地重现怒气、越打越狠，可能更接近于在练习生气。越发火，就越习惯发火。但如果结果很滑稽，就不一样了。看到头上"噗"地鼓起包、鼻毛被拔、被挠得咯咯笑的样子，怒气就会变成笑。所以"小小报复"里没有血和伤口，只有卡通式的反应。</p>
-<h2>2. 要短，要有结束</h2>
-<p>解压的游戏最好玩一会儿就结束。发泄10分钟左右，然后说一句"今天就到这儿"收尾。没完没了的游戏，很容易从发泄变成逃避。</p>
-<h2>3. 不要波及真实的人</h2>
-<p>这是最重要的原则。屏幕里的游戏要在屏幕里结束。一旦把结果画面发给本人，或者发到很多人能看到的群里，那就不再是解压，而是霸凌了。就算你只是开玩笑，对方也可能感到被威胁或侮辱。这也是"小小报复"的分享功能只发送数字、不带照片的原因。</p>
-<h2>4. 身体也要动起来</h2>
-<p>敲屏幕也不错，但可以的话，搭配一些让身体大幅活动的事。快走、爬楼梯、跳绳这类能出点汗的运动，能有效消耗压力积攒的能量。可以把游戏当作开始键，把运动当作收尾。</p>
-<h2>5. 反复发生就要看原因</h2>
-<p>如果你每天都在上传同一个人的照片，那就该认真想想这段关系或处境了。游戏只是暂时的喘息，不能解决问题。看看这是能通过沟通解决的事、需要保持距离的关系，还是该寻求帮助的情况。一个人扛不住的话，寻求身边人或咨询机构的帮助，也是勇敢的选择。</p>
-<h2>总结</h2>
-<p>好的解压方式，是结束后心情变轻松、没有人受伤、第二天不会后悔。小小地、滑稽地、短短地。这样就足够了。</p>
-<a class="cta" href="../">试试小小报复</a>
+TITLE: 打一顿就能消气吗？做打人游戏的人去查了研究 — 小小报复
+DESC: 汇总154项研究后发现，打沙袋并不能减少怒气。那打人的小游戏算什么？对本站不利的结果也照实写出来。
+<p><a href="./">← 压力小故事</a></p>
+<h1>打一顿就能消气吗？做打人游戏的人去查了研究</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">文 · 小小报复的作者</a> · <time datetime="2026-12-23">2026年12月23日</time> 更新</p>
+<p>一边运营用玩具锤敲脸的网站，一边写这种文章，有点好笑，但这个问题躲不开：打一顿真的能消气吗？查到的结果，对本站并不有利。</p>
+<h2>结论：打，并没有让怒气减少</h2>
+<p>2024年发表的一项分析汇总了154项研究、10189名参与者。它把活动分成两类：深呼吸、冥想等降低身体兴奋的活动，以及打沙袋、慢跑等提高兴奋的活动。</p>
+<p>降低兴奋的一类明显减少了愤怒和攻击性。提高兴奋的一类总体没有效果，慢跑甚至有让怒气变大的倾向。"发泄出来就好了"这句话，很难找到依据。</p>
+<h2>那为什么会觉得痛快？</h2>
+<p>打的时候心情变好，和怒气真的减少，是两回事。心跳加快、浑身用力，跟生气时的身体很像。在这种状态下一直想着讨厌的人，可能不是在释放，而是在练习生气。</p>
+<h2>值得注意的例外：玩</h2>
+<p>在同一项分析里，球类运动、体育课这类带有玩耍成分的活动，反而偏向降低兴奋。研究者认为，加入乐趣可能会改变结果。</p>
+<p>但这不能理解成"所以打人游戏没问题"。那项分析没有测试网页小游戏，也没有研究测量过"小小报复"的效果。能说的只有：与其打得更狠，不如指望笑出来。</p>
+<h2>所以做成了这样</h2>
+<ul>
+<li>去掉了血、伤口和真正的武器。挨打只会鼓包、被拔鼻毛。</li>
+<li>打得更狠更久也没有分数，更没有排行榜。</li>
+<li>加入了挠痒痒、放屁坐垫这类不打人的道具。</li>
+<li>没有做把带照片的结果发到社交媒体的按钮。一旦传到本人那里，就不是玩笑而是霸凌了。</li>
+</ul>
+<h2>生气那天的使用顺序</h2>
+<p>按照研究结果，顺序应该是这样。</p>
+<ul>
+<li>先呼吸。鼻子吸气，嘴巴慢慢长长地呼气，做一分钟。</li>
+<li>再玩。挑一个能让你笑的道具，玩三分钟左右。</li>
+<li>笑不出来就停。如果是咬着牙在敲，今天就不适合玩这个。</li>
+<li>最后写一行。写下为什么生气，然后关掉页面。</li>
+</ul>
+<div class="tip">自我检查：关掉之后，你想那个人的时间变少了还是变多了？变多了的话，下次先别玩，从呼吸开始。</div>
+<h2>游戏解决不了的时候</h2>
+<p>如果每天都因为同一个人生气，或者觉得自己真的可能伤害别人，就不该靠玩来处理。请想办法离开那个处境，找信得过的人或咨询机构聊聊。有紧急危险时，请联系警察或急救部门。</p>
+<h2>参考资料</h2>
+<ul class="soft"><li><a href="https://pubmed.ncbi.nlm.nih.gov/38518585/" rel="noopener">Kjærvik &amp; Bushman (2024), Clinical Psychology Review 109</a></li><li><a href="https://news.osu.edu/breathe-dont-vent-turning-down-the-heat-is-key-to-managing-anger/" rel="noopener">Ohio State News — Breathe, don't vent (2024)</a></li></ul>
+<p class="soft">本文为一般信息，不能代替诊疗或心理咨询。</p>
+<h2>接着读</h2>
+<div class="list"><a href="why-popping-feels-good.html"><b>捏气泡膜为什么越捏越爽？两项结论相反的研究</b><span>1992年的研究说捏气泡膜让人平静，1994年的研究却相反。还有我们痘痘被埋进脸颊里的那个bug。</span></a><a href="quick-relief.html"><b>5分钟内的解压方法：按1分钟、3分钟、5分钟来选</b><span>按剩余时间挑选的短时解压法：斯坦福研究用过的叹气呼吸、坐着就能做的拉伸，以及提前准备的奖励清单。</span></a><a href="ten-minute-rule.html"><b>生气时怎样忍住不马上回复：10分钟规则与例句</b><span>生气时发出的消息很难收回。这里有10分钟的用法、发送前后的对比，以及可以直接用的缓兵之计。</span></a></div>
+<a class="cta" href="../">去玩小小报复</a>

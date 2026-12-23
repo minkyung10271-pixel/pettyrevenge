@@ -1,0 +1,103 @@
+CAT: people
+SRC: Kushlev & Dunn (2015), Checking email less frequently reduces stress | https://psych.ubc.ca/news/checking-your-email-less-can-help-reduce-stress-new-study-by-phd-candidate-kostadin-kushlev/
+SRC: Balban et al. (2023), Cell Reports Medicine 4(1) | https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947
+@@ko
+TITLE: 회사에서 티 안 나게 스트레스 푸는 법: 상황별 대처표
+DESC: 회의 중, 메일을 받은 직후, 자리로 돌아왔을 때, 점심시간. 회사에서 화가 나는 순간마다 들키지 않고 할 수 있는 일을 상황별로 정리했습니다.
+회사에서 화가 나는 순간은 대개 화를 낼 수 없는 순간입니다. 방법을 많이 알아도 그 자리에서 쓸 수 없으면 소용이 없으니, 상황별로 나눴습니다.
+## 회의 중: 얼굴이 뜨거워질 때
+모두가 나를 볼 수 있는 자리라 움직임이 작아야 합니다.
+- 숨을 길게 내쉽니다. 들이쉬는 건 평소대로, 내쉬는 것만 두 배로 합니다. 카메라가 켜진 화상회의에서도 티가 안 납니다.
+- 책상 아래에서 발가락에 힘을 줬다가 풉니다.
+- 메모하는 척하며 들은 말을 그대로 받아 적습니다. 표정을 감출 수 있고, 나중에 정확한 기록이 됩니다.
+- 답을 재촉받으면 "확인하고 오늘 중으로 말씀드리겠습니다" 한마디로 시간을 법니다.
+## 화나는 메일을 받은 직후
+받는 사람 칸을 비우고 답장을 씁니다. 칸이 비어 있으면 실수로 보내지 못합니다. 다 쓰면 지우거나 [10분 뒤에 고쳐 씁니다](ten-minute-rule.html).
+메일을 덜 자주 보는 것도 방법입니다. 캐나다 연구진이 성인 124명에게 한 주는 하루 세 번만, 다른 한 주는 마음껏 메일을 확인하게 했더니 세 번만 본 주에 스트레스가 더 낮았습니다. 참가자들은 횟수를 줄이는 것 자체는 어려웠다고 했습니다. 직무상 세 번이 무리라면 알림창만 꺼도 시작은 됩니다.
+## 자리로 돌아왔는데 다음 일을 해야 할 때
+- 물을 뜨러 다녀옵니다. 컵을 일부러 작은 걸로 쓰면 갈 핑계가 늘어납니다.
+- 5분이면 끝나는 단순한 일부터 합니다. 파일 이름 정리나 영수증 첨부처럼 틀릴 일이 없는 게 좋습니다.
+- 포스트잇에 "내 몫 / 저 사람 몫" 두 칸을 그립니다. 고쳐야 할 숫자는 내 몫, 짜증 섞인 말투는 저 사람 몫에 적습니다.
+## 점심시간
+화난 이야기를 동료와 나누면 후련하지만 한 시간 내내 하면 점심까지 그 사람에게 내준 셈입니다. 10분만 털어놓고 다른 이야기를 하기로 정해 보세요. 혼자 있고 싶은 날엔 "오늘은 볼일이 있어서요"면 충분합니다.
+화면 속에서 두드리고 싶다면 소리는 꺼 두세요. "뿅" 소리는 생각보다 멀리 갑니다. 동료 사진은 회사에서 열지 않는 게 안전합니다. 기본 얼굴로도 충분합니다.
+## 퇴근 직전
+내일 할 일을 언제, 어디서, 어떻게까지 적고 나옵니다. 자세한 방법은 [퇴근 전 5분](work-off.html)에 있습니다.
+> 하나만 고른다면: 화면을 보며 숨을 길게 내쉬기. 준비물도 없고 아무도 모릅니다.
+## 참는 요령으로 풀 일이 아닐 때
+사람들 앞에서 반복해서 모욕을 주거나, 업무와 상관없는 일을 시키거나, 일부러 따돌린다면 스트레스 관리 문제가 아닙니다. 한국에서는 근로기준법이 직장 내 괴롭힘을 금지하고 있습니다. 날짜, 장소, 들은 말, 함께 있던 사람을 적어 두고 회사 담당 부서나 고용노동부 상담(국번 없이 1350)에 물어보세요.
+@@en
+TITLE: Quiet stress relief at work, sorted by situation
+DESC: In a meeting, right after a rude email, back at your desk, at lunch. What you can do in each moment without anyone noticing.
+At work, the moments that make you angry are usually the ones where you cannot show it. Knowing many techniques is no use if they do not fit the moment, so these are sorted by situation.
+## In a meeting, face getting hot
+Everyone can see you, so keep it small.
+- Breathe out long. Inhale as usual and make only the exhale twice as long. It does not show, even on a video call.
+- Tense your toes under the table and let go.
+- Write down what is being said, word for word. It hides your expression and gives you an accurate record.
+- If pressed for an answer: "Let me check and get back to you today."
+## Right after an infuriating email
+Write your reply with the recipient field empty. You cannot send it by accident. Then delete it, or [rewrite it ten minutes later](ten-minute-rule.html).
+Looking less often helps too. Canadian researchers had 124 adults check email only three times a day for one week and freely for another. Stress was lower in the three-times week, though people said cutting down was hard. If three is unrealistic in your job, turning off pop-ups is a start.
+## Back at your desk with work waiting
+- Go and get water. A smaller cup gives you more excuses to go.
+- Start with something simple that takes five minutes and is hard to get wrong, like renaming files or attaching receipts.
+- Draw two columns on a sticky note: "mine" and "theirs". The number that needs fixing is mine. The irritated tone is theirs.
+## Lunch
+Venting to a colleague feels good, but an hour of it hands your lunch to that person as well. Agree on ten minutes, then change the subject. If you want to be alone, "I have an errand today" is enough.
+If you want to bop something on screen, mute it first. A "boink" travels further than you think. And do not open a colleague's photo at work; the default face does the job.
+## Just before you leave
+Write down tomorrow's tasks with when, where and how. Details are in [five minutes before leaving](work-off.html).
+> If you pick only one: look at your screen and breathe out slowly. No equipment, and nobody knows.
+## When coping is not the answer
+Being humiliated in front of others again and again, given tasks unrelated to your job, or deliberately shut out is not a stress management problem. Note the date, place, exact words and who was there, then contact HR, a union or the labour authority where you live. Laws on workplace bullying differ by country.
+@@ja
+TITLE: 会社でバレずにストレスを逃がす方法：場面別ガイド
+DESC: 会議中、腹の立つメールの直後、席に戻ったとき、昼休み。会社で怒りがわく場面ごとに、気づかれずにできることをまとめました。
+会社で腹が立つのは、たいてい怒れない場面です。方法をたくさん知っていても、その場で使えなければ意味がないので、場面別に分けました。
+## 会議中、顔が熱くなったとき
+みんなに見られる場所なので、動きは小さく。
+- 長く息を吐く。吸うのはいつもどおり、吐くほうだけ2倍に。ビデオ会議でもわかりません。
+- 机の下で足の指に力を入れて、ゆるめる。
+- メモするふりで、言われたことをそのまま書く。表情を隠せて、あとで正確な記録になります。
+- 答えを急かされたら「確認して今日中にお返事します」で時間をかせぐ。
+## 腹の立つメールを受け取った直後
+宛先を空にして返信を書きます。空なら、うっかり送れません。書き終えたら消すか、[10分後に書き直します](ten-minute-rule.html)。
+見る回数を減らすのも手です。カナダの研究チームが大人124人に、1週間は1日3回だけ、別の週は自由にメールを確認してもらうと、3回だけの週のほうがストレスは低くなりました。ただ、減らすこと自体は難しかったそうです。仕事柄3回が無理なら、通知を切るだけでも始められます。
+## 席に戻って、次の仕事があるとき
+- 水をくみに行く。コップを小さくすると、行く口実が増えます。
+- 5分で終わり、間違えようのない単純作業から始める。ファイル名の整理や領収書の添付など。
+- 付せんに「自分の分／相手の分」の2列を書く。直すべき数字は自分の分、イライラした口調は相手の分です。
+## 昼休み
+同僚に話すとスッキリしますが、1時間ずっとだと、昼休みまでその人に渡すことになります。10分だけ話して、別の話題にしましょう。ひとりになりたい日は「今日は用事があって」で十分です。
+画面の中で叩きたいなら、音は切って。「ピコッ」は意外と遠くまで届きます。会社で同僚の写真を開くのもやめておきましょう。基本の顔で十分です。
+## 退勤直前
+明日の仕事を、いつ・どこで・どうやるかまで書いて出ます。詳しくは[退勤前の5分](work-off.html)へ。
+> ひとつだけ選ぶなら、画面を見ながら長く息を吐くこと。道具もいらず、誰にもわかりません。
+## 我慢のコツで済ませてはいけないとき
+人前で繰り返し侮辱される、仕事と関係ないことをさせられる、わざと仲間外れにされる。それはストレス管理の問題ではありません。日付、場所、言われた言葉、その場にいた人を記録し、社内の相談窓口や、お住まいの地域の労働相談窓口に相談してください。
+@@zh
+TITLE: 在公司悄悄解压：按场景分类的应对表
+DESC: 开会时、刚收到气人的邮件、回到工位、午休时间。把在公司生气的各种时刻，和不被发现的应对方法逐一整理。
+在公司让人生气的时刻，往往正是不能发火的时刻。方法知道再多，当场用不上也没意义，所以按场景来分。
+## 开会时脸发烫
+大家都看得到你，动作要小。
+- 长长地呼气。吸气照常，只把呼气拉长一倍。开着摄像头也看不出来。
+- 在桌子底下用力蜷起脚趾，再松开。
+- 假装做笔记，把听到的话原样记下来。既能遮住表情，又是日后准确的记录。
+- 被催着表态时，用一句"我确认后今天内答复您"争取时间。
+## 刚收到气人的邮件
+把收件人一栏空着写回复，空着就不会误发。写完删掉，或者[10分钟后重写](ten-minute-rule.html)。
+少看几次也有用。加拿大的研究团队让124名成年人一周里每天只看三次邮件，另一周随意看，结果只看三次的那周压力更低。不过参与者说，减少次数本身很难。如果工作性质不允许，先关掉弹窗提醒也是个开始。
+## 回到工位，还有下一件事要做
+- 去接杯水。杯子用小一点的，借口就多一些。
+- 先做五分钟能完成、不会出错的简单事，比如整理文件名、贴发票。
+- 在便利贴上画两栏："我的"和"他的"。要改的数字归我，不耐烦的语气归他。
+## 午休时间
+跟同事吐槽很痛快，但说上一小时，等于把午休也送给了那个人。约好只说十分钟，然后换话题。想一个人待着的话，"今天有点事"就够了。
+想在屏幕上敲几下，请先关掉声音，"啵"的一声传得比想象中远。也别在公司打开同事的照片，默认脸就够用了。
+## 临下班前
+写下明天的事，包括何时、何地、怎么做。详见[下班前5分钟](work-off.html)。
+> 如果只选一个：看着屏幕，慢慢呼气。不需要任何工具，也没人知道。
+## 不该靠忍耐解决的时候
+反复当众羞辱你、让你做与工作无关的事、故意孤立你，这些都不是压力管理的问题。请记下日期、地点、原话和在场的人，并向公司相关部门或当地的劳动部门咨询。各地关于职场霸凌的法律有所不同。

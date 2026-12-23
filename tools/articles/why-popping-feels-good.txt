@@ -1,0 +1,95 @@
+CAT: science
+SRC: Dillon (1992), Popping sealed air-capsules to reduce stress, Psychological Reports 71 | https://pubmed.ncbi.nlm.nih.gov/1529063/
+SRC: Taylor et al. (1994), Could popping air capsules affect state anxiety, Psychological Reports 75 | https://acnpsearch.tweb-dev.unibo.it/singlejournalindex/40000925
+@@ko
+TITLE: 뽁뽁이는 왜 터뜨릴수록 기분이 좋을까: 서로 반대인 두 연구
+DESC: 뽁뽁이를 터뜨리면 차분해진다는 1992년 연구와, 오히려 불안이 높았다는 1994년 연구. 그리고 여드름이 볼살 속에 파묻혔던 버그 이야기.
+택배 상자에서 뽁뽁이가 나오면 일단 몇 개는 터뜨리고 봅니다. 이 시원함을 진지하게 실험한 사람들이 있습니다. 재미있게도 결과가 서로 반대입니다.
+## 1992년: 터뜨렸더니 차분해졌다
+미국의 심리학자 캐슬린 딜런은 대학생 30명에게 뽁뽁이를 터뜨리게 했습니다. 참가자들은 터뜨린 뒤에 더 차분하고, 덜 피곤하고, 기운이 난다고 답했습니다. 특별한 기술도 연습도 필요 없다는 점이 장점으로 꼽혔습니다.
+## 1994년: 이번엔 반대였다
+2년 뒤 같은 학술지에 다른 결과가 실렸습니다. 한쪽은 5분 동안 뽁뽁이를 터뜨리고 다른 쪽은 아무것도 하지 않았는데, 불안 점수는 가만히 있던 쪽이 더 낮았습니다. 연구진의 예상과 반대였습니다.
+둘 다 작은 연구입니다. 그러니 "뽁뽁이는 스트레스를 없앤다"도, "효과가 없다"도 지나친 말입니다. 제 결론은 이렇습니다. 잠깐 기분을 바꾸는 데는 괜찮지만, 불안을 다루는 방법으로 믿을 만큼은 아닙니다.
+## 그래도 손이 가는 이유
+여기부터는 연구가 아니라 터뜨리는 도구를 만들며 든 생각입니다.
+- 끝이 분명합니다. 보고서는 계속 수정되지만 뽁뽁이 한 알은 누르면 끝납니다.
+- 바로 답이 옵니다. 누르면 소리와 촉감이 동시에 돌아옵니다.
+- 내 마음대로 됩니다. 순서도 속도도 내가 정합니다.
+## 여드름이 안 짜지던 날
+소심한 응징의 여드름 짜기는 12월 3일 하루에 두 번 고쳤습니다. 처음 버전은 꾹 눌러도 잘 안 짜졌습니다.
+- 원인 하나: 사진 얼굴에 볼과 코의 입체감을 넣은 뒤로, 여드름이 예전 높이에 남아 볼살 속에 파묻혀 있었습니다. 실제 표면 위로 다시 붙였습니다.
+- 원인 둘: 손가락 모형이 화면 앞쪽에 크게 떠 있었습니다. 여드름 옆으로 작게 옮겼습니다.
+- 덤: 휴대폰에서는 손가락이 굵으니, 근처만 눌러도 잡히게 범위를 넓혔습니다.
+7분 뒤 두 번째 수정에서는 누를수록 부풀고 점점 노랗게 변하게 했습니다. 지금은 여드름마다 0.7초에서 1.4초를 눌러야 터지고, 터지는 순간 소리와 진동이 함께 납니다. 뽁뽁이도 손끝에 살짝 버티다가 터지니, 비슷한 구조인 셈입니다.
+## 진짜 피부는 짜지 마세요
+화면 속 여드름은 몇 번이고 다시 나지만 진짜 피부는 그렇지 않습니다. 손으로 짜면 염증이 심해지거나 흉터가 남을 수 있습니다. 자주 나거나 아프다면 피부과에 가는 게 낫습니다. 피부를 뜯는 걸 멈추기 어렵고 상처가 반복된다면, 그것도 진료실에서 이야기할 수 있는 문제입니다.
+> 손이 심심할 때 대신 할 것: 뽁뽁이, 볼펜 딸깍이기, 귤껍질 한 번에 까기, 스티커 깨끗하게 떼기.
+@@en
+TITLE: Why is popping bubble wrap so satisfying? Two studies that disagree
+DESC: A 1992 study found popping bubble wrap calming. A 1994 study found the opposite. Plus: the bug that buried our pimples inside the cheek.
+When bubble wrap comes out of a parcel, a few bubbles get popped before anything else happens. People have tested that satisfaction seriously, and the results contradict each other.
+## 1992: popping made people calmer
+American psychologist Kathleen Dillon had 30 students pop bubble wrap. Afterwards they reported feeling calmer, less tired and more energized. One advantage noted was that it takes no skill and no practice.
+## 1994: the other way round
+Two years later the same journal printed a different result. One group popped bubbles for five minutes while the other did nothing, and the group that did nothing scored lower on anxiety. The researchers had expected the opposite.
+Both studies are small, so "bubble wrap cures stress" and "it does nothing" both go too far. My reading: fine for a quick change of mood, not solid enough to rely on for anxiety.
+## Why we reach for it anyway
+This part is not research, just what I noticed while building popping tools.
+- It has a clear end. Reports get revised forever; one bubble is done when it is done.
+- It answers at once. Press, and the sound and the feel come back together.
+- You are in charge. Order and speed are both yours.
+## The day the pimples would not pop
+The pimple tool here was fixed twice on December 3. In the first version, holding down barely worked.
+- Cause one: after cheeks and noses on photo faces were given depth, the pimples stayed at the old height and were buried inside the cheek. They were moved back onto the real surface.
+- Cause two: the finger model was floating, oversized, near the front of the screen. It now sits small beside the pimple.
+- Bonus: fingers are wide on phones, so pressing nearby now counts.
+Seven minutes later a second change made pimples swell and turn yellow as you hold. Now each one takes 0.7 to 1.4 seconds, and sound and vibration arrive together at the pop. Bubble wrap also resists a little before giving way, so the structure is similar.
+## Please leave real skin alone
+Pimples on screen grow back endlessly. Real skin does not work that way: squeezing can worsen inflammation and leave scars. If they are frequent or painful, see a dermatologist. If you find it hard to stop picking and keep getting sores, that is also something a doctor can help with.
+> For restless hands: bubble wrap, clicking a pen, peeling a mandarin in one piece, getting a sticker off cleanly.
+@@ja
+TITLE: プチプチはなぜつぶすほど気持ちいい？正反対の2つの研究
+DESC: プチプチをつぶすと落ち着くという1992年の研究と、逆に不安が高かったという1994年の研究。そしてニキビが頬に埋もれていたバグの話。
+荷物からプチプチが出てくると、とりあえずいくつかつぶしてしまいます。この気持ちよさを真面目に実験した人たちがいて、面白いことに結果は正反対です。
+## 1992年：つぶしたら落ち着いた
+アメリカの心理学者キャスリーン・ディロンは、大学生30人にプチプチをつぶしてもらいました。参加者は、つぶしたあとのほうが落ち着き、疲れが減り、元気が出たと答えました。技術も練習もいらない点が長所とされました。
+## 1994年：今度は逆だった
+2年後、同じ学術誌に別の結果が載りました。片方は5分間プチプチをつぶし、もう片方は何もしなかったところ、不安の点数は何もしなかったほうが低かったのです。研究者の予想とは逆でした。
+どちらも小さな研究です。「プチプチはストレスを消す」も「効果はない」も言いすぎでしょう。私の結論は、ちょっとした気分転換にはいいけれど、不安への対処法として頼るほどではない、です。
+## それでも手が伸びる理由
+ここからは研究ではなく、つぶす道具を作りながら考えたことです。
+- 終わりがはっきりしている。報告書は何度も直しますが、プチプチ1粒は押せば終わりです。
+- すぐ返事がくる。押すと音と感触が同時に返ってきます。
+- 思いどおりになる。順番も速さも自分で決められます。
+## ニキビがつぶれなかった日
+このサイトのニキビつぶしは、12月3日の1日で2回直しました。最初の版は、長押ししてもなかなかつぶれませんでした。
+- 原因1：写真の顔に頬や鼻の立体感をつけたあと、ニキビが前の高さに残り、頬の中に埋もれていました。実際の表面に付け直しました。
+- 原因2：指の模型が画面の手前に大きく浮いていました。ニキビの横に小さく移しました。
+- おまけ：スマホでは指が太いので、近くを押しても反応するようにしました。
+7分後の2回目の修正で、押すほどふくらみ、だんだん黄色くなるようにしました。今はニキビごとに0.7〜1.4秒押すとつぶれ、その瞬間に音と振動が一緒に出ます。プチプチも指先に少し抵抗してからつぶれるので、似た仕組みと言えそうです。
+## 本物の肌はつぶさないで
+画面のニキビは何度でも生えますが、本物の肌は違います。手でつぶすと炎症が悪化したり、跡が残ったりすることがあります。よくできる、痛むという場合は皮膚科へ。肌をむしるのをやめられず傷を繰り返すなら、それも診察室で相談できることです。
+> 手持ちぶさたなときの代わり：プチプチ、ボールペンのカチカチ、みかんの皮を一続きでむく、シールをきれいにはがす。
+@@zh
+TITLE: 捏气泡膜为什么越捏越爽？两项结论相反的研究
+DESC: 1992年的研究说捏气泡膜让人平静，1994年的研究却相反。还有我们痘痘被埋进脸颊里的那个bug。
+快递里翻出气泡膜，总要先捏几个再说。真有人认真做过实验研究这种爽感，有趣的是，两次结果正好相反。
+## 1992年：捏完更平静
+美国心理学家凯瑟琳·狄龙让30名大学生捏气泡膜。参与者表示，捏完之后更平静、没那么累，也更有精神。不需要技巧和练习，被认为是它的优点。
+## 1994年：这次反过来了
+两年后，同一本期刊登出了不同的结果。一组人捏了五分钟气泡膜，另一组什么也不做，结果焦虑分数更低的是什么都不做的那组，与研究者的预期相反。
+两项研究的规模都很小，所以说"气泡膜能消除压力"或"完全没用"都太过了。我的结论是：换换心情可以，但不足以当作应对焦虑的办法。
+## 那为什么还是忍不住
+以下不是研究结论，而是做"捏破类"道具时的体会。
+- 结束得很清楚。报告永远改不完，气泡捏一下就完了。
+- 马上有回应。一按下去，声音和手感同时回来。
+- 自己说了算。顺序和速度都由你决定。
+## 痘痘怎么都挤不破的那天
+本站的挤痘痘道具在12月3日一天里修了两次。第一版即使长按，也很难挤破。
+- 原因一：给照片脸加上脸颊和鼻子的立体感之后，痘痘还留在原来的高度，被埋进了脸颊里。于是重新贴回真正的表面。
+- 原因二：手指模型很大地浮在屏幕前方。现在缩小后移到痘痘旁边。
+- 顺便：手机上手指比较粗，所以按在附近也算数。
+7分钟后的第二次修改，让痘痘越按越鼓、慢慢变黄。现在每颗要按0.7到1.4秒才会破，破的瞬间声音和震动同时出现。气泡膜也是先在指尖抵抗一下再破，结构上有点像。
+## 真的皮肤请别挤
+屏幕上的痘痘可以一直长，真的皮肤不行。用手挤可能加重炎症或留下疤痕。经常长或者会痛，最好去看皮肤科。如果总忍不住抠皮肤、反复弄伤，这也是可以跟医生说的问题。
+> 手闲不住时可以换成：捏气泡膜、按圆珠笔、把橘子皮剥成完整一条、把贴纸干净地撕下来。

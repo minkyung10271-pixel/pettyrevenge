@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>사진 한 장이 말랑한 3D 머리가 되기까지 — 소심한 응징</title>
+<meta name="description" content="소심한 응징 제작기 1편. 얼굴 사진을 서버로 보내지 않고 브라우저 안에서 3D 머리에 입히는 과정과, 17분 만에 되돌린 실패담.">
+<link rel="canonical" href="https://pettyrevenge.kr/blog/making-face.html">
+<meta property="og:title" content="사진 한 장이 말랑한 3D 머리가 되기까지 — 소심한 응징"><meta property="og:description" content="소심한 응징 제작기 1편. 얼굴 사진을 서버로 보내지 않고 브라우저 안에서 3D 머리에 입히는 과정과, 17분 만에 되돌린 실패담."><meta property="og:type" content="article">
+<style>
+:root{color-scheme:dark;--bg:#0c0908;--panel:#17110f;--panel2:#1f1714;--ink:#efe4d6;--soft:#a8968a;--line:#2e2420;--red:#d0242c;--red2:#ff4a52;--green:#3ccf7a;--gold:#ffd23a}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% -10%,rgba(160,20,28,.25),transparent 55%),var(--bg);color:var(--ink);font:16px/1.8 "Noto Sans KR",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+header.top{position:sticky;top:0;z-index:10;background:rgba(12,9,8,.85);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.top div{max-width:860px;margin:0 auto;padding:12px 20px;display:flex;flex-wrap:nowrap;gap:16px;align-items:center;overflow-x:auto;scrollbar-width:none}header.top div::-webkit-scrollbar{display:none}header.top a{white-space:nowrap}
+@media(max-width:480px){header.top div{gap:12px;padding:11px 16px}header.top a{font-size:13px}header.top .logo{font-size:17px}}
+header.top .logo{font-weight:900;color:var(--red2);text-decoration:none;font-size:19px;margin-right:auto;letter-spacing:-.02em}
+header.top a{color:var(--ink);text-decoration:none;font-size:14px;opacity:.85}header.top a:hover{opacity:1;color:var(--red2)}
+main{max-width:860px;margin:0 auto;padding:30px 20px 60px}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.25;margin:0 0 8px;letter-spacing:-.02em}
+h2{font-size:22px;margin:44px 0 12px;line-height:1.4;display:flex;align-items:center;gap:10px;letter-spacing:-.01em}
+h2 .n{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--red);color:#fff;font-size:17px;flex:none}
+h3{font-size:17px;margin:22px 0 4px}
+p{margin:0 0 12px}.soft{color:var(--soft);font-size:15px}a{color:var(--red2)}
+ul{padding-left:1.2em}li{margin:4px 0}b{color:#fff}
+.cta{display:inline-block;margin:20px 0 0;padding:14px 26px;border-radius:14px;background:var(--red);color:#fff!important;text-decoration:none;font-weight:800;box-shadow:0 10px 30px -10px rgba(208,36,44,.7)}
+.cta:hover{background:#e02b34}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:24px;align-items:center;margin-bottom:10px}
+.hero img{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;border-radius:20px;border:1px solid var(--line);box-shadow:0 20px 50px -20px #000}
+@media(max-width:700px){.hero{grid-template-columns:1fr}}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px 16px}
+.step .e{font-size:30px;line-height:1}.step b{display:block;margin:8px 0 2px;font-size:17px}.step span{color:var(--soft);font-size:14px;line-height:1.6}
+@media(max-width:600px){.steps{grid-template-columns:1fr}}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px 20px;margin:12px 0}
+.tip{background:linear-gradient(135deg,rgba(60,207,122,.10),rgba(60,207,122,.03));border:1px solid rgba(60,207,122,.3);border-radius:14px;padding:12px 16px;font-size:15px;margin:12px 0}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin:16px 0}
+.tool{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px;transition:transform .15s,border-color .15s}
+.tool:hover{transform:translateY(-2px);border-color:#4a3a33}
+.tool .th{display:flex;align-items:center;gap:10px;margin-bottom:6px}.tool .ic{font-size:26px;width:44px;height:44px;display:grid;place-items:center;border-radius:12px;background:var(--panel2)}
+.tool h3{margin:0;font-size:17px}.tool p{margin:0;font-size:14px;line-height:1.65;color:#d8cabd}
+.tag{display:inline-block;font-size:11px;font-weight:800;padding:2px 8px;border-radius:99px;margin-left:auto}
+.tag.free{background:rgba(60,207,122,.15);color:var(--green)}.tag.ad{background:rgba(208,36,44,.18);color:var(--red2)}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.toc a{padding:7px 13px;border-radius:99px;background:var(--panel);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:14px}
+.toc a:hover{border-color:var(--red)}
+.list a{display:block;padding:16px 18px;margin:10px 0;border-radius:16px;background:var(--panel);border:1px solid var(--line);text-decoration:none;color:var(--ink)}.list a b{display:block;font-size:17px;margin-bottom:2px}.list a span{color:var(--soft);font-size:14px}
+.list a:hover{border-color:var(--red)}
+h3+p{color:#d8cabd}
+footer{max-width:860px;margin:0 auto;padding:24px 20px 40px;border-top:1px solid var(--line);font-size:13px;color:var(--soft)}footer a{color:inherit}
+</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4380247693181950" crossorigin="anonymous"></script>
+
+<style id="fig-css">figure{margin:22px 0}figure img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line)}figcaption{font-size:13px;color:var(--soft);margin-top:6px}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "Petty Revenge", "url": "https://pettyrevenge.kr/about.html"}, "publisher": {"@type": "Organization", "name": "Petty Revenge"}, "image": "https://pettyrevenge.kr/og.png"}</script>
+<link rel="alternate" hreflang="ko" href="https://pettyrevenge.kr/blog/making-face.html">
+<link rel="alternate" hreflang="en" href="https://pettyrevenge.kr/en/blog/making-face.html">
+<link rel="alternate" hreflang="ja" href="https://pettyrevenge.kr/ja/blog/making-face.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://pettyrevenge.kr/zh/blog/making-face.html">
+<link rel="alternate" hreflang="x-default" href="https://pettyrevenge.kr/blog/making-face.html">
+<style id="i18n-css">.langsel{font:inherit;font-size:13px;color:var(--ink,#efe4d6);background:transparent;border:1px solid #4a3a33;border-radius:8px;padding:2px 4px;flex:none}.langsel option{color:#000}</style>
+</head>
+<body>
+<header class="top"><div><a class="logo" href=".././">소심한 응징</a><select class="langsel" aria-label="Language" onchange="var v=this.value.split('|');try{localStorage.setItem('lang',v[0])}catch(e){}location.href=v[1]"><option value="ko|https://pettyrevenge.kr/blog/making-face.html" selected>한국어</option><option value="en|https://pettyrevenge.kr/en/blog/making-face.html">English</option><option value="ja|https://pettyrevenge.kr/ja/blog/making-face.html">日本語</option><option value="zh|https://pettyrevenge.kr/zh/blog/making-face.html">中文</option></select><a href="../guide.html">사용법·도구</a><a href="../blog/">스트레스 이야기</a><a href="../faq.html">FAQ</a><a href="../about.html">소개</a></div></header>
+<main>
+<p><a href="./">← 스트레스 이야기</a></p>
+<h1>사진 한 장이 말랑한 3D 머리가 되기까지</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">글 · 소심한 응징 만든 사람</a> · <time datetime="2026-12-23">2026년 12월 23일</time></p>
+<p>소심한 응징에서 사진을 고르면 몇 초 뒤 그 얼굴이 말랑한 3D 머리 위에 올라가 있습니다. 그 몇 초 동안 브라우저 안에서 벌어지는 일을 순서대로 적었습니다. 숫자는 지금 사이트에서 돌아가는 코드에서 그대로 가져왔습니다.</p>
+<figure><img src="/img/head-before.jpg" alt="사진을 넣기 전의 기본 얼굴" width="960" height="640" loading="lazy"><figcaption>사진을 넣기 전의 기본 얼굴</figcaption></figure>
+<h2>조건 하나: 사진은 기기 밖으로 나가지 않는다</h2>
+<p>남의 얼굴을 다루는 놀이라서, 사진을 서버로 보내는 구조는 처음부터 뺐습니다. 대신 얼굴 인식 모델을 사용자의 브라우저로 내려보냅니다. 라이브러리와 모델을 합쳐 약 2MB이고, 첫 사진을 고를 때 한 번만 받습니다. 첫 사진만 느리고 두 번째부터 빠른 이유가 이것입니다.</p>
+<h2>1단계: 얼굴에서 점 68개 찾기</h2>
+<p>큰 사진은 긴 변을 1,600픽셀로 줄입니다. 한 번에 줄이면 거칠어져서, 절반씩 여러 번 나눠 줄입니다. 그다음 얼굴 위치를 찾고, 턱선·눈썹·눈·코·입을 따라 점 68개를 찍습니다. 두 눈의 중심을 이은 선으로 고개가 기운 각도를 재고, 눈 사이 거리로 크기를 맞춥니다.</p>
+<h2>2단계: 얼굴 전체가 아니라 이목구비만 오리기</h2>
+<p>얼굴을 통째로 붙이면 턱선과 배경이 따라와서 가면을 쓴 것처럼 보입니다. 그래서 눈썹·눈·코·입이 있는 가운데 부분만 오리고 가장자리를 34픽셀 폭으로 흐리게 녹였습니다.</p>
+<p>그래도 경계가 보였습니다. 사진 속 조명과 3D 머리의 피부색이 다르기 때문입니다. 해결책은 사진을 아주 흐리게 만든 복사본을 하나 더 두는 것이었습니다. 흐린 복사본에는 조명과 전체 색만 남으니, 그 차이를 머리 피부색 쪽으로 절반만 끌어당깁니다. 주름이나 눈썹 같은 세부는 그대로 두고 색만 맞춰집니다.</p>
+<h2>3단계: 평평한 사진에 코 세우기</h2>
+<p>머리는 점 약 2만 3천 개로 된 공입니다. 거기에 사진만 입히면 코가 납작합니다. 그래서 68개 점의 위치를 이용해 코끝과 입술, 턱은 조금 밀어 올리고 눈 주변은 살짝 눌렀습니다. 옆에서 빛을 받으면 그제야 얼굴처럼 보입니다.</p>
+<h2>4단계: 사진이 울상을 짓게 하기</h2>
+<p>표정은 사진을 새로 그리는 게 아니라 잡아당겨서 만듭니다. 68개 점에 눈꺼풀, 입 주변, 바깥 테두리 점을 더해 얼굴을 삼각형 조각으로 나눕니다. 눈썹 안쪽 점을 올리면 걱정하는 얼굴, 입꼬리 점을 내리면 울상이 됩니다. 모든 조각을 매번 다시 그리면 휴대폰이 버거워하므로, 0.3픽셀 넘게 움직인 조각만 그립니다.</p>
+<figure><img src="/img/head-after.jpg" alt="뿅망치 아홉 대 뒤. 눈썹이 처지고 눈물이 맺힌다" width="960" height="640" loading="lazy"><figcaption>뿅망치 아홉 대 뒤. 눈썹이 처지고 눈물이 맺힌다</figcaption></figure>
+<p>표정은 맞은 정도에 따라 네 단계로 바뀝니다. 많이 때려도 다치는 묘사는 없고, 더 불쌍하고 우스워질 뿐입니다.</p>
+<h2>되돌린 것: 사실적인 만화 얼굴</h2>
+<p>12월 6일 오후 4시 29분, 사진이 없을 때 나오는 기본 얼굴을 사실적으로 바꿔 올렸습니다. 주름, 홍조, 식은땀까지 그렸습니다. 그리고 4시 46분에 원래의 동그란 얼굴로 되돌렸습니다. 17분짜리 업데이트였던 셈입니다.</p>
+<p>사진 얼굴에 넣은 주름과 홍조는 그대로 남겼습니다. 되돌린 건 만화 얼굴뿐입니다. 그래서 지금은 사진을 넣으면 섬세하게, 안 넣으면 단순하게 반응합니다. 같은 변경이라도 어느 얼굴에 넣느냐에 따라 남길지 말지가 갈렸습니다.</p>
+<h2>아직 못 푼 것</h2>
+<ul>
+<li>옆얼굴과 고개를 푹 숙인 사진은 잘 못 찾습니다. 못 찾으면 사진 가운데를 그대로 붙이고 슬라이더로 맞추게 했습니다.</li>
+<li>안경은 얼굴의 일부로 붙어서, 눈을 감을 때 안경테도 함께 휩니다.</li>
+<li>오래된 휴대폰은 3D 머리와 얼굴 인식을 함께 돌릴 때 잠깐 멈출 수 있습니다.</li>
+</ul>
+<div class="tip">잘 나오는 사진은 정면, 밝은 곳, 얼굴이 크게 나온 한 명 사진입니다. 단체 사진이라면 얼굴만 잘라서 넣어 보세요.</div>
+<p>소리를 만든 이야기는 <a href="making-sound.html">2편</a>에 있습니다.</p>
+<h2>참고한 자료</h2>
+<ul class="soft"><li><a href="https://github.com/justadudewhohacks/face-api.js" rel="noopener">face-api.js — TinyFaceDetector / 68-point landmarks</a></li><li><a href="https://threejs.org/" rel="noopener">three.js</a></li></ul>
+<h2>이어서 읽기</h2>
+<div class="list"><a href="making-sound.html"><b>녹음 파일 하나 없이 "뿅" 소리 만들기</b><span>소심한 응징 제작기 2편. 효과음 40여 개를 녹음 없이 코드로 만든 방법과, 아이폰에서 소리가 안 나던 문제를 잡은 과정.</span></a><a href="stress-games.html"><b>때리면 화가 풀릴까? 때리는 게임 만든 사람이 찾아본 연구</b><span>연구 154편을 모아 보니 샌드백 때리기는 화를 줄이지 못했습니다. 그럼 때리는 게임은 뭘까요. 불리한 결과까지 그대로 적었습니다.</span></a><a href="why-popping-feels-good.html"><b>뽁뽁이는 왜 터뜨릴수록 기분이 좋을까: 서로 반대인 두 연구</b><span>뽁뽁이를 터뜨리면 차분해진다는 1992년 연구와, 오히려 불안이 높았다는 1994년 연구. 그리고 여드름이 볼살 속에 파묻혔던 버그 이야기.</span></a></div>
+<a class="cta" href="../">소심한 응징 해보기</a>
+</main>
+<footer><a href="../about.html">서비스 소개</a> · <a href="../terms.html">이용약관</a> · <a href="../privacy.html">개인정보처리방침</a> · <a href="mailto:minkyung10271@gmail.com">문의 minkyung10271@gmail.com</a><br>© 2026 소심한 응징. 피 안 나는 스트레스 해소.</footer>
+</body>
+</html>

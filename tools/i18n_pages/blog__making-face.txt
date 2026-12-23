@@ -1,0 +1,111 @@
+@@en
+TITLE: How one photo becomes a squishy 3D head — Petty Revenge
+DESC: Making of Petty Revenge, part 1. Wrapping a face onto a 3D head without the photo ever leaving your browser, plus one update that lasted 17 minutes.
+<p><a href="./">← Stress Stories</a></p>
+<h1>How one photo becomes a squishy 3D head</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">By the maker of Petty Revenge</a> · <time datetime="2026-12-23">December 23, 2026</time></p>
+<p>Pick a photo in Petty Revenge and a few seconds later that face is sitting on a squishy 3D head. Here is what your browser does in those seconds, in order. The numbers come straight from the code running on this site.</p>
+<figure><img src="/img/head-before.jpg" alt="The default face, before any photo" width="960" height="640" loading="lazy"><figcaption>The default face, before any photo</figcaption></figure>
+<h2>One rule: the photo never leaves your device</h2>
+<p>This is a toy that handles other people's faces, so sending photos to a server was ruled out from the start. Instead, the face detection model is sent to you. Library and model together are about 2MB, downloaded once when you choose your first photo. That is why the first photo is slow and the second is quick.</p>
+<h2>Step 1: find 68 points</h2>
+<p>Large photos are shrunk to 1,600 pixels on the long side. Doing that in one jump looks rough, so it happens in several halvings. Then the face is located and 68 points are placed along the jaw, brows, eyes, nose and mouth. The line between the eyes gives the tilt of the head, and the distance between them gives the size.</p>
+<h2>Step 2: cut out the features, not the whole face</h2>
+<p>Paste the entire face and the jawline and background come along, so it looks like a mask. Only the middle part with brows, eyes, nose and mouth is kept, and its edge is feathered over 34 pixels.</p>
+<p>A seam still showed, because the light in the photo never matches the skin of the 3D head. The fix was a second, heavily blurred copy of the photo. Blur leaves only lighting and overall colour, so that difference gets pulled halfway toward the head's skin tone. Fine detail such as brows and creases stays put.</p>
+<h2>Step 3: give a flat photo a nose</h2>
+<p>The head is a sphere of roughly 23,000 points. With only a photo on it, the nose is flat. The 68 points are used to push out the nose tip, lips and chin and to press in the eye area slightly. Once light hits it from the side, it finally reads as a face.</p>
+<h2>Step 4: make a photo pout</h2>
+<p>Expressions are made by stretching the photo, not redrawing it. Extra points for the eyelids, mouth and outer frame are added, and the face is split into triangles. Raise the inner brow points and it looks worried; lower the mouth corners and it pouts. Redrawing every triangle each time is heavy on phones, so only those that moved more than 0.3 pixels are drawn.</p>
+<figure><img src="/img/head-after.jpg" alt="After nine hits with the squeaky hammer: drooping brows and tears" width="960" height="640" loading="lazy"><figcaption>After nine hits with the squeaky hammer: drooping brows and tears</figcaption></figure>
+<p>The face moves through four stages as the hits add up. It never looks injured, only sorrier and sillier.</p>
+<h2>The update I took back</h2>
+<p>At 4:29 pm on December 6, the default face went live in a realistic style with wrinkles, flushed cheeks and cold sweat. At 4:46 pm it was the round cartoon again. That version lasted 17 minutes.</p>
+<p>The wrinkles and blush stayed on photo faces; only the cartoon face was rolled back. So today a photo reacts in fine detail and the default face stays simple. The same change was worth keeping on one face and not on the other.</p>
+<h2>Still unsolved</h2>
+<ul>
+<li>Profiles and heads bowed low are often missed. When that happens, the middle of the photo is used and you line it up with sliders.</li>
+<li>Glasses are treated as part of the face, so the frames bend when the eyes close.</li>
+<li>Older phones may freeze briefly while running the 3D head and face detection together.</li>
+</ul>
+<div class="tip">Best results: one person, facing the camera, in good light, with the face large in the frame. For group photos, crop to a single face first.</div>
+<p>The sounds have their own story in <a href="making-sound.html">part 2</a>.</p>
+<h2>Sources</h2>
+<ul class="soft"><li><a href="https://github.com/justadudewhohacks/face-api.js" rel="noopener">face-api.js — TinyFaceDetector / 68-point landmarks</a></li><li><a href="https://threejs.org/" rel="noopener">three.js</a></li></ul>
+<h2>Read next</h2>
+<div class="list"><a href="making-sound.html"><b>Making a "boink" without a single recording</b><span>Making of Petty Revenge, part 2. How 40-plus sound effects are built in code, and how the silent iPhone problem was tracked down.</span></a><a href="stress-games.html"><b>Does hitting things calm you down? A hitting-game maker checks</b><span>Across 154 studies, hitting a bag did not reduce anger. So what is a hitting game good for? The unflattering results are included.</span></a><a href="why-popping-feels-good.html"><b>Why is popping bubble wrap so satisfying? Two studies that disagree</b><span>A 1992 study found popping bubble wrap calming. A 1994 study found the opposite. Plus: the bug that buried our pimples inside the cheek.</span></a></div>
+<a class="cta" href="../">Try Petty Revenge</a>
+@@ja
+TITLE: 写真1枚がぷにぷにの3D頭になるまで — ささやかな仕返し
+DESC: 「ささやかな仕返し」制作記その1。写真を端末の外に出さずに3Dの頭へかぶせる仕組みと、17分で元に戻した失敗の話。
+<p><a href="./">← ストレスのはなし</a></p>
+<h1>写真1枚がぷにぷにの3D頭になるまで</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">文・「ささやかな仕返し」の作者</a> · <time datetime="2026-12-23">2026年12月23日</time></p>
+<p>写真を選ぶと、数秒後にはその顔がぷにぷにの3D頭に乗っています。その数秒間にブラウザの中で起きていることを、順番に書きました。数字はいまこのサイトで動いているコードからそのまま取っています。</p>
+<figure><img src="/img/head-before.jpg" alt="写真を入れる前の基本の顔" width="960" height="640" loading="lazy"><figcaption>写真を入れる前の基本の顔</figcaption></figure>
+<h2>条件はひとつ：写真を端末の外に出さない</h2>
+<p>他人の顔を扱う遊びなので、写真をサーバーに送る作りは最初から外しました。代わりに、顔認識モデルのほうを利用者のブラウザへ届けます。ライブラリとモデルを合わせて約2MB、最初の写真を選んだときに一度だけ読み込みます。1枚目だけ遅く、2枚目から速いのはこのためです。</p>
+<h2>ステップ1：68個の点を見つける</h2>
+<p>大きな写真は長辺を1,600ピクセルに縮めます。一気に縮めると粗くなるので、半分ずつ何回かに分けます。次に顔の位置を探し、あご・眉・目・鼻・口に沿って68個の点を打ちます。両目を結ぶ線で傾きを、目と目の距離で大きさを合わせます。</p>
+<h2>ステップ2：顔全体ではなく目鼻口だけを切り抜く</h2>
+<p>顔を丸ごと貼ると、輪郭や背景までついてきてお面のようになります。そこで眉・目・鼻・口のある中央だけを残し、縁を34ピクセルの幅でぼかしました。</p>
+<p>それでも境目は見えました。写真の照明と3D頭の肌色が違うからです。解決策は、強くぼかした写真のコピーをもう1枚使うことでした。ぼかすと照明と全体の色だけが残るので、その差を頭の肌色のほうへ半分だけ寄せます。眉やしわなどの細部はそのままです。</p>
+<h2>ステップ3：平らな写真に鼻を立てる</h2>
+<p>頭は約2万3千個の点でできた球です。写真を貼っただけでは鼻がぺたんこなので、68個の点をもとに鼻先・唇・あごを少し押し出し、目のまわりを少しへこませました。横から光が当たると、ようやく顔らしく見えます。</p>
+<h2>ステップ4：写真にべそをかかせる</h2>
+<p>表情は描き直すのではなく、写真を引っぱって作ります。まぶた・口のまわり・外枠の点を足して、顔を三角形に分けます。眉の内側を上げると困り顔、口角を下げるとべそかき顔です。毎回すべてを描くとスマホには重いので、0.3ピクセルより大きく動いた三角形だけを描きます。</p>
+<figure><img src="/img/head-after.jpg" alt="ピコピコハンマー9発後。眉が下がり、涙がたまる" width="960" height="640" loading="lazy"><figcaption>ピコピコハンマー9発後。眉が下がり、涙がたまる</figcaption></figure>
+<p>表情は叩かれた量に応じて4段階で変わります。けがの描写はなく、どんどん情けなく、おかしくなるだけです。</p>
+<h2>元に戻したもの：リアルな基本の顔</h2>
+<p>12月6日の午後4時29分、写真がないときの基本の顔を、しわ・赤み・冷や汗まで描いたリアルなものに替えて公開しました。そして4時46分、元の丸い顔に戻しました。17分だけのアップデートです。</p>
+<p>写真の顔に入れたしわや赤みは残しました。戻したのはマンガの顔だけです。だから今は、写真を入れると細かく、入れなければ単純に反応します。同じ変更でも、どちらの顔に入れるかで残すかどうかが分かれました。</p>
+<h2>まだ解けていないこと</h2>
+<ul>
+<li>横顔や深くうつむいた写真は見つけにくいです。その場合は写真の中央を貼り、スライダーで合わせます。</li>
+<li>メガネは顔の一部として貼られるので、目を閉じるとフレームも曲がります。</li>
+<li>古いスマホでは、3D頭と顔認識を同時に動かすとき一瞬止まることがあります。</li>
+</ul>
+<div class="tip">きれいに仕上がるのは、正面・明るい場所・顔が大きく写った一人の写真です。集合写真は顔だけ切り抜いてから使ってください。</div>
+<p>音作りの話は<a href="making-sound.html">その2</a>にあります。</p>
+<h2>参考資料</h2>
+<ul class="soft"><li><a href="https://github.com/justadudewhohacks/face-api.js" rel="noopener">face-api.js — TinyFaceDetector / 68-point landmarks</a></li><li><a href="https://threejs.org/" rel="noopener">three.js</a></li></ul>
+<h2>続けて読む</h2>
+<div class="list"><a href="making-sound.html"><b>録音ファイルなしで「ピコッ」を作る</b><span>「ささやかな仕返し」制作記その2。40以上の効果音をコードだけで作った方法と、iPhoneで音が出なかった問題を突き止めるまで。</span></a><a href="stress-games.html"><b>叩けば怒りは消える？叩くゲームの作者が研究を調べてみた</b><span>154本の研究をまとめると、サンドバッグ叩きは怒りを減らしていませんでした。では叩くゲームは何なのか。不利な結果もそのまま書きます。</span></a><a href="why-popping-feels-good.html"><b>プチプチはなぜつぶすほど気持ちいい？正反対の2つの研究</b><span>プチプチをつぶすと落ち着くという1992年の研究と、逆に不安が高かったという1994年の研究。そしてニキビが頬に埋もれていたバグの話。</span></a></div>
+<a class="cta" href="../">「ささやかな仕返し」で遊ぶ</a>
+@@zh
+TITLE: 一张照片是怎么变成软软的3D头的 — 小小报复
+DESC: "小小报复"制作记第一篇：照片不离开浏览器，也能贴到3D头上；还有一次只活了17分钟的更新。
+<p><a href="./">← 压力小故事</a></p>
+<h1>一张照片是怎么变成软软的3D头的</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">文 · 小小报复的作者</a> · <time datetime="2026-12-23">2026年12月23日</time></p>
+<p>在"小小报复"里选一张照片，几秒后那张脸就出现在软软的3D头上了。这几秒里浏览器做了什么，下面按顺序写出来。文中的数字都直接取自本站正在运行的代码。</p>
+<figure><img src="/img/head-before.jpg" alt="放照片之前的默认脸" width="960" height="640" loading="lazy"><figcaption>放照片之前的默认脸</figcaption></figure>
+<h2>唯一的条件：照片不离开你的设备</h2>
+<p>这个小玩具处理的是别人的脸，所以一开始就排除了把照片传到服务器的做法，改为把人脸识别模型送到用户的浏览器里。程序库加模型约2MB，只在选第一张照片时下载一次。所以第一张慢，第二张起就快了。</p>
+<h2>第一步：找出68个点</h2>
+<p>大照片会先把长边缩到1600像素。一次缩到位会很粗糙，所以每次缩一半，分几次完成。然后定位人脸，沿着下巴、眉毛、眼睛、鼻子和嘴标出68个点。两眼连线用来判断头歪了多少，两眼距离用来确定大小。</p>
+<h2>第二步：只剪五官，不剪整张脸</h2>
+<p>整张脸贴上去，脸型轮廓和背景也会跟过来，看着像戴了面具。所以只保留眉眼鼻口所在的中间部分，边缘用34像素的宽度虚化。</p>
+<p>但接缝还是看得出来，因为照片里的光线和3D头的肤色不一样。解决办法是再准备一份模糊得很厉害的副本。模糊之后只剩下光线和整体颜色，把这部分差异往头部肤色拉近一半，眉毛、细纹等细节保持不变。</p>
+<h2>第三步：给平面照片立起鼻子</h2>
+<p>这颗头是由大约2.3万个点组成的球。只贴照片的话鼻子是扁的，所以利用那68个点，把鼻尖、嘴唇、下巴稍微往外推，眼睛周围稍微往里压。侧面打上光，才终于像一张脸。</p>
+<h2>第四步：让照片露出哭相</h2>
+<p>表情不是重新画的，而是把照片拉伸出来的。再加上眼皮、嘴周和外框的点，把脸分成许多三角形。抬高眉头就是担心，压低嘴角就是委屈。每次全部重画手机吃不消，所以只画移动超过0.3像素的三角形。</p>
+<figure><img src="/img/head-after.jpg" alt="挨了九下玩具锤之后：眉毛耷拉，眼泪汪汪" width="960" height="640" loading="lazy"><figcaption>挨了九下玩具锤之后：眉毛耷拉，眼泪汪汪</figcaption></figure>
+<p>表情会随着挨打的程度分四个阶段变化。没有受伤的画面，只会越来越可怜、越来越好笑。</p>
+<h2>撤回的更新：写实版默认脸</h2>
+<p>12月6日下午4点29分，默认脸换成了写实风格，连皱纹、红晕、冷汗都画了。4点46分，又改回了原来的圆脸。这次更新只活了17分钟。</p>
+<p>加在照片脸上的皱纹和红晕保留了下来，撤回的只有卡通脸。所以现在放了照片，反应就细腻；不放照片，就保持简单。同样的改动，放在哪张脸上，决定了它去还是留。</p>
+<h2>还没解决的问题</h2>
+<ul>
+<li>侧脸和低头的照片常常识别不出来。这时会直接用照片中间部分，再用滑块对齐。</li>
+<li>眼镜会被当成脸的一部分，闭眼时镜框也跟着弯。</li>
+<li>旧手机同时运行3D头和人脸识别时，可能会卡一下。</li>
+</ul>
+<div class="tip">效果最好的照片：单人、正脸、光线充足、脸够大。合影请先裁出一张脸再用。</div>
+<p>声音的制作过程在<a href="making-sound.html">第二篇</a>。</p>
+<h2>参考资料</h2>
+<ul class="soft"><li><a href="https://github.com/justadudewhohacks/face-api.js" rel="noopener">face-api.js — TinyFaceDetector / 68-point landmarks</a></li><li><a href="https://threejs.org/" rel="noopener">three.js</a></li></ul>
+<h2>接着读</h2>
+<div class="list"><a href="making-sound.html"><b>不用一段录音，做出"啵"的一声</b><span>"小小报复"制作记第二篇：40多个音效全靠代码生成，以及iPhone没有声音的问题是怎么查出来的。</span></a><a href="stress-games.html"><b>打一顿就能消气吗？做打人游戏的人去查了研究</b><span>汇总154项研究后发现，打沙袋并不能减少怒气。那打人的小游戏算什么？对本站不利的结果也照实写出来。</span></a><a href="why-popping-feels-good.html"><b>捏气泡膜为什么越捏越爽？两项结论相反的研究</b><span>1992年的研究说捏气泡膜让人平静，1994年的研究却相反。还有我们痘痘被埋进脸颊里的那个bug。</span></a></div>
+<a class="cta" href="../">去玩小小报复</a>

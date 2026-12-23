@@ -1,0 +1,111 @@
+CAT: practice
+SRC: Kross, Ayduk & Mischel (2005), Psychological Science 16(9) | https://pubmed.ncbi.nlm.nih.gov/16137257/
+SRC: Kjærvik & Bushman (2024), Clinical Psychology Review 109 | https://pubmed.ncbi.nlm.nih.gov/38518585/
+@@ko
+TITLE: 화났을 때 바로 답장하지 않는 법: 10분 규칙과 문장 예시
+DESC: 화난 채로 보낸 메시지는 지우기 어렵습니다. 10분을 버티는 순서와, 보내기 전후 메시지 비교, 바로 쓸 수 있는 시간 벌기 문장을 모았습니다.
+"이건 지금 말해야 해." 화가 났을 때 드는 이 확신은 자주 빗나갑니다. 그래서 규칙을 하나만 정합니다. 10분 동안은 아무것도 보내지 않는다. 10분은 과학이 정해 준 숫자가 아닙니다. 업무 중에도 기다릴 수 있고, 첫 흥분이 한풀 꺾일 만한 시간이라 골랐습니다.
+## 먼저 시간을 버는 문장
+막상 화가 나면 이런 말도 떠오르지 않습니다. 하나 골라 휴대폰 단축어에 넣어 두세요.
+- 상사에게: "확인했습니다. 정리해서 3시까지 답드리겠습니다."
+- 동료에게: "지금 회의 중이라 끝나고 볼게요."
+- 연인이나 가족에게: "지금 답하면 말이 세게 나갈 것 같아. 저녁에 얘기하자."
+- 얼굴을 보고 있을 때: "잠깐만 생각하고 말할게요."
+공통점은 언제 다시 답할지를 말한다는 것입니다. 아무 말 없이 사라지면 상대는 무시당했다고 느낄 수 있습니다.
+## 10분 쓰는 법
+처음 3분은 몸을 가라앉힙니다. 숨을 길게 내쉬고 자리를 옮깁니다. 화를 줄이는 데는 흥분을 낮추는 쪽이 효과적이라는 분석이 있습니다.
+다음 4분은 보내지 않을 답장을 씁니다. 메신저 입력창이 아니라 메모장에 쓰세요. 입력창에 쓰면 실수로 보낼 수 있습니다.
+마지막 3분은 한 발 떨어져서 봅니다. 한 실험에서 화난 일을 떠올리게 했더니, 자기 눈으로 다시 겪는 것보다 남의 일처럼 떨어져 바라보며 이유를 생각할 때 감정이 덜 끓어올랐습니다. "민수가 이 메시지를 받았다면 뭐라고 말해 줄까?"처럼 이름을 바꿔 물어보면 쉽습니다.
+## 보내기 전과 후
+상황 예시: 내가 만든 자료가 말도 없이 바뀐 채 발표됐다.
+- 바로 보낸 답장: "제 자료 왜 마음대로 바꾸셨어요? 진짜 어이가 없네요."
+- 10분 뒤 답장: "오늘 발표 자료에서 제 파트 숫자가 바뀌어 있었어요. 질문을 받고 답을 못 했습니다. 다음엔 수정 전에 알려 주세요."
+뒤의 답장이 더 약한 게 아닙니다. 무슨 일이 있었고, 어떤 문제가 생겼고, 무엇을 원하는지가 들어 있어서 상대가 빠져나갈 곳이 적습니다. 순서는 사실, 영향, 부탁입니다.
+## 보내기 전 세 가지 질문
+- 이 메시지를 다른 사람이 캡처해서 봐도 괜찮은가?
+- 추측이 섞여 있지 않은가? "일부러 그러셨죠"는 추측입니다.
+- 원하는 게 한 문장으로 적혀 있는가?
+> 셋 중 하나라도 걸리면 10분을 한 번 더 씁니다. 다음 날 아침까지 미뤄도 되는 일이 생각보다 많습니다.
+## 기다리면 안 되는 경우
+안전 문제나 마감이 걸린 일은 바로 답해야 합니다. 그럴 땐 감정은 빼고 필요한 사실만 먼저 보내고, 서운한 이야기는 따로 하세요. 위협이나 괴롭힘을 받고 있다면 예의 있는 답장을 고민할 때가 아닙니다. 기록을 남기고 도움을 요청하세요.
+@@en
+TITLE: How not to reply while angry: the 10-minute rule, with examples
+DESC: Messages sent in anger are hard to take back. How to spend ten minutes, before-and-after replies, and ready-made lines that buy you time.
+"I have to say this right now." When you are angry, that certainty is often wrong. So keep one rule: send nothing for ten minutes. Ten is not a number science handed down. I picked it because you can wait that long even at work, and the first surge usually eases by then.
+## First, lines that buy time
+When you are angry these will not come to you. Pick one and save it as a phone shortcut.
+- To your boss: "Got it. I'll put my thoughts together and reply by 3."
+- To a colleague: "In a meeting now, I'll look at it right after."
+- To a partner or family: "If I answer now it'll come out harsh. Let's talk tonight."
+- Face to face: "Give me a second to think before I answer."
+Each one says when you will come back. Vanish without a word and the other person may feel ignored.
+## How to spend the ten minutes
+The first three are for your body. Breathe out long and move somewhere else. Lowering arousal is what a large review found to reduce anger.
+The next four are for the reply you will not send. Write it in a notes app, never in the chat box, where a slip of the thumb sends it.
+The last three are for stepping back. In one experiment, people recalled something that had angered them. Emotions boiled up less when they watched it from a distance and asked why, compared with reliving it through their own eyes. Swapping names helps: "If Alex got this message, what would I tell Alex?"
+## Before and after
+Example: your slides were changed without a word and then presented.
+- Sent at once: "Why did you mess with my slides? Unbelievable."
+- Ten minutes later: "The numbers in my part were changed in today's deck. I got a question and couldn't answer it. Please tell me before editing next time."
+The second one is not weaker. It says what happened, what it caused and what you want, which leaves less room to dodge. The order is fact, effect, request.
+## Three questions before you send
+- Would I be fine with someone else seeing a screenshot of this?
+- Is there guesswork in it? "You did it on purpose" is a guess.
+- Is what I want written in one sentence?
+> If any answer bothers you, take another ten minutes. More things can wait until morning than you would think.
+## When not to wait
+Safety issues and deadlines need an answer now. Send only the facts first and raise your feelings separately. If you are being threatened or harassed, this is not the time to polish a polite reply. Keep records and ask for help.
+@@ja
+TITLE: 怒ったときにすぐ返信しない方法：10分ルールと例文
+DESC: 怒ったまま送ったメッセージは取り消しにくいもの。10分の過ごし方、返信のビフォー・アフター、時間をかせぐ例文をまとめました。
+「これは今言わなきゃ」。怒ったときのこの確信は、よく外れます。だからルールをひとつだけ。10分間は何も送らない。10分は科学が決めた数字ではありません。仕事中でも待てて、最初の興奮が少し収まる長さとして選びました。
+## まず、時間をかせぐ文
+怒っているときは、こんな言葉も浮かびません。ひとつ選んで、スマホの単語登録に入れておきましょう。
+- 上司に：「確認しました。整理して3時までにお返事します」
+- 同僚に：「今会議中なので、終わったら見ますね」
+- 恋人や家族に：「今返すとキツい言い方になりそう。夜に話そう」
+- 対面なら：「少し考えてから話します」
+共通点は、いつ返事するかを伝えていることです。黙って消えると、相手は無視されたと感じるかもしれません。
+## 10分の使い方
+最初の3分は体を落ち着かせます。長く息を吐き、場所を変えます。怒りを減らすには興奮を下げるほうが効果的だという分析があります。
+次の4分は、送らない返信を書きます。チャットの入力欄ではなくメモ帳に。入力欄だと、うっかり送ってしまいます。
+最後の3分は一歩離れて見ます。ある実験で腹の立った出来事を思い出してもらったところ、自分の目でもう一度体験するより、他人事のように離れて理由を考えたほうが、感情が沸き立ちにくいという結果でした。「友だちがこのメッセージを受け取ったら、何と言ってあげる？」と置き換えると簡単です。
+## 送る前と後
+例：自分の作った資料が、断りなく変えられて発表された。
+- すぐ送った返信：「なんで勝手に変えたんですか？ありえないです」
+- 10分後の返信：「今日の資料で、私の担当部分の数字が変わっていました。質問されて答えられませんでした。次は修正前に教えてください」
+後のほうが弱いわけではありません。何が起き、何に困り、どうしてほしいかが入っているので、相手は言い逃れしにくくなります。順番は、事実・影響・お願いです。
+## 送る前の3つの質問
+- 誰かにスクリーンショットを見られても平気か？
+- 推測が混ざっていないか？「わざとですよね」は推測です。
+- してほしいことが一文で書いてあるか？
+> ひとつでも引っかかったら、もう10分。翌朝まで延ばしていいことは、思ったより多いものです。
+## 待ってはいけないとき
+安全や締め切りに関わることは、すぐ返事が必要です。まず事実だけを送り、気持ちの話は別にしましょう。脅しや嫌がらせを受けているなら、丁寧な返信を考えている場合ではありません。記録を残し、助けを求めてください。
+@@zh
+TITLE: 生气时怎样忍住不马上回复：10分钟规则与例句
+DESC: 生气时发出的消息很难收回。这里有10分钟的用法、发送前后的对比，以及可以直接用的缓兵之计。
+"这话必须现在说。"生气时的这种确信，常常是错的。所以只定一条规则：10分钟内什么都不发。10分钟不是科学规定的数字，之所以选它，是因为上班时也等得起，而且最初那股劲通常会缓下来一些。
+## 先准备好争取时间的话
+真生气时，这些话根本想不起来。挑一句，存进手机的快捷短语里。
+- 对上司："收到，我整理一下，3点前回复您。"
+- 对同事："现在在开会，结束后看。"
+- 对恋人或家人："现在回的话语气会很冲，晚上再聊。"
+- 面对面时："让我想一下再说。"
+共同点是都说了什么时候再回复。一声不吭地消失，对方可能会觉得被无视。
+## 10分钟怎么用
+前3分钟让身体平静下来。长长地呼气，换个地方。有大型分析指出，降低兴奋才是减少愤怒的有效方向。
+接下来4分钟，写一条不会发出去的回复。写在备忘录里，不要写在聊天输入框里，手一滑就发出去了。
+最后3分钟，退一步看。在一项实验中，让人回想生气的事，比起用自己的眼睛重新经历一遍，像看别人的事那样拉开距离去想原因，情绪没那么容易沸腾。换个名字问会更容易："如果是朋友收到这条消息，我会怎么劝他？"
+## 发送前和发送后
+举例：自己做的资料被悄悄改掉，还拿去做了汇报。
+- 马上发的："你凭什么乱改我的资料？太离谱了。"
+- 10分钟后发的："今天的资料里，我那部分的数字被改了。有人提问，我答不上来。下次修改前请告诉我一声。"
+后一条并不软弱。发生了什么、造成了什么问题、希望怎样，都写清楚了，对方反而不容易推脱。顺序是：事实、影响、请求。
+## 发送前的三个问题
+- 被别人截图看到也没关系吗？
+- 有没有掺进猜测？"你是故意的吧"就是猜测。
+- 我想要的，有没有用一句话写清楚？
+> 只要有一条过不去，就再等10分钟。能拖到明天早上的事，比想象中多。
+## 不能等的情况
+涉及安全或截止时间的事要马上回。先只发必要的事实，情绪另外再谈。如果正受到威胁或骚扰，就不是斟酌礼貌措辞的时候了，请保留记录并寻求帮助。

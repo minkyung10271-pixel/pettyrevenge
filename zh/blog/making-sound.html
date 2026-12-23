@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>不用一段录音，做出"啵"的一声 — 小小报复</title>
+<meta name="description" content="&quot;小小报复&quot;制作记第二篇：40多个音效全靠代码生成，以及iPhone没有声音的问题是怎么查出来的。">
+<link rel="canonical" href="https://pettyrevenge.kr/zh/blog/making-sound.html">
+<meta property="og:title" content="不用一段录音，做出&quot;啵&quot;的一声 — 小小报复"><meta property="og:description" content="&quot;小小报复&quot;制作记第二篇：40多个音效全靠代码生成，以及iPhone没有声音的问题是怎么查出来的。"><meta property="og:type" content="article">
+<style>
+:root{color-scheme:dark;--bg:#0c0908;--panel:#17110f;--panel2:#1f1714;--ink:#efe4d6;--soft:#a8968a;--line:#2e2420;--red:#d0242c;--red2:#ff4a52;--green:#3ccf7a;--gold:#ffd23a}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% -10%,rgba(160,20,28,.25),transparent 55%),var(--bg);color:var(--ink);font:16px/1.8 "Noto Sans KR",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+header.top{position:sticky;top:0;z-index:10;background:rgba(12,9,8,.85);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.top div{max-width:860px;margin:0 auto;padding:12px 20px;display:flex;flex-wrap:nowrap;gap:16px;align-items:center;overflow-x:auto;scrollbar-width:none}header.top div::-webkit-scrollbar{display:none}header.top a{white-space:nowrap}
+@media(max-width:480px){header.top div{gap:12px;padding:11px 16px}header.top a{font-size:13px}header.top .logo{font-size:17px}}
+header.top .logo{font-weight:900;color:var(--red2);text-decoration:none;font-size:19px;margin-right:auto;letter-spacing:-.02em}
+header.top a{color:var(--ink);text-decoration:none;font-size:14px;opacity:.85}header.top a:hover{opacity:1;color:var(--red2)}
+main{max-width:860px;margin:0 auto;padding:30px 20px 60px}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.25;margin:0 0 8px;letter-spacing:-.02em}
+h2{font-size:22px;margin:44px 0 12px;line-height:1.4;display:flex;align-items:center;gap:10px;letter-spacing:-.01em}
+h2 .n{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--red);color:#fff;font-size:17px;flex:none}
+h3{font-size:17px;margin:22px 0 4px}
+p{margin:0 0 12px}.soft{color:var(--soft);font-size:15px}a{color:var(--red2)}
+ul{padding-left:1.2em}li{margin:4px 0}b{color:#fff}
+.cta{display:inline-block;margin:20px 0 0;padding:14px 26px;border-radius:14px;background:var(--red);color:#fff!important;text-decoration:none;font-weight:800;box-shadow:0 10px 30px -10px rgba(208,36,44,.7)}
+.cta:hover{background:#e02b34}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:24px;align-items:center;margin-bottom:10px}
+.hero img{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;border-radius:20px;border:1px solid var(--line);box-shadow:0 20px 50px -20px #000}
+@media(max-width:700px){.hero{grid-template-columns:1fr}}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px 16px}
+.step .e{font-size:30px;line-height:1}.step b{display:block;margin:8px 0 2px;font-size:17px}.step span{color:var(--soft);font-size:14px;line-height:1.6}
+@media(max-width:600px){.steps{grid-template-columns:1fr}}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px 20px;margin:12px 0}
+.tip{background:linear-gradient(135deg,rgba(60,207,122,.10),rgba(60,207,122,.03));border:1px solid rgba(60,207,122,.3);border-radius:14px;padding:12px 16px;font-size:15px;margin:12px 0}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin:16px 0}
+.tool{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px;transition:transform .15s,border-color .15s}
+.tool:hover{transform:translateY(-2px);border-color:#4a3a33}
+.tool .th{display:flex;align-items:center;gap:10px;margin-bottom:6px}.tool .ic{font-size:26px;width:44px;height:44px;display:grid;place-items:center;border-radius:12px;background:var(--panel2)}
+.tool h3{margin:0;font-size:17px}.tool p{margin:0;font-size:14px;line-height:1.65;color:#d8cabd}
+.tag{display:inline-block;font-size:11px;font-weight:800;padding:2px 8px;border-radius:99px;margin-left:auto}
+.tag.free{background:rgba(60,207,122,.15);color:var(--green)}.tag.ad{background:rgba(208,36,44,.18);color:var(--red2)}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.toc a{padding:7px 13px;border-radius:99px;background:var(--panel);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:14px}
+.toc a:hover{border-color:var(--red)}
+.list a{display:block;padding:16px 18px;margin:10px 0;border-radius:16px;background:var(--panel);border:1px solid var(--line);text-decoration:none;color:var(--ink)}.list a b{display:block;font-size:17px;margin-bottom:2px}.list a span{color:var(--soft);font-size:14px}
+.list a:hover{border-color:var(--red)}
+h3+p{color:#d8cabd}
+footer{max-width:860px;margin:0 auto;padding:24px 20px 40px;border-top:1px solid var(--line);font-size:13px;color:var(--soft)}footer a{color:inherit}
+</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4380247693181950" crossorigin="anonymous"></script>
+
+<style id="fig-css">figure{margin:22px 0}figure img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line)}figcaption{font-size:13px;color:var(--soft);margin-top:6px}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "Petty Revenge", "url": "https://pettyrevenge.kr/about.html"}, "publisher": {"@type": "Organization", "name": "Petty Revenge"}, "image": "https://pettyrevenge.kr/og.png"}</script>
+<link rel="alternate" hreflang="ko" href="https://pettyrevenge.kr/blog/making-sound.html">
+<link rel="alternate" hreflang="en" href="https://pettyrevenge.kr/en/blog/making-sound.html">
+<link rel="alternate" hreflang="ja" href="https://pettyrevenge.kr/ja/blog/making-sound.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://pettyrevenge.kr/zh/blog/making-sound.html">
+<link rel="alternate" hreflang="x-default" href="https://pettyrevenge.kr/blog/making-sound.html">
+<style id="i18n-css">.langsel{font:inherit;font-size:13px;color:var(--ink,#efe4d6);background:transparent;border:1px solid #4a3a33;border-radius:8px;padding:2px 4px;flex:none}.langsel option{color:#000}</style>
+</head>
+<body>
+<header class="top"><div><a class="logo" href="/?lang=zh">小小报复</a><select class="langsel" aria-label="Language" onchange="var v=this.value.split('|');try{localStorage.setItem('lang',v[0])}catch(e){}location.href=v[1]"><option value="ko|https://pettyrevenge.kr/blog/making-sound.html">한국어</option><option value="en|https://pettyrevenge.kr/en/blog/making-sound.html">English</option><option value="ja|https://pettyrevenge.kr/ja/blog/making-sound.html">日本語</option><option value="zh|https://pettyrevenge.kr/zh/blog/making-sound.html" selected>中文</option></select><a href="../guide.html">使用方法</a><a href="../blog/">压力小故事</a><a href="../faq.html">常见问题</a><a href="../about.html">关于</a></div></header>
+<main>
+<p><a href="./">← 压力小故事</a></p>
+<h1>不用一段录音，做出"啵"的一声</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">文 · 小小报复的作者</a> · <time datetime="2026-12-23">2026年12月23日</time></p>
+<p>"小小报复"里没有任何音效录音。玩具锤、拖鞋、打喷嚏，都是你点下去的那一刻由浏览器算出来的。这篇讲讲为什么、又是怎么这样做出40多个声音的，还有在iPhone上卡住的经过。</p>
+<figure><img src="/img/head-hammer.jpg" alt="锤子落下的瞬间，四层声音同时响起" width="960" height="640" loading="lazy"><figcaption>锤子落下的瞬间，四层声音同时响起</figcaption></figure>
+<h2>为什么不用录音</h2>
+<ul>
+<li>轻。不需要下载音频文件。</li>
+<li>每次都不同。同一段录音连放十遍，很快就像机器。用计算的方式，每次都能稍微改变音高。</li>
+<li>容易做得好笑。真实的击打声对这个小玩具来说太沉重了。</li>
+</ul>
+<h2>拆开玩具锤的声音</h2>
+<p>一声"啵"由四层很短的声音叠成。</p>
+<ul>
+<li>吱：0.05秒内从650赫兹跳到1500赫兹，橡胶被压扁的感觉就来自这里。</li>
+<li>颤：再叠加每秒38次的抖动。去掉它就只剩电子音。</li>
+<li>咚：从190赫兹降到70赫兹的低音。不太听得出来，但少了它就没有打中的感觉。</li>
+<li>嚓：极短的一点噪声，让接触的瞬间更清晰。</li>
+</ul>
+<p>整体音高每次在0.85到1.2倍之间变化，所以连着敲也几乎听不到两声一模一样的。</p>
+<h2>拖鞋和镊子有什么不同</h2>
+<p>拖鞋的"啪"主角是噪声，不是音调：从宽广的噪声里只留下中间的高度，放出0.075秒。镊子的"啵儿"正好相反，几乎没有噪声，核心是一个从1100赫兹骤降到160赫兹的音。往上走听着像"啵"，往下掉听着像"噗"。</p>
+<p>弹脑门时，按住手指，滴答声会越来越高、越来越快。不看屏幕也能听出力气在积攒。</p>
+<h2>只有iPhone没声音</h2>
+<p>12月5日晚上，发现iPhone上敲击没有声音，于是7分钟内连续更新了三次。浏览器在用户触碰页面之前会禁止发声，而iPhone的静音开关也会影响网页声音。</p>
+<ul>
+<li>每次触碰屏幕时，都重新唤醒被锁住的声音。</li>
+<li>告诉浏览器本页的声音属于"播放"，不是提示音，这样在支持的版本上静音模式也能响。</li>
+<li>为了应付仍然查不出原因的情况，做了一个诊断画面。上面有两个用不同方式发声的"哔"按钮，哪一种被挡住一看便知。</li>
+</ul>
+<p>诊断画面还会用文字显示声音是否在运行、尝试播放了多少次、出了什么错误。声音问题看不见，把它变得看得见，就能少猜一些。</p>
+<h2>"哎哟"是谁的声音？</h2>
+<p>"好痛！""对不起！"用的是设备自带的朗读语音，所以每台手机都不一样。音量比道具小，语速稍快、音调稍高，听起来更像卡通人物，而不是真的在喊疼的人。</p>
+<div class="tip">没有声音时，先看左上角的声音按钮，点一下屏幕，再试试道具。</div>
+<p>脸是怎么贴上去的，见<a href="making-face.html">第一篇</a>。</p>
+<h2>参考资料</h2>
+<ul class="soft"><li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API" rel="noopener">MDN — Web Audio API</a></li><li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Vibration_API" rel="noopener">MDN — Vibration API</a></li></ul>
+<h2>接着读</h2>
+<div class="list"><a href="making-face.html"><b>一张照片是怎么变成软软的3D头的</b><span>"小小报复"制作记第一篇：照片不离开浏览器，也能贴到3D头上；还有一次只活了17分钟的更新。</span></a><a href="stress-games.html"><b>打一顿就能消气吗？做打人游戏的人去查了研究</b><span>汇总154项研究后发现，打沙袋并不能减少怒气。那打人的小游戏算什么？对本站不利的结果也照实写出来。</span></a><a href="why-popping-feels-good.html"><b>捏气泡膜为什么越捏越爽？两项结论相反的研究</b><span>1992年的研究说捏气泡膜让人平静，1994年的研究却相反。还有我们痘痘被埋进脸颊里的那个bug。</span></a></div>
+<a class="cta" href="/?lang=zh">去玩小小报复</a>
+</main>
+<footer><a href="../about.html">关于我们</a> · <a href="../terms.html">服务条款</a> · <a href="../privacy.html">隐私政策</a> · <a href="mailto:minkyung10271@gmail.com">联系我们 minkyung10271@gmail.com</a><br>© 2026 小小报复。不流血的解压方式。</footer>
+</body>
+</html>

@@ -1,0 +1,115 @@
+CAT: people
+SRC: Kross, Ayduk & Mischel (2005), Psychological Science 16(9) | https://pubmed.ncbi.nlm.nih.gov/16137257/
+SRC: Kross & Ayduk — self-distancing and rumination (review) | https://pmc.ncbi.nlm.nih.gov/articles/PMC2747112
+@@ko
+TITLE: 상사의 한마디가 하루 종일 맴돌 때
+DESC: 같은 말을 계속 곱씹는 것과 정리하는 것은 다릅니다. 한 발 떨어져서 보는 연습, 말을 셋으로 나누는 표, 다시 물어볼 때 쓰는 문장까지.
+"이걸 아직도 못 했어요?" 3초짜리 말이 퇴근길에도, 샤워할 때도 재생됩니다. 그때 못 한 대답이 밤마다 새로 떠오르기도 하죠. 억지로 잊으려 하기보다, 도는 방식을 바꿔 보는 편이 쉽습니다.
+## 곱씹기와 정리는 다르다
+같은 일을 떠올려도 어떤 때는 더 화가 나고 어떤 때는 정리가 됩니다. 2005년 한 실험이 그 차이를 살폈습니다. 화났던 일을 떠올리게 하면서, 한쪽은 그 순간 속으로 다시 들어가게 하고 다른 쪽은 멀리서 구경하듯 보게 했습니다. 이유를 생각할 때 멀리서 본 쪽이 감정이 덜 끓어올랐습니다.
+"왜 그랬지?"라는 질문이 나쁜 게 아니라, 그 장면 한가운데 서서 묻는 게 문제였던 셈입니다.
+## 천장 카메라로 다시 보기
+그 장면을 사무실 천장에 달린 카메라로 본다고 상상합니다. 화면에는 나도 있고 상사도 있습니다. 그리고 나를 이름으로 부르며 설명해 봅니다.
+- 안에서 볼 때: "나를 무능하다고 생각하는 거야. 다들 들었는데."
+- 천장에서 볼 때: "지영은 자료를 내밀고, 팀장은 시계를 보며 말한다. 팀장은 30분 뒤에 발표가 있다."
+상사를 이해해 주자는 게 아닙니다. 안에서는 안 보이던 게 보이는지만 확인하면 됩니다.
+## 한마디를 셋으로 나누기
+들은 말: "생각을 좀 하고 일해요."
+- 쓸 것: 자료에 틀린 숫자가 있었다. 고친다.
+- 물어볼 것: 뭐가 부족했는지 말해 주지 않았다. 확인한다.
+- 버릴 것: 생각이 없다는 평가. 숫자 하나로 할 말이 아니다.
+버릴 것 칸이 비어 있어도 괜찮고, 쓸 것 칸이 비어 있어도 괜찮습니다. 나누는 동안 말이 한 덩어리로 도는 걸 멈추는 게 목적입니다.
+## 다음 날 물어보는 문장
+맴도는 말의 상당수는 뜻이 애매한 말입니다. 짧게 확인하면 끝나기도 합니다.
+- "어제 말씀하신 부분, 숫자 검토를 더 하라는 뜻으로 이해했는데 맞을까요?"
+- "다음 자료에서는 어떤 점을 먼저 보시면 좋을까요?"
+"어제 왜 그렇게 말씀하셨어요?"는 상대를 방어하게 만들기 쉬우니 아껴 두세요.
+## 생각할 시간을 정해 두기
+그래도 떠오르면 "9시에 10분만"처럼 시간을 정해 미룹니다. 그 시간이 되면 정말로 앉아서 위의 세 칸을 씁니다. 막상 앉으면 쓸 말이 별로 없을 때도 있습니다.
+> 하고 싶은 말을 실컷 하고 싶다면 화면 속 기본 얼굴에게 하세요. 다만 끄고 나서 더 화가 나면, 그날은 곱씹기에 가까웠던 겁니다.
+## 말이 아니라 상황이 문제일 때
+한 번의 말실수가 아니라 비슷한 모욕이 계속된다면 내 마음만 정리해서 될 일이 아닙니다. 날짜와 들은 말을 그대로 적어 두고, 믿을 만한 동료나 인사 담당자에게 이야기하세요. 출근 생각만으로 잠을 못 자거나 몸이 아프다면 진료나 상담을 받아 보길 권합니다.
+@@en
+TITLE: When one remark from your boss loops all day
+DESC: Brooding and sorting out are different things. An exercise in stepping back, a three-way split for hurtful remarks, and lines for asking the next day.
+"You still haven't finished this?" It took three seconds, and it replays on the way home and in the shower. The comeback you missed arrives every night. Forcing yourself to forget is hard. Changing how you replay it is easier.
+## Brooding is not sorting
+Thinking about the same event sometimes makes you angrier and sometimes settles it. A 2005 experiment looked at the difference. People recalled something that angered them, either stepping back into the moment or watching from afar. When they asked why, those watching from afar boiled up less.
+So asking "why?" was not the problem. Asking it from the middle of the scene was.
+## Watch it on the ceiling camera
+Picture the scene filmed by a camera on the office ceiling. You are in the picture, and so is your boss. Describe it using your own name.
+- From inside: "He thinks I'm useless, and everyone heard."
+- From the ceiling: "Jamie hands over the file. The manager looks at the clock while speaking. The manager presents in 30 minutes."
+This is not about excusing your boss. Just check whether you can see something you could not see from inside.
+## Split the remark in three
+What was said: "Try thinking before you work."
+- Use: there was a wrong number. Fix it.
+- Ask: they never said what was missing. Find out.
+- Bin: the verdict that you do not think. One number does not justify it.
+Any box may stay empty. The point is that the remark stops circling as one lump while you sort it.
+## Lines for the next day
+Many remarks loop because they were vague. A short check can end it.
+- "About yesterday, I took it to mean I should double-check the figures. Is that right?"
+- "For the next version, what would you like to see first?"
+Save "Why did you say it like that?" for later. It tends to put people on the defensive.
+## Give it an appointment
+If it keeps coming back, postpone it: "Ten minutes at nine." When nine comes, really sit down and fill in the three boxes. Sometimes there is little left to write.
+> If you want to say it all, say it to the default face on screen. If you feel angrier after closing it, that was brooding.
+## When the situation is the problem
+If the insults keep coming, tidying up your own feelings will not be enough. Write down dates and exact words and talk to a colleague you trust or HR. If the thought of work keeps you awake or makes you ill, please see a doctor or counsellor.
+@@ja
+TITLE: 上司のひと言が一日中頭を回るとき
+DESC: くよくよ考えるのと整理するのは別のこと。一歩離れて見る練習、言葉を3つに分ける表、翌日に確認するための例文まで。
+「まだ終わってないの？」。3秒の言葉が、帰り道でもシャワー中でも再生されます。言えなかった返事が毎晩浮かぶことも。無理に忘れるより、再生のしかたを変えるほうが簡単です。
+## くよくよと整理は違う
+同じことを思い出しても、もっと腹が立つときと、整理がつくときがあります。2005年の実験がその違いを調べました。腹が立った出来事を思い出すとき、片方はその瞬間に入り込み、もう片方は遠くから眺めました。理由を考えたとき、遠くから見たほうが感情は沸き立ちにくかったのです。
+「なぜ？」という問いが悪いのではなく、場面の真ん中に立って問うのが問題だったわけです。
+## 天井のカメラで見直す
+その場面を、オフィスの天井のカメラで見ていると想像します。画面には自分も上司もいます。そして自分を名前で呼びながら説明します。
+- 中から見ると：「無能だと思われた。みんなに聞かれた」
+- 天井から見ると：「美咲が資料を渡す。課長は時計を見ながら話す。課長は30分後に発表がある」
+上司を許そうという話ではありません。中からは見えなかったものが見えるか、確かめるだけです。
+## ひと言を3つに分ける
+言われた言葉：「少しは考えて仕事して」
+- 使うもの：資料に間違った数字があった。直す。
+- 聞くもの：何が足りないのか言われていない。確認する。
+- 捨てるもの：考えていないという評価。数字ひとつで言えることではない。
+どの欄が空でもかまいません。分けている間、言葉がひとかたまりで回るのを止めるのが目的です。
+## 翌日に確認する文
+頭を回る言葉の多くは、意味があいまいです。短く確認すれば終わることもあります。
+- 「昨日のお話、数字の確認をもっと、という意味だと理解しましたが、合っていますか？」
+- 「次の資料では、どの点を先にご覧になりたいですか？」
+「昨日はなぜあんな言い方を？」は相手を身構えさせやすいので、取っておきましょう。
+## 考える時間を決めておく
+それでも浮かぶなら「9時に10分だけ」と予約して先送りします。時間が来たら本当に座って、3つの欄を書きます。いざ座ると、書くことがあまりない日もあります。
+> 思いきり言いたいなら、画面の中の基本の顔にどうぞ。ただ、閉じたあとにもっと腹が立つなら、それはくよくよのほうです。
+## 言葉ではなく状況が問題のとき
+一度の失言ではなく、似た侮辱が続くなら、自分の気持ちの整理だけでは足りません。日付と言われた言葉をそのまま書き、信頼できる同僚や人事に話してください。仕事を考えるだけで眠れない、体調が悪くなるという場合は、受診や相談をおすすめします。
+@@zh
+TITLE: 上司的一句话在脑子里转了一整天
+DESC: 反复咀嚼和整理是两回事。这里有退一步看的练习、把话拆成三份的方法，以及第二天用来确认的句子。
+"这个还没做完？"三秒钟的一句话，下班路上、洗澡时都在重播，当时没说出口的反驳每晚都冒出来。与其逼自己忘记，不如换一种重播方式，反而更容易。
+## 反复咀嚼不等于整理
+想起同一件事，有时越想越气，有时却理清了。2005年的一项实验研究了其中的差别：让人回想生气的事，一组重新走进那个瞬间，另一组像旁观者一样从远处看。思考原因时，从远处看的人情绪没那么沸腾。
+所以问题不在于问"为什么"，而在于站在那个场景正中央去问。
+## 用天花板上的摄像头重看一遍
+想象那一幕是办公室天花板上的摄像头拍下来的。画面里有你，也有上司。然后用自己的名字来描述。
+- 从里面看："他觉得我没用，大家都听到了。"
+- 从天花板看："小雨递上资料，组长看着表说话。组长30分钟后要做汇报。"
+这不是要你体谅上司，只是看看能不能发现从里面看不到的东西。
+## 把一句话拆成三份
+听到的话："做事动动脑子。"
+- 有用的：资料里有个数字错了，改掉。
+- 要问的：没说清哪里不够，去确认。
+- 该扔的："没脑子"这个评价，一个数字撑不起这种话。
+哪一栏空着都没关系。目的是在拆分的过程中，让这句话不再整团地打转。
+## 第二天用来确认的句子
+很多在脑子里打转的话，其实是意思含糊。简短确认一下，有时就结束了。
+- "昨天您说的，我理解为要再仔细核对数字，对吗？"
+- "下一版资料，您希望先看到哪部分？"
+"您昨天为什么那样说？"容易让对方防备，先留着别用。
+## 给它约个时间
+还是会想起来的话，就约到"9点，只想10分钟"。到点了真的坐下来，把三栏写完。有时一坐下，反而没什么可写的。
+> 想痛快说一通，就对着屏幕上的默认脸说。但如果关掉之后更气了，那就是在反复咀嚼。
+## 问题不在话，而在处境
+如果不是一次失言，而是类似的羞辱不断发生，光整理自己的心情是不够的。把日期和原话记下来，找信得过的同事或人事谈谈。如果一想到上班就睡不着、身体不舒服，建议去看医生或做咨询。

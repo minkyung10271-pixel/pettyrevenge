@@ -1,0 +1,118 @@
+CAT: people
+SRC: Kushlev & Dunn (2015), Checking email less frequently reduces stress | https://sciencedaily.com/releases/2014/12/141203142644.htm
+@@ko
+TITLE: 단톡방 스트레스 줄이기: 방을 네 종류로 나누는 20분 정리
+DESC: 알림을 다 끌 수는 없을 때. 단톡방을 네 종류로 나눠 정리하는 순서와, 나가기·거절하기·늦은 답장에 쓰는 문장 모음.
+단톡방 스트레스는 큰 사건이 아니라 작은 알림이 쌓여서 생깁니다. 그래서 마음을 다잡기보다 방을 정리하는 게 빠릅니다. 20분만 내서 한 번 정리해 봅시다.
+## 자주 볼수록 피곤하다는 단서
+단톡방을 직접 다룬 연구는 아니지만, 비슷한 실험이 있습니다. 캐나다에서 성인 124명이 한 주는 메일을 하루 세 번만, 다른 한 주는 마음껏 확인했습니다. 세 번만 본 주에 스트레스가 더 낮았습니다. 메일과 메신저가 똑같지는 않아도, 수시로 확인하는 습관이 공짜는 아니라는 단서로는 충분합니다.
+## 방을 네 종류로 나누기
+채팅 목록을 위에서부터 훑으며 하나씩 고릅니다. 한 방에 5초를 넘기지 마세요.
+- 바로 봐야 하는 방: 가족 긴급 연락, 오늘 업무. 알림을 켜 둡니다. 다섯 개를 넘으면 다시 고릅니다.
+- 하루 한두 번 볼 방: 팀 잡담, 친구들. 알림을 끄고 점심과 저녁에 몰아서 봅니다.
+- 있기만 하면 되는 방: 공지, 동호회, 학부모 모임. 알림을 끄고 필요할 때 검색합니다.
+- 나갈 방: 끝난 행사, 몇 달째 조용한 방, 볼 때마다 기분이 상하는 방.
+메신저에 따라 조용히 나가기 기능이 있기도 합니다. 나가기 전에 설정을 확인해 보세요.
+## 나갈 때 쓰는 문장
+- 끝난 모임: "덕분에 잘 마쳤어요. 방 정리 중이라 나갈게요. 다음에 또 봬요!"
+- 친한 사람이 있는 방: "단톡을 줄이는 중이라 나가요. 연락은 개인톡으로 편하게 주세요."
+- 다시 초대됐을 때: "초대 고마워요. 제가 단톡을 잘 못 챙겨서, 필요한 건 따로 알려 주시면 볼게요."
+이유를 길게 쓸수록 변명처럼 보입니다. 두 문장이면 됩니다.
+## 답장 부담 줄이기
+- 늦은 답장에 사과부터 하지 않습니다. "이제 봤어요. 토요일 좋아요!"면 충분합니다.
+- 여럿에게 묻는 질문은 내가 답할 차례인지 먼저 봅니다. 꼭 내가 첫 번째일 필요는 없습니다.
+- 읽었지만 지금 답하기 어려우면 "저녁에 답할게요"를 남깁니다. 읽고 사라지는 것보다 서로 편합니다.
+## 퇴근 후 업무방
+혼자 알림을 끄면 눈치가 보이니 팀에서 약속을 정하는 편이 낫습니다. "저녁 7시 이후엔 급한 일만 전화로, 나머지는 아침에 확인"처럼 급한 일의 통로를 함께 정하는 게 요령입니다. 통로가 있으면 나머지를 마음 놓고 닫을 수 있습니다.
+## 단톡방에서 누가 날카롭게 말했을 때
+보는 사람이 많으면 싸움은 커지기 쉽습니다. 그 자리에서 받아치지 말고 [10분](ten-minute-rule.html)을 쓴 뒤, 할 말은 개인 메시지로 하세요.
+> 단톡방에서 한 사람을 계속 놀리거나, 얼굴 사진을 합성해 올리거나, 나가면 다시 초대해 괴롭힌다면 장난이 아닙니다. 화면을 저장해 두고 학교, 회사, 경찰 등에 도움을 요청하세요. 이 사이트에서 만든 이미지도 그런 데 쓰면 안 됩니다.
+## 한 달 뒤 다시 보기
+방은 다시 늘어납니다. 달력에 한 달 뒤 "단톡 정리 10분"을 적어 두세요. 두 번째는 훨씬 빨리 끝납니다.
+@@en
+TITLE: Less group chat stress: a 20-minute tidy-up in four piles
+DESC: For when you can't mute everything. Sort your chats into four piles, plus short lines for leaving, declining and replying late.
+Group chat stress is rarely one big event. It is small pings piling up. So tidying your chats works faster than toughening up. Set aside 20 minutes and do it once.
+## A clue that checking costs something
+This was not about group chats, but it is close. In Canada, 124 adults checked email just three times a day for one week and as often as they liked for another. Stress was lower in the three-times week. Email and chat are not identical, but it is a fair hint that constant checking is not free.
+## Sort chats into four piles
+Go down your list from the top, no more than five seconds per chat.
+- See right away: family emergencies, today's work. Notifications on. More than five? Choose again.
+- Once or twice a day: team banter, friends. Mute, then catch up at lunch and in the evening.
+- Just be there: announcements, clubs, parents' groups. Mute and search when needed.
+- Leave: finished events, chats silent for months, chats that sour your mood every time.
+Some apps let you leave quietly. Check the settings first.
+## Lines for leaving
+- Finished event: "Thanks, that went well! I'm tidying up my chats, so I'll head out. See you next time."
+- A chat with friends in it: "I'm cutting down on group chats. Message me directly anytime."
+- When re-added: "Thanks for the invite. I'm bad at keeping up with groups, so just ping me if you need me."
+The longer the reason, the more it sounds like an excuse. Two sentences will do.
+## Lighter replies
+- Do not open late replies with an apology. "Just saw this. Saturday works!" is enough.
+- When a question goes to everyone, check whether it is your turn. You need not be first.
+- If you have read it but cannot answer now, leave "I'll reply tonight." It is easier on both sides than vanishing.
+## Work chats after hours
+Muting alone feels awkward, so agree on it as a team: "After 7 pm, call if urgent; the rest waits until morning." The trick is to decide on a channel for urgent things together. Once that exists, everyone can close the rest in peace.
+## When someone is sharp in the group
+Arguments grow with an audience. Do not hit back on the spot. Take [ten minutes](ten-minute-rule.html), then say it in a private message.
+> Mocking one person over and over, posting edited photos of their face, or re-adding them after they leave is not a joke. Save the screens and ask your school, employer or the police for help. Images made on this site must never be used that way.
+## Look again in a month
+Chats multiply. Put "10 minutes: tidy chats" in your calendar a month from now. The second round goes much faster.
+@@ja
+TITLE: グループチャット疲れを減らす：4つに分ける20分の整理
+DESC: 通知を全部は切れない人へ。グループを4種類に分ける手順と、退出・断り・遅い返信に使える短い例文集。
+グループチャットの疲れは、大きな事件ではなく小さな通知の積み重ねです。だから気の持ちようより、整理するほうが早い。20分だけ取って、一度片づけてみましょう。
+## 何度も見るほど疲れるという手がかり
+グループチャットの研究ではありませんが、近い実験があります。カナダで大人124人が、1週間はメールを1日3回だけ、別の週は好きなだけ確認しました。3回だけの週のほうがストレスは低くなりました。メールとチャットは同じではないものの、しょっちゅう確認する習慣がタダではないという手がかりにはなります。
+## 4種類に分ける
+一覧を上から順に見て、ひとつ5秒以内で決めます。
+- すぐ見るグループ：家族の緊急連絡、今日の仕事。通知オン。5つを超えたら選び直し。
+- 1日1、2回見るグループ：チームの雑談、友だち。通知を切り、昼と夜にまとめて。
+- 入っているだけでいいグループ：お知らせ、サークル、保護者会。通知を切り、必要なとき検索。
+- 退出するグループ：終わったイベント、何か月も静かなもの、見るたび気分が悪くなるもの。
+アプリによっては通知なしで退出できます。先に設定を確認しましょう。
+## 退出するときの文
+- 終わった集まり：「おかげさまで無事終わりました。整理中なので抜けますね。またぜひ！」
+- 親しい人がいるグループ：「グループを減らしているので抜けます。連絡は個別に気軽にください」
+- また招待されたとき：「ありがとう。グループをなかなか追えないので、必要なことは個別に教えてもらえると助かります」
+理由は長いほど言い訳に見えます。2文で十分です。
+## 返信の負担を減らす
+- 遅い返信を謝罪から始めない。「今見ました。土曜OKです！」で十分です。
+- みんなへの質問は、自分の番かどうかを先に見る。一番に答える必要はありません。
+- 読んだけれど今は返せないなら「夜に返します」とひと言。黙って消えるより、お互い楽です。
+## 退勤後の仕事グループ
+ひとりで通知を切るのは気まずいので、チームで決めるのがおすすめです。「19時以降、急ぎは電話、それ以外は翌朝」のように、急ぎの連絡手段を一緒に決めるのがコツ。それがあれば、残りは安心して閉じられます。
+## グループで誰かがきつい言い方をしたとき
+見ている人が多いほど、もめごとは大きくなりがちです。その場で言い返さず[10分](ten-minute-rule.html)置いて、言いたいことは個別に伝えましょう。
+> ひとりをからかい続ける、顔写真を加工して載せる、退出しても再招待して嫌がらせをする。それは冗談ではありません。画面を保存し、学校や会社、警察などに相談してください。このサイトで作った画像もそのように使ってはいけません。
+## 1か月後にもう一度
+グループはまた増えます。1か月後のカレンダーに「チャット整理10分」と入れておきましょう。2回目はずっと早く終わります。
+@@zh
+TITLE: 减轻群聊压力：分成四类的20分钟整理法
+DESC: 没法把通知全关掉的人看这里：把群分成四类的步骤，以及退群、婉拒、晚回复时可以用的短句。
+群聊压力往往不是什么大事，而是小小的提醒越积越多。所以与其调整心态，不如整理群，见效更快。抽出20分钟整理一次吧。
+## 看得越勤越累的线索
+这不是直接研究群聊的实验，但很接近。在加拿大，124名成年人一周每天只看三次邮件，另一周想看就看。只看三次的那周压力更低。邮件和聊天软件不完全一样，但足以提示：时时查看的习惯并不是没有代价。
+## 把群分成四类
+从聊天列表最上面往下过，每个群不超过5秒。
+- 要马上看的群：家人紧急联络、当天的工作。开着通知。超过五个就重新选。
+- 一天看一两次的群：同事闲聊、朋友。关掉通知，中午和晚上集中看。
+- 只要在里面就行的群：通知群、社团、家长群。关掉通知，需要时再搜索。
+- 要退的群：已结束的活动、安静了几个月的群、每次看都心情变差的群。
+有些软件可以悄悄退群，退之前先看看设置。
+## 退群时用的句子
+- 活动结束："多亏大家顺利完成了。我在整理群聊，先退啦，下次见！"
+- 有熟人的群："最近在减少群聊，先退了，有事随时私聊我。"
+- 又被拉进去时："谢谢邀请。我不太跟得上群消息，有需要直接私信我就好。"
+理由写得越长，越像借口。两句话就够。
+## 减轻回复的负担
+- 晚回复不必先道歉。"刚看到，周六可以！"就够了。
+- 问所有人的问题，先看看是不是轮到自己。不必总当第一个。
+- 看了但现在不方便回，就留一句"晚上回你"。比已读后消失，双方都轻松。
+## 下班后的工作群
+一个人关通知会不好意思，最好由团队一起约定，比如"晚上7点后急事打电话，其余第二天早上看"。关键是一起定好急事走哪条渠道。有了它，其他的就能安心关掉。
+## 有人在群里说话带刺
+围观的人越多，争吵越容易变大。别当场顶回去，先等[10分钟](ten-minute-rule.html)，要说的话用私聊说。
+> 反复取笑同一个人、把别人的脸P成图发到群里、退群后又被拉回来骚扰，这些都不是玩笑。请保存截图，向学校、公司或警方求助。用本站做出的图片，也绝不能用在这种地方。
+## 一个月后再看一次
+群还会变多。在一个月后的日历上写下"整理群聊10分钟"，第二次会快得多。

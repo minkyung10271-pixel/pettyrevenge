@@ -1,54 +1,138 @@
 @@en
-TITLE: After a Fight With Your Partner: Sorting Out Your Feelings — Petty Revenge
-DESC: Feelings right after an argument are big and tangled. Steps to cut down on hurtful words and get back to talking.
-<p><a href="./">← Stress Stories</a></p><h1>After a Fight With Your Partner: Sorting Out Your Feelings</h1><p class="soft">Petty Revenge · December 2026</p>
-<p>Sometimes an argument that started over something small drags in old issues and blows up. Even after you each close the door and go to separate rooms, your heart won't settle, and the conversation keeps going in your head. How you spend the time after a fight can affect the relationship more than the fight itself.</p>
-<h2>1. Step apart for a moment</h2>
-<p>When emotions are running too high, anything you say will hurt. Say something like, "I'm too angry right now — let's take 30 minutes and talk again," <b>naming when you'll come back</b>, and step apart for a bit. Disappearing without a word and taking a break with a promise to talk again feel completely different to the other person.</p>
-<h2>2. Name your feelings</h2>
-<p>While you're alone, write down specifically what you're feeling. Instead of "I'm angry," try "I felt hurt because I felt ignored" or "I was disappointed you forgot our plans again." The more precisely you know your feelings, the more you can share them as an explanation rather than an attack.</p>
-<h2>3. Talk only about this one issue</h2>
-<p>When you talk again, focus only on what you just argued about. Phrases like "You always" or "Last time too" make the other person defensive and reignite the fight. If past issues really are unresolved, it's better to set aside a separate time to talk about them.</p>
-<h2>4. Start with "I" instead of "you"</h2>
-<p>"I felt ignored while I was waiting" lands far better than "Why are you always late?" Starting with words that describe your experience instead of judging the other person makes it easier for them to listen.</p>
-<h2>5. Tend to leftover feelings even after making up</h2>
-<p>Even after you've talked it through, part of you may still feel uneasy. That's natural. Take a walk, eat something you love, or shake it off with a playful little ritual of your own. Just keep your private ritual private. Sending an image that mocks your partner is the fastest way to send your reconciliation back to square one.</p>
-<h2>In short</h2>
-<p>No relationship is free of fights. What matters is how you come back after one. Step apart but promise when you'll return, name your feelings, stick to this one issue, and start with "I."</p>
+TITLE: When someone close lets you down: how to bring it up — Petty Revenge
+DESC: Why "I see your side, and here's mine" starts fewer fights. A study on opening lines, plus examples for partners, friends and family.
+<p><a href="./">← Stress Stories</a></p>
+<h1>When someone close lets you down: how to bring it up</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">By the maker of Petty Revenge</a> · <time datetime="2026-12-23">December 23, 2026</time> (updated)</p>
+<p>The closer someone is, the harder it is to say you are hurt. Keep quiet and it piles up; speak and it turns into a fight. A lot is decided by the first sentence, so let's prepare that one.</p>
+<h2>A study of opening lines</h2>
+<p>In 2018, Australian researchers showed people different ways to open a conflict and asked how defensively the listener would react. Lines starting with "I" came across as less hostile than "you" lines. The best rated ones gave both sides: "I understand why you feel that way, but I feel this way."</p>
+<p>These were imagined situations, so real arguments may differ. Still, it is a decent clue for a change that costs nothing.</p>
+<h2>The template</h2>
+<p>One line for their side, one for your feeling, one request.</p>
+<ul>
+<li>Their side: "I know work has been hectic lately."</li>
+<li>My feeling: "When replies take a day, though, I get a bit anxious."</li>
+<li>Request: "On busy days, just send me 'busy today'."</li>
+</ul>
+<p>"I feel that you are selfish" starts with "I" and is still an accusation. After "I feel" comes your emotion, not their character.</p>
+<h2>After a fight with your partner</h2>
+<ul>
+<li>If you need a break, say when you will be back. "Give me 30 minutes, then let's talk."</li>
+<li>Stick to this one issue. Say "you always" and the whole past year goes on trial.</li>
+<li>Some hurt after making up is normal. It is fine to say the next day, "That one comment is still bothering me."</li>
+</ul>
+<h2>To the friend who is always late</h2>
+<ul>
+<li>Do not explode on arrival. Say it when you make the next plan: "I've been waiting a lot lately and it stung a little. Let's both be on time."</li>
+<li>Announce your own rule. "After 20 minutes I'll go in without you."</li>
+<li>Meet where waiting is pleasant. Thirty minutes on the street and in a bookshop are not the same.</li>
+</ul>
+<h2>To family who say the same thing every time</h2>
+<p>Parents rarely change their habits of speech. Prepare a sentence that changes the subject.</p>
+<ul>
+<li>"I know you're worried. I'll decide this one. How's your knee?"</li>
+<li>"I'd rather not talk about that today."</li>
+<li>Before gatherings, say when you will leave. "I'll head off at eight."</li>
+</ul>
+<div class="tip">Write it in a notes app first and count the sentences that start with "you". Those are the ones to fix.</div>
+<h2>When wording will not fix it</h2>
+<p>Choosing words works between people who respect each other. If speaking up gets you hit or threatened, or someone controls your phone, money or who you see, the cause is not your phrasing. Do not try to persuade them alone. From a safe place, ask people around you or a specialist service for help.</p>
+<h2>Sources</h2>
+<ul class="soft"><li><a href="https://peerj.com/articles/4831" rel="noopener">Rogers, Howieson &amp; Neame (2018), PeerJ 6:e4831</a></li></ul>
+<p class="soft">This is general information and does not replace medical care or counselling.</p>
+<h2>Read next</h2>
+<div class="list"><a href="office-stress.html"><b>Quiet stress relief at work, sorted by situation</b><span>In a meeting, right after a rude email, back at your desk, at lunch. What you can do in each moment without anyone noticing.</span></a><a href="boss-words.html"><b>When one remark from your boss loops all day</b><span>Brooding and sorting out are different things. An exercise in stepping back, a three-way split for hurtful remarks, and lines for asking the next day.</span></a><a href="group-chat.html"><b>Less group chat stress: a 20-minute tidy-up in four piles</b><span>For when you can't mute everything. Sort your chats into four piles, plus short lines for leaving, declining and replying late.</span></a></div>
 <a class="cta" href="../">Try Petty Revenge</a>
 @@ja
-TITLE: 恋人とケンカしたあと、気持ちを整理する手順 — ささやかな仕返し
-DESC: 言い争った直後の感情は大きくて複雑です。傷つけ合う言葉を減らし、話し合いに戻るための整理の手順。
-<p><a href="./">← ストレスのはなし</a></p><h1>恋人とケンカしたあと、気持ちを整理する手順</h1><p class="soft">ささやかな仕返し · 2026年12月</p>
-<p>ささいなことで始まった口ゲンカが、いつの間にか昔のことまで持ち出して大きくなってしまうことがあります。ドアを閉めてそれぞれの部屋に入ったあとも心は落ち着かず、頭の中では会話がずっと続いていますよね。ケンカそのものより、そのあとをどう過ごすかのほうが関係に大きく影響することもあります。</p>
-<h2>1. いったん少し離れる</h2>
-<p>感情が高ぶりすぎた状態では、何を言っても傷になります。「今は怒りすぎてるから、30分だけ休んでからまた話そう」のように、<b>戻ってくる時間を一緒に伝えて</b>少し離れましょう。何も言わずにいなくなるのと、また話すと約束して休むのとでは、相手の受け取り方がまったく違います。</p>
-<h2>2. 自分の気持ちに名前をつける</h2>
-<p>ひとりでいる間に、今感じている気持ちを具体的に書いてみましょう。「腹が立った」ではなく「無視されたみたいで寂しかった」「また約束を忘れられてがっかりした」のように。気持ちを具体的にわかるほど、相手にも攻撃ではなく説明として伝えられます。</p>
-<h2>3. 今回のことだけを話す</h2>
-<p>また話す時は、今回ケンカしたことだけに集中しましょう。「あなたはいつも」「前回だって」のような言葉は相手を身構えさせ、ケンカをまた大きくします。過去のことが本当に解決していないなら、別の日に改めて話す時間をとるほうがいいです。</p>
-<h2>4. 「あなた」より「わたし」で始める</h2>
-<p>「なんでいつも遅れるの？」より「待っている間、無視されている気がした」のほうがずっと伝わります。相手を評価する言葉ではなく、自分の経験を説明する言葉で始めると、相手も耳を傾けやすくなります。</p>
-<h2>5. 仲直りしたあとも残った気持ちをケアする</h2>
-<p>話し合って解決したのに、心のどこかがモヤモヤし続けることもあります。それは自然なことです。散歩をしたり、好きなものを食べたり、自分だけのお遊びの儀式で吹き飛ばしたりしてもいいんです。ただし、自分だけの儀式は自分だけの秘密に。相手をからかう画像を送るのは、仲直りを振り出しに戻す近道です。</p>
-<h2>まとめ</h2>
-<p>ケンカのない関係はありません。大切なのはケンカのあとにどう戻ってくるかです。少し離れても戻る時間を約束し、気持ちに名前をつけ、今回のことだけを、「わたし」で始まる言葉で話してみてください。</p>
-<a class="cta" href="../">ささやかな仕返しをやってみる</a>
+TITLE: 近い人に傷ついたとき：恋人・友だち・家族への切り出し方 — ささやかな仕返し
+DESC: 「あなたの気持ちもわかる、でも私はこう」がなぜケンカになりにくいのか。最初の一文の研究と、相手別の例文。
+<p><a href="./">← ストレスのはなし</a></p>
+<h1>近い人に傷ついたとき：恋人・友だち・家族への切り出し方</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">文・「ささやかな仕返し」の作者</a> · <time datetime="2026-12-23">2026年12月23日</time> 更新</p>
+<p>近い人ほど「傷ついた」と言うのは難しいものです。黙ればたまり、言えばケンカになる。会話の行き先は、最初の一文でかなり決まります。その一文を準備しましょう。</p>
+<h2>最初の一文の研究</h2>
+<p>2018年、オーストラリアの研究チームは、もめごとを切り出すいろいろな文を見せ、聞いた人がどれくらい身構えるかを評価してもらいました。「あなたは」より「私は」で始まる文のほうが攻撃的に感じられにくく、いちばん評価が高かったのは、相手と自分の両方の立場を伝える文でした。「あなたがそう感じるのはわかる。でも私はこう感じている」という形です。</p>
+<p>想像上の場面を評価した研究なので、実際のケンカでも必ずそうなるとは言えません。それでも、無料で変えられる一文の手がかりとしては十分です。</p>
+<h2>文の型</h2>
+<p>相手の立場、自分の気持ち、お願いを1行ずつ。</p>
+<ul>
+<li>相手の立場：「最近仕事が忙しいのはわかってる」</li>
+<li>自分の気持ち：「でも返事が1日空くと、ちょっと不安になる」</li>
+<li>お願い：「忙しい日は『今日忙しい』だけ送って」</li>
+</ul>
+<p>「私はあなたが自分勝手だと感じる」は、「私は」で始まっても非難です。続くのは相手の性格ではなく、自分の感情です。</p>
+<h2>恋人とケンカしたとき</h2>
+<ul>
+<li>休むなら戻る時間を伝える。「30分だけ置いて、また話そう」</li>
+<li>今回のことだけ話す。「いつもそう」と言うと、この1年がまるごと裁判になります。</li>
+<li>仲直りのあとに残るモヤモヤは自然です。翌日「昨日のあの言葉、まだ少し引っかかってる」と言ってもかまいません。</li>
+</ul>
+<h2>いつも遅れる友だちに</h2>
+<ul>
+<li>会った瞬間に怒らず、次の約束のときに言う。「最近待つことが多くて、少しさみしかった。次は時間を合わせよう」</li>
+<li>自分のルールを先に伝える。「20分過ぎたら先に入ってるね」</li>
+<li>待っても平気な場所で会う。路上の30分と本屋の30分は違います。</li>
+</ul>
+<h2>毎回同じことを言う家族に</h2>
+<p>親の口ぐせはなかなか変わりません。変えようとするより、話題を変える文を用意します。</p>
+<ul>
+<li>「心配してくれるのはわかってる。それは自分で決めるね。ひざの調子はどう？」</li>
+<li>「その話は、今日はやめておきたい」</li>
+<li>集まりでは帰る時間を先に伝える。「8時には帰るね」</li>
+</ul>
+<div class="tip">話す前にメモ帳に書いてみましょう。「あなた」で始まる文を数えると、直すところが見えます。</div>
+<h2>言い方では解決しない関係</h2>
+<p>言葉選びが通じるのは、互いに尊重し合う間柄です。話しただけで殴る、脅す、スマホやお金や会う人を管理するなら、あなたの言い方のせいではありません。ひとりで説得しようとせず、安全な場所から周りの人や専門の窓口に助けを求めてください。</p>
+<h2>参考資料</h2>
+<ul class="soft"><li><a href="https://peerj.com/articles/4831" rel="noopener">Rogers, Howieson &amp; Neame (2018), PeerJ 6:e4831</a></li></ul>
+<p class="soft">この記事は一般的な情報で、診療や相談の代わりにはなりません。</p>
+<h2>続けて読む</h2>
+<div class="list"><a href="office-stress.html"><b>会社でバレずにストレスを逃がす方法：場面別ガイド</b><span>会議中、腹の立つメールの直後、席に戻ったとき、昼休み。会社で怒りがわく場面ごとに、気づかれずにできることをまとめました。</span></a><a href="boss-words.html"><b>上司のひと言が一日中頭を回るとき</b><span>くよくよ考えるのと整理するのは別のこと。一歩離れて見る練習、言葉を3つに分ける表、翌日に確認するための例文まで。</span></a><a href="group-chat.html"><b>グループチャット疲れを減らす：4つに分ける20分の整理</b><span>通知を全部は切れない人へ。グループを4種類に分ける手順と、退出・断り・遅い返信に使える短い例文集。</span></a></div>
+<a class="cta" href="../">「ささやかな仕返し」で遊ぶ</a>
 @@zh
-TITLE: 和恋人吵架后，整理情绪的顺序 — 小小报复
-DESC: 争吵后的情绪又大又复杂。减少互相伤害的话、回到好好沟通的整理顺序。
-<p><a href="./">← 压力小故事</a></p><h1>和恋人吵架后，整理情绪的顺序</h1><p class="soft">小小报复 · 2026年12月</p>
-<p>有时一场因小事引起的口角，不知不觉就翻起了旧账，越吵越大。各自关上门回到房间后，心还是平静不下来，脑子里的对话还在继续。比起吵架本身，吵完之后怎么度过，有时对感情的影响更大。</p>
-<h2>1. 先暂时分开一下</h2>
-<p>情绪太激动时，说什么都会伤人。像"我现在太生气了，先歇30分钟再聊"这样，<b>说好什么时候回来</b>，然后暂时分开。一声不吭地消失，和约好再聊之后去休息，在对方感受起来是完全不同的。</p>
-<h2>2. 给自己的情绪取个名字</h2>
-<p>独处时，把现在的感受具体写下来。不要写"生气了"，而是写"感觉被忽视，很委屈""你又忘了约定，我很失望"。越清楚自己的情绪，就越能把它当作解释而不是攻击传达给对方。</p>
-<h2>3. 只谈这一件事</h2>
-<p>再次沟通时，只专注于这次吵的那件事。"你总是""上次也是"这样的话会让对方防备，让争吵再次升级。如果过去的事确实没解决，最好改天另找时间谈。</p>
-<h2>4. 用"我"而不是"你"开头</h2>
-<p>"我等你的时候感觉被忽视了"远比"你为什么总是迟到？"更能传达心意。用描述自己经历的话开头，而不是评判对方，对方也更容易听进去。</p>
-<h2>5. 和好之后也要照顾剩下的情绪</h2>
-<p>即使谈开了，心里某个角落可能还是不舒服。这很正常。可以去散散步、吃点喜欢的东西，或者用只属于自己的恶搞小仪式释放一下。只是，自己的小仪式要只有自己知道。发去取笑对方的图片，是让和好回到原点的捷径。</p>
-<h2>总结</h2>
-<p>没有不吵架的感情。重要的是吵完之后怎么回来。可以暂时分开但约好回来的时间，给情绪取个名字，只谈这件事，用"我"开头来说。</p>
-<a class="cta" href="../">试试小小报复</a>
+TITLE: 被亲近的人伤到时：对恋人、朋友、家人怎么开口 — 小小报复
+DESC: 为什么"我懂你的感受，但我是这样想的"不容易吵起来？关于第一句话的研究，以及对不同对象可以直接用的例句。
+<p><a href="./">← 压力小故事</a></p>
+<h1>被亲近的人伤到时：对恋人、朋友、家人怎么开口</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">文 · 小小报复的作者</a> · <time datetime="2026-12-23">2026年12月23日</time> 更新</p>
+<p>越亲近，越难说出"我很委屈"。忍着会越积越多，说了又变成吵架。谈话往哪里走，很大程度上取决于第一句话。我们就来准备这一句。</p>
+<h2>关于第一句话的研究</h2>
+<p>2018年，澳大利亚的研究团队给人看各种挑起争论话题的开场白，让他们评估听的人会有多防备。以"我"开头的话，比以"你"开头的话敌意更少；评价最高的，是同时说出双方立场的句子，比如"我理解你为什么这么想，但我的感受是这样"。</p>
+<p>这项研究评估的是假想情境，不能说真吵架时一定如此。但作为一个不花钱就能改的开头，已经是不错的线索。</p>
+<h2>句子模板</h2>
+<p>对方的立场、我的感受、一个请求，各一句。</p>
+<ul>
+<li>对方的立场："我知道你最近工作很忙。"</li>
+<li>我的感受："但隔一天才回，我会有点不安。"</li>
+<li>请求："忙的时候发一句'今天忙'就好。"</li>
+</ul>
+<p>"我觉得你很自私"虽然以"我"开头，仍然是指责。后面该接的是自己的情绪，不是对方的性格。</p>
+<h2>和恋人吵架后</h2>
+<ul>
+<li>想冷静一下，就说好什么时候回来。"给我30分钟，然后再谈。"</li>
+<li>只谈这一件事。一说"你总是"，过去一年都要被拿出来审判。</li>
+<li>和好之后还有点难受很正常。第二天说"昨天那句话我还有点在意"也没关系。</li>
+</ul>
+<h2>对总是迟到的朋友</h2>
+<ul>
+<li>别在见面时发火，约下一次时再说。"最近老是等你，有点失落。这次我们都准时吧。"</li>
+<li>提前说明自己的规则。"超过20分钟我就先进去了。"</li>
+<li>约在等也舒服的地方。在街边等30分钟和在书店等30分钟，感觉不一样。</li>
+</ul>
+<h2>对总说同样话的家人</h2>
+<p>父母的说话习惯不容易改。与其改变他们，不如准备一句转移话题的话。</p>
+<ul>
+<li>"我知道您担心我。这件事我自己决定。您膝盖好点了吗？"</li>
+<li>"这个话题今天先不聊了吧。"</li>
+<li>聚会前先说好离开的时间。"我8点就回去了。"</li>
+</ul>
+<div class="tip">开口前先写在备忘录里，数一数有几句以"你"开头，那就是该改的地方。</div>
+<h2>换种说法也解决不了的关系</h2>
+<p>斟酌措辞，只在互相尊重的关系里有用。如果你一开口就被打、被威胁，或者对方控制你的手机、钱和交往的人，那不是你不会说话。不要独自去说服对方，请到安全的地方，向身边的人或专业机构求助。</p>
+<h2>参考资料</h2>
+<ul class="soft"><li><a href="https://peerj.com/articles/4831" rel="noopener">Rogers, Howieson &amp; Neame (2018), PeerJ 6:e4831</a></li></ul>
+<p class="soft">本文为一般信息，不能代替诊疗或心理咨询。</p>
+<h2>接着读</h2>
+<div class="list"><a href="office-stress.html"><b>在公司悄悄解压：按场景分类的应对表</b><span>开会时、刚收到气人的邮件、回到工位、午休时间。把在公司生气的各种时刻，和不被发现的应对方法逐一整理。</span></a><a href="boss-words.html"><b>上司的一句话在脑子里转了一整天</b><span>反复咀嚼和整理是两回事。这里有退一步看的练习、把话拆成三份的方法，以及第二天用来确认的句子。</span></a><a href="group-chat.html"><b>减轻群聊压力：分成四类的20分钟整理法</b><span>没法把通知全关掉的人看这里：把群分成四类的步骤，以及退群、婉拒、晚回复时可以用的短句。</span></a></div>
+<a class="cta" href="../">去玩小小报复</a>
