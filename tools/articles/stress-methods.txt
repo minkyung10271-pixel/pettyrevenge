@@ -3,6 +3,7 @@ SRC: Singh et al. (2023), Physical activity umbrella review, Br J Sports Med | h
 SRC: Hunter et al. (2019), Nature pill — Frontiers news | https://www.frontiersin.org/news/2019/04/09/20-minute-nature-pill-relieves-stress/
 SRC: de Witte et al. (2020), Music interventions, Health Psychology Review 14(2) | https://pubmed.ncbi.nlm.nih.gov/31167611/
 SRC: Wagner et al. (2014), The myth of comfort food, Health Psychology 33(12) | https://pubmed.ncbi.nlm.nih.gov/25133833/
+SRC: Kjærvik & Bushman (2024), Clinical Psychology Review 109 | https://pubmed.ncbi.nlm.nih.gov/38518585/
 @@ko
 TITLE: 스트레스 해소 방법 8가지, 근거가 튼튼한 순서로 다시 줄 세우기
 DESC: 운동, 자연, 호흡, 글쓰기, 음악, 먹기, 때리기까지. 흔히 추천하는 스트레스 해소법을 연구 근거에 따라 세 묶음으로 나눴습니다.
@@ -17,7 +18,7 @@ DESC: 운동, 자연, 호흡, 글쓰기, 음악, 먹기, 때리기까지. 흔히
 - **감정 쓰기**: 도움이 되지만 효과는 작은 편입니다. [네 줄 양식](anger-journal.html)이면 충분합니다.
 ## 기분은 나는데 근거는 약한 것
 - **맛있는 것 먹기**: 기분은 나아졌지만, 아무것도 안 먹은 사람도 똑같이 나아졌습니다. [먹는 걸로 풀릴까](stress-food.html)에서 다룹니다.
-- **때리고 부수기**: 화를 줄이지 못했습니다. 때리는 게임을 만든 사람이 하는 말이라 민망하지만, [연구](stress-games.html)가 그렇습니다.
+- **때리고 부수기**: 화를 줄이지 못했습니다. 때리는 게임을 만든 사람이 하는 말이라 민망하지만, [연구](https://pubmed.ncbi.nlm.nih.gov/38518585/)가 그렇습니다.
 세 번째 묶음을 하지 말라는 뜻은 아닙니다. 재미로 하는 건 재미로 충분합니다. 다만 "이걸 했는데 왜 안 풀리지" 하고 자기를 탓할 필요는 없습니다.
 ## 고르는 법: 지금 어떤 상태인가
 - 심장이 뛰고 얼굴이 뜨겁다: 호흡부터. 운동은 가라앉은 다음에.
@@ -41,7 +42,7 @@ Search for ways to relieve stress and you get a list in seconds, often with exer
 - **Writing about feelings**: it helps, though the effect is small. [Four lines](anger-journal.html) are enough.
 ## Feels good, weak evidence
 - **Eating something nice**: mood improved, but it improved just as much in people who ate nothing. More in [does eating help?](stress-food.html)
-- **Hitting and smashing**: it did not bring anger down. Awkward to say as the maker of a bopping game, but that is what [the research](stress-games.html) shows.
+- **Hitting and smashing**: it did not bring anger down. Awkward to say as the maker of a bopping game, but that is what [the research](https://pubmed.ncbi.nlm.nih.gov/38518585/) shows.
 This is not a ban on the third group. Fun is a fine reason to do something. It just means you needn't blame yourself when it doesn't fix the stress.
 ## Choosing: what state are you in?
 - Heart racing, face hot: breathe first. Exercise can wait until you settle.
@@ -65,7 +66,7 @@ DESC: 運動、自然、呼吸、書くこと、音楽、食べること、叩�
 - **気持ちを書く**：役に立ちますが、効果は小さめです。[4行](anger-journal.html)で十分です。
 ## 気分は出るけれど根拠は弱いもの
 - **おいしいものを食べる**：気分は良くなりましたが、何も食べなかった人も同じだけ良くなりました。[食べて解消できる？](stress-food.html)で紹介しています。
-- **叩く、壊す**：怒りは減りませんでした。叩くゲームの作者が言うのは気まずいのですが、[研究](stress-games.html)ではそうなっています。
+- **叩く、壊す**：怒りは減りませんでした。叩くゲームの作者が言うのは気まずいのですが、[研究](https://pubmed.ncbi.nlm.nih.gov/38518585/)ではそうなっています。
 3つ目をやめろという意味ではありません。楽しいからやる、で十分です。ただ、すっきりしなくても自分を責める必要はありません。
 ## 選び方：今どんな状態か
 - 心臓がドキドキして顔が熱い：まず呼吸。運動は落ち着いてから。
@@ -89,7 +90,7 @@ DESC: 运动、自然、呼吸、书写、音乐、吃东西、打东西。把�
 - **写下情绪**：有帮助，但效果偏小。[四行](anger-journal.html)就够。
 ## 感觉不错，依据较弱的
 - **吃点好的**：心情确实变好了，可什么都没吃的人也一样变好了。见[吃东西能解压吗](stress-food.html)。
-- **打和砸**：没能让怒气减少。由打人小游戏的作者来说有点尴尬，但[研究](stress-games.html)就是这样。
+- **打和砸**：没能让怒气减少。由打人小游戏的作者来说有点尴尬，但[研究](https://pubmed.ncbi.nlm.nih.gov/38518585/)就是这样。
 这不是说第三组不能做。因为好玩而做，理由已经足够。只是没解压的时候，不必怪自己。
 ## 怎么选：你现在是什么状态
 - 心跳快、脸发烫：先呼吸，运动等平静下来再说。

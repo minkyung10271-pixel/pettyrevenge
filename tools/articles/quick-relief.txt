@@ -1,6 +1,7 @@
 CAT: practice
 SRC: Balban et al. (2023), Cell Reports Medicine 4(1) | https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947
 SRC: Stanford Medicine — Cyclic sighing | https://stanmed.stanford.edu/cyclic-sighing-stress-relief/
+SRC: Kjærvik & Bushman (2024), Clinical Psychology Review 109 | https://pubmed.ncbi.nlm.nih.gov/38518585/
 @@ko
 TITLE: 5분 안에 스트레스 푸는 법: 1분, 3분, 5분짜리로 골라 쓰기
 DESC: 남은 시간에 맞춰 고르는 짧은 스트레스 해소법. 스탠퍼드 연구에서 쓴 한숨 호흡법과 앉아서 하는 스트레칭, 미리 만드는 보상 목록까지.
@@ -19,7 +20,7 @@ DESC: 남은 시간에 맞춰 고르는 짧은 스트레스 해소법. 스탠퍼
 - 손: 주먹을 5초 쥐었다가 활짝 펴고 탈탈 털기.
 시원한 정도까지만 하고, 아프면 멈추세요. 원래 목이나 허리가 아픈 분은 먼저 진료를 받는 게 좋습니다.
 ## 5분 있을 때: 자리 옮기기
-화난 자리에 그대로 있으면 같은 장면이 계속 떠오릅니다. 물을 뜨러 가거나 계단 한 층을 다녀오세요. 이때는 빨리 뛰는 것보다 천천히 걷는 걸 권합니다. [화와 운동을 다룬 연구](stress-games.html)에서 숨차게 달리기는 화를 줄이지 못했기 때문입니다. 휴대폰은 두고 가세요. 걸으면서 그 메시지를 다시 읽으면 자리를 옮긴 의미가 없습니다.
+화난 자리에 그대로 있으면 같은 장면이 계속 떠오릅니다. 물을 뜨러 가거나 계단 한 층을 다녀오세요. 이때는 빨리 뛰는 것보다 천천히 걷는 걸 권합니다. [화와 운동을 다룬 연구](https://pubmed.ncbi.nlm.nih.gov/38518585/)에서 숨차게 달리기는 화를 줄이지 못했기 때문입니다. 휴대폰은 두고 가세요. 걸으면서 그 메시지를 다시 읽으면 자리를 옮긴 의미가 없습니다.
 ## 괜찮은 날 미리 만드는 목록
 막상 지치면 뭘 해야 기분이 나아질지 떠오르지 않습니다. 그래서 목록은 기분이 괜찮을 때 만들어야 합니다. 메모장에 세 칸을 나눠 두세요.
 - 5분짜리 예시: 좋아하는 노래 한 곡, 따뜻한 차, 웃긴 영상 하나
@@ -47,7 +48,7 @@ Anger tightens the same places without asking. Stay seated and work from the top
 - Hands: make fists for five seconds, open wide, shake them out.
 Go only as far as feels good and stop if it hurts. If you already have neck or back trouble, see a professional first.
 ## 5 minutes: move somewhere else
-Stay where you got angry and the scene keeps replaying. Fetch some water or take one flight of stairs. Walk slowly instead of running: in [research on anger and exercise](stress-games.html), hard jogging did not bring anger down. Leave your phone behind. Rereading the message as you walk defeats the point.
+Stay where you got angry and the scene keeps replaying. Fetch some water or take one flight of stairs. Walk slowly instead of running: in [research on anger and exercise](https://pubmed.ncbi.nlm.nih.gov/38518585/), hard jogging did not bring anger down. Leave your phone behind. Rereading the message as you walk defeats the point.
 ## A list to make on a good day
 Once you are worn out, nothing nice comes to mind. So write the list when you feel fine, in three columns.
 - 5 minutes, for example: one favourite song, a hot tea, one funny video
@@ -75,7 +76,7 @@ DESC: 残り時間で選ぶ短いストレス解消法。スタンフォード�
 - 手：5秒握って大きく開き、ぶらぶら振る。
 気持ちいい範囲で行い、痛ければやめてください。もともと首や腰に痛みがある人は、先に受診を。
 ## 5分あるとき：場所を変える
-怒った場所にいると、同じ場面が繰り返し浮かびます。水をくみに行く、階段を1階分上り下りする、で十分です。走るより、ゆっくり歩くのがおすすめです。[怒りと運動の研究](stress-games.html)では、息の上がるジョギングは怒りを減らしませんでした。スマホは置いていきましょう。歩きながらあのメッセージを読み返しては意味がありません。
+怒った場所にいると、同じ場面が繰り返し浮かびます。水をくみに行く、階段を1階分上り下りする、で十分です。走るより、ゆっくり歩くのがおすすめです。[怒りと運動の研究](https://pubmed.ncbi.nlm.nih.gov/38518585/)では、息の上がるジョギングは怒りを減らしませんでした。スマホは置いていきましょう。歩きながらあのメッセージを読み返しては意味がありません。
 ## 元気な日に作っておくリスト
 疲れてからでは、何をすれば気分が良くなるか思いつきません。だからリストは元気な日に、3つに分けて作ります。
 - 5分の例：好きな曲を1曲、温かいお茶、笑える動画を1本
@@ -103,7 +104,7 @@ DESC: 按剩余时间挑选的短时解压法：斯坦福研究用过的叹气�
 - 手：握拳5秒，张开，甩一甩。
 舒服为止，疼就停。本来脖子或腰就有问题的人，最好先去看医生。
 ## 有5分钟：换个地方
-待在生气的地方，那一幕会反复重演。去接杯水，或者上下一层楼梯。建议慢慢走，不要跑：在[关于愤怒与运动的研究](stress-games.html)里，气喘吁吁的慢跑并没有让怒气减少。手机留在座位上，边走边重读那条消息，就白换地方了。
+待在生气的地方，那一幕会反复重演。去接杯水，或者上下一层楼梯。建议慢慢走，不要跑：在[关于愤怒与运动的研究](https://pubmed.ncbi.nlm.nih.gov/38518585/)里，气喘吁吁的慢跑并没有让怒气减少。手机留在座位上，边走边重读那条消息，就白换地方了。
 ## 心情好的时候先列好清单
 真累的时候，根本想不起做什么会好受些。所以要趁心情不错时列清单，分成三栏。
 - 5分钟的例子：一首喜欢的歌、一杯热茶、一个搞笑视频

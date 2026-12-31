@@ -34,7 +34,7 @@ DESC: In a meeting, right after a rude email, back at your desk, at lunch. What 
 <ul class="soft"><li><a href="https://psych.ubc.ca/news/checking-your-email-less-can-help-reduce-stress-new-study-by-phd-candidate-kostadin-kushlev/" rel="noopener">Kushlev &amp; Dunn (2015), Checking email less frequently reduces stress</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947" rel="noopener">Balban et al. (2023), Cell Reports Medicine 4(1)</a></li></ul>
 <p class="soft">This is general information and does not replace medical care or counselling.</p>
 <h2>Read next</h2>
-<div class="list"><a href="boss-words.html"><b>When one remark from your boss loops all day</b><span>Brooding and sorting out are different things. An exercise in stepping back, a three-way split for hurtful remarks, and lines for asking the next day.</span></a><a href="after-fight.html"><b>When someone close lets you down: how to bring it up</b><span>Why "I see your side, and here's mine" starts fewer fights. A study on opening lines, plus examples for partners, friends and family.</span></a><a href="group-chat.html"><b>Less group chat stress: a 20-minute tidy-up in four piles</b><span>For when you can't mute everything. Sort your chats into four piles, plus short lines for leaving, declining and replying late.</span></a></div>
+<div class="list"><a href="boss-words.html"><b>When one remark from your boss loops all day</b><span>Brooding and sorting out are different things. An exercise in stepping back, a three-way split for hurtful remarks, and lines for asking the next day.</span></a><a href="after-fight.html"><b>When someone close lets you down: how to bring it up</b><span>Why "I see your side, and here's mine" starts fewer fights. A study on opening lines, plus examples for partners, friends and family.</span></a><a href="stress-methods.html"><b>8 ways to relieve stress, re-sorted by how good the evidence is</b><span>Exercise, nature, breathing, writing, music, food and hitting things: common stress relief advice, sorted into three groups by the research behind it.</span></a></div>
 <a class="cta" href="../">Try Petty Revenge</a>
 @@ja
 TITLE: 会社でバレずにストレスを逃がす方法：場面別ガイド — ささやかな仕返し
@@ -72,7 +72,7 @@ DESC: 会議中、腹の立つメールの直後、席に戻ったとき、昼�
 <ul class="soft"><li><a href="https://psych.ubc.ca/news/checking-your-email-less-can-help-reduce-stress-new-study-by-phd-candidate-kostadin-kushlev/" rel="noopener">Kushlev &amp; Dunn (2015), Checking email less frequently reduces stress</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947" rel="noopener">Balban et al. (2023), Cell Reports Medicine 4(1)</a></li></ul>
 <p class="soft">この記事は一般的な情報で、診療や相談の代わりにはなりません。</p>
 <h2>続けて読む</h2>
-<div class="list"><a href="boss-words.html"><b>上司のひと言が一日中頭を回るとき</b><span>くよくよ考えるのと整理するのは別のこと。一歩離れて見る練習、言葉を3つに分ける表、翌日に確認するための例文まで。</span></a><a href="after-fight.html"><b>近い人に傷ついたとき：恋人・友だち・家族への切り出し方</b><span>「あなたの気持ちもわかる、でも私はこう」がなぜケンカになりにくいのか。最初の一文の研究と、相手別の例文。</span></a><a href="group-chat.html"><b>グループチャット疲れを減らす：4つに分ける20分の整理</b><span>通知を全部は切れない人へ。グループを4種類に分ける手順と、退出・断り・遅い返信に使える短い例文集。</span></a></div>
+<div class="list"><a href="boss-words.html"><b>上司のひと言が一日中頭を回るとき</b><span>くよくよ考えるのと整理するのは別のこと。一歩離れて見る練習、言葉を3つに分ける表、翌日に確認するための例文まで。</span></a><a href="after-fight.html"><b>近い人に傷ついたとき：恋人・友だち・家族への切り出し方</b><span>「あなたの気持ちもわかる、でも私はこう」がなぜケンカになりにくいのか。最初の一文の研究と、相手別の例文。</span></a><a href="stress-methods.html"><b>ストレス解消法8つを、根拠の強い順に並べ直してみた</b><span>運動、自然、呼吸、書くこと、音楽、食べること、叩くこと。よくあるストレス解消法を、研究の根拠で3つに分けました。</span></a></div>
 <a class="cta" href="../">「ささやかな仕返し」で遊ぶ</a>
 @@zh
 TITLE: 在公司悄悄解压：按场景分类的应对表 — 小小报复
@@ -110,5 +110,5 @@ DESC: 开会时、刚收到气人的邮件、回到工位、午休时间。把�
 <ul class="soft"><li><a href="https://psych.ubc.ca/news/checking-your-email-less-can-help-reduce-stress-new-study-by-phd-candidate-kostadin-kushlev/" rel="noopener">Kushlev &amp; Dunn (2015), Checking email less frequently reduces stress</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947" rel="noopener">Balban et al. (2023), Cell Reports Medicine 4(1)</a></li></ul>
 <p class="soft">本文为一般信息，不能代替诊疗或心理咨询。</p>
 <h2>接着读</h2>
-<div class="list"><a href="boss-words.html"><b>上司的一句话在脑子里转了一整天</b><span>反复咀嚼和整理是两回事。这里有退一步看的练习、把话拆成三份的方法，以及第二天用来确认的句子。</span></a><a href="after-fight.html"><b>被亲近的人伤到时：对恋人、朋友、家人怎么开口</b><span>为什么"我懂你的感受，但我是这样想的"不容易吵起来？关于第一句话的研究，以及对不同对象可以直接用的例句。</span></a><a href="group-chat.html"><b>减轻群聊压力：分成四类的20分钟整理法</b><span>没法把通知全关掉的人看这里：把群分成四类的步骤，以及退群、婉拒、晚回复时可以用的短句。</span></a></div>
+<div class="list"><a href="boss-words.html"><b>上司的一句话在脑子里转了一整天</b><span>反复咀嚼和整理是两回事。这里有退一步看的练习、把话拆成三份的方法，以及第二天用来确认的句子。</span></a><a href="after-fight.html"><b>被亲近的人伤到时：对恋人、朋友、家人怎么开口</b><span>为什么"我懂你的感受，但我是这样想的"不容易吵起来？关于第一句话的研究，以及对不同对象可以直接用的例句。</span></a><a href="stress-methods.html"><b>8种解压方法，按依据的强弱重新排一遍</b><span>运动、自然、呼吸、书写、音乐、吃东西、打东西。把常见的解压方法按研究依据分成三组。</span></a></div>
 <a class="cta" href="../">去玩小小报复</a>
