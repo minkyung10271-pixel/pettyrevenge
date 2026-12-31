@@ -267,8 +267,6 @@ input[type=range]{width:100%;accent-color:var(--red);min-height:30px}
     <div class="combo" id="combo" hidden></div>
     <canvas id="slashCv"></canvas><div id="sneezeFx"></div><div id="faceLoad" hidden><div class="fl-box"><div class="fl-spin"></div><b id="flTxt">얼굴 찾는 중…</b><small>사진은 서버로 안 가요</small></div></div><div id="shockFlash"></div>
     <div class="adModal" id="adModal" hidden>
-      <div class="adBox" id="adBox"><b><span id="adTool"></span> 잠금 해제</b><p>짧은 광고를 보면 이 도구를 쓸 수 있어.</p><div class="row" style="justify-content:center"><button class="btn" id="adGo">광고 보고 열기</button><button class="btn ghost" id="adNo">다음에</button></div></div>
-      <div class="adPlay" id="adPlay" hidden><span>광고 영역</span><b id="adCount">5</b><small>실제 광고가 여기에 재생돼</small><button class="btn ghost" id="adSkip">닫기</button></div>
     </div>
     <div class="hud noseHud mkHud" id="mkHud" hidden><button data-c="#141418" aria-pressed="true"><i style="background:#141418"></i></button><button data-c="#c8141e" aria-pressed="false"><i style="background:#c8141e"></i></button><button data-c="#1e46c8" aria-pressed="false"><i style="background:#1e46c8"></i></button><button data-c="#f4f4f4" aria-pressed="false"><i style="background:#f4f4f4"></i></button><span class="sep"></span><button data-w="4" aria-pressed="false">가늘게</button><button data-w="7" aria-pressed="true">보통</button><button data-w="14" aria-pressed="false">굵게</button><span class="sep"></span><button id="mkClear">다 지우기</button></div>
     <div class="hud noseHud" id="noseHud" hidden><span>남은 코털 <b id="nhN">0</b></span><button id="nhRe">다시 자라게</button><button id="nhOut">확대 끝</button></div>
@@ -299,7 +297,7 @@ input[type=range]{width:100%;accent-color:var(--red);min-height:30px}
       <label for="zoom">얼굴 크기</label><input type="range" id="zoom" min="70" max="140" value="100">
       <label for="posY">위아래 미세조정</label><input type="range" id="posY" min="-80" max="80" value="0">
       <label>머리</label><div class="seg" id="hairSeg"><button data-h="short" aria-pressed="true">짧은 머리</button><button data-h="long" aria-pressed="false">긴 머리</button><button data-h="none" aria-pressed="false">없음</button><input type="color" id="hairCol" value="#2a1d16" aria-label="머리 색"></div>
-      <label>배경</label><div class="seg bg" id="bgSeg"><button data-b="torture" aria-pressed="true">고문실</button><button data-b="office" aria-pressed="false">사무실</button><button data-b="meeting" aria-pressed="false">회의실</button><button data-b="class" aria-pressed="false">교실</button><button data-b="home" aria-pressed="false">우리 집</button><button data-b="karaoke" aria-pressed="false">노래방</button><button data-b="army" aria-pressed="false">군대 연병장</button><button data-b="roof" aria-pressed="false">옥상</button><label class="bgUp" for="bgFile">🖼️ 내 사진으로<input type="file" id="bgFile" accept="image/*" hidden></label></div>
+      <label>배경</label><div class="seg bg" id="bgSeg"><button data-b="torture" aria-pressed="true">반성의 방</button><button data-b="office" aria-pressed="false">사무실</button><button data-b="meeting" aria-pressed="false">회의실</button><button data-b="class" aria-pressed="false">교실</button><button data-b="home" aria-pressed="false">우리 집</button><button data-b="karaoke" aria-pressed="false">노래방</button><button data-b="army" aria-pressed="false">군대 연병장</button><button data-b="roof" aria-pressed="false">옥상</button><label class="bgUp" for="bgFile">🖼️ 내 사진으로<input type="file" id="bgFile" accept="image/*" hidden></label></div>
       <div class="row"><button class="btn ghost" id="heal">다 낫게 하고 처음부터</button></div>
           </div>
     <div class="card">
@@ -985,7 +983,10 @@ const models={};TOOLS.forEach(t=>models[t.id]=build(t.id));
 let toolObj=models[tool.id];
 
 // dock
-const LOCKED=new Set([]);let unlocked=new Set();try{unlocked=new Set(JSON.parse(sessionStorage.getItem('unl')||'[]'))}catch(e){}
+const LOCKED=new Set([]);
+// 광고 잠금 창은 잠긴 도구가 있을 때만 만든다 (평소 HTML에 "광고 영역" 문구가 남지 않게)
+if(LOCKED.size)$('adModal').insertAdjacentHTML('beforeend',`<div class="adBox" id="adBox"><b><span id="adTool"></span> ${T('잠금 해제')}</b><p>${T('짧은 광고를 보면 이 도구를 쓸 수 있어.')}</p><div class="row" style="justify-content:center"><button class="btn" id="adGo">${T('광고 보고 열기')}</button><button class="btn ghost" id="adNo">${T('다음에')}</button></div></div><div class="adPlay" id="adPlay" hidden><span>${T('광고 영역')}</span><b id="adCount">5</b><small>${T('실제 광고가 여기에 재생돼')}</small><button class="btn ghost" id="adSkip">${T('닫기')}</button></div>`);
+let unlocked=new Set();try{unlocked=new Set(JSON.parse(sessionStorage.getItem('unl')||'[]'))}catch(e){}
 const CATS=[['all',T('전체')],['hit',T('👋 때리기')],['prank',T('😜 장난')],['dirty',T('🤢 더럽게')],['pain',T('😖 맵고 따끔')]];
 const CAT_OF={slipper:'hit',hammer:'hit',flick:'hit',swatter:'hit',slap:'hit',hyoja:'hit',press:'hit',tweezers:'prank',feather:'prank',marker:'prank',clipper:'prank',wax:'prank',pimple:'prank',water:'dirty',egg:'dirty',pigeon:'dirty',shock:'pain',wasabi:'pain',lemon:'pain',pepper:'pain',mosq:'pain',pinch:'prank',balloon:'prank',fart:'prank'};
 let catSel='all';try{catSel=sessionStorage.getItem('cat')||'all'}catch(e){}

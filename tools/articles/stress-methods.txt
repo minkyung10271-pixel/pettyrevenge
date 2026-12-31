@@ -1,0 +1,101 @@
+CAT: practice
+SRC: Singh et al. (2023), Physical activity umbrella review, Br J Sports Med | https://pmc.ncbi.nlm.nih.gov/articles/PMC10579187/
+SRC: Hunter et al. (2019), Nature pill — Frontiers news | https://www.frontiersin.org/news/2019/04/09/20-minute-nature-pill-relieves-stress/
+SRC: de Witte et al. (2020), Music interventions, Health Psychology Review 14(2) | https://pubmed.ncbi.nlm.nih.gov/31167611/
+SRC: Wagner et al. (2014), The myth of comfort food, Health Psychology 33(12) | https://pubmed.ncbi.nlm.nih.gov/25133833/
+@@ko
+TITLE: 스트레스 해소 방법 8가지, 근거가 튼튼한 순서로 다시 줄 세우기
+DESC: 운동, 자연, 호흡, 글쓰기, 음악, 먹기, 때리기까지. 흔히 추천하는 스트레스 해소법을 연구 근거에 따라 세 묶음으로 나눴습니다.
+"스트레스 해소 방법"을 찾으면 목록은 금방 나옵니다. 그런데 운동과 바나나가 같은 줄에 나란히 적혀 있곤 합니다. 그래서 목록을 늘리는 대신, 근거가 얼마나 있는지로 묶어 봤습니다. 묶는 기준은 만든 사람의 판단이고, 숫자는 아래 자료에서 가져왔습니다.
+## 먼저 해 볼 만한 것
+- **몸 움직이기**: 임상시험 1,039건, 약 12만 8천 명을 모은 분석에서 우울, 불안, 심리적 고통이 모두 줄었습니다. 여덟 가지 중 자료가 가장 많습니다. 다만 오래 이어 간 효과이지, 화난 직후에 뛰라는 뜻은 아닙니다.
+- **길게 내쉬는 호흡**: 돈도 장소도 필요 없습니다. 방법은 [5분 안에 스트레스 푸는 법](quick-relief.html)에 적어 두었습니다.
+- **할 일 적어 두기**: 퇴근 후에도 일이 따라올 때 맞습니다. [퇴근 전 5분, 자기 전 5분](work-off.html)을 보세요.
+## 괜찮지만 조건이 붙는 것
+- **자연에서 20분**: 스트레스 호르몬이 줄었다는 연구가 있지만 참가자가 36명입니다. [하는 방법](nature-20min.html)은 따로 정리했습니다.
+- **음악**: 전체로는 효과가 있었는데, 건강한 사람이 스트레스를 받은 뒤 듣는 경우만 모으면 뚜렷하지 않았습니다. [어떤 연구였는지](music-stress.html) 적어 두었습니다.
+- **감정 쓰기**: 도움이 되지만 효과는 작은 편입니다. [네 줄 양식](anger-journal.html)이면 충분합니다.
+## 기분은 나는데 근거는 약한 것
+- **맛있는 것 먹기**: 기분은 나아졌지만, 아무것도 안 먹은 사람도 똑같이 나아졌습니다. [먹는 걸로 풀릴까](stress-food.html)에서 다룹니다.
+- **때리고 부수기**: 화를 줄이지 못했습니다. 때리는 게임을 만든 사람이 하는 말이라 민망하지만, [연구](stress-games.html)가 그렇습니다.
+세 번째 묶음을 하지 말라는 뜻은 아닙니다. 재미로 하는 건 재미로 충분합니다. 다만 "이걸 했는데 왜 안 풀리지" 하고 자기를 탓할 필요는 없습니다.
+## 고르는 법: 지금 어떤 상태인가
+- 심장이 뛰고 얼굴이 뜨겁다: 호흡부터. 운동은 가라앉은 다음에.
+- 같은 생각이 계속 돈다: 적기. 머리로만 정리하면 다시 돕니다.
+- 화는 안 났는데 축 처진다: 밖으로 나가 걷기.
+- 며칠째 쌓인 느낌이다: 하루짜리 해소법 말고, 일주일에 몇 번 움직일지를 정하기.
+> 한 번에 하나만, 일주일만 해 보세요. 여러 개를 같이 하면 뭐가 맞았는지 알 수 없습니다.
+## 방법으로 안 될 때
+원인이 그대로라면 해소법은 버티는 도구일 뿐입니다. 업무량이나 사람이 문제라면 그쪽을 바꿀 방법도 같이 찾아야 합니다. 잠, 식사, 출근이 몇 주째 무너져 있다면 병원이나 상담 기관에 이야기해 보세요.
+@@en
+TITLE: 8 ways to relieve stress, re-sorted by how good the evidence is
+DESC: Exercise, nature, breathing, writing, music, food and hitting things: common stress relief advice, sorted into three groups by the research behind it.
+Search for ways to relieve stress and you get a list in seconds, often with exercise and bananas sitting side by side. So instead of a longer list, here is one grouped by evidence. The grouping is my own judgement; the numbers come from the sources below.
+## Worth trying first
+- **Moving your body**: an analysis pooling 1,039 trials and about 128,000 people found less depression, anxiety and distress. Nothing else here has as much data. That is about keeping it up, though, not about sprinting the moment you get angry.
+- **Long out-breaths**: free, and you can do it anywhere. The steps are in [stress relief in under 5 minutes](quick-relief.html).
+- **Writing down what's next**: good for when work follows you home. See [five minutes before leaving, five before bed](work-off.html).
+## Good, with conditions
+- **20 minutes in nature**: one study found a drop in stress hormone, but it had 36 people. [How to do it](nature-20min.html) has its own page.
+- **Music**: it helped overall, but when researchers looked only at healthy people listening after something stressful, the effect was unclear. [Here is what they did](music-stress.html).
+- **Writing about feelings**: it helps, though the effect is small. [Four lines](anger-journal.html) are enough.
+## Feels good, weak evidence
+- **Eating something nice**: mood improved, but it improved just as much in people who ate nothing. More in [does eating help?](stress-food.html)
+- **Hitting and smashing**: it did not bring anger down. Awkward to say as the maker of a bopping game, but that is what [the research](stress-games.html) shows.
+This is not a ban on the third group. Fun is a fine reason to do something. It just means you needn't blame yourself when it doesn't fix the stress.
+## Choosing: what state are you in?
+- Heart racing, face hot: breathe first. Exercise can wait until you settle.
+- The same thought on repeat: write it down. Sorting it in your head only restarts the loop.
+- Not angry, just flat: go outside and walk.
+- Days of build-up: skip the one-off fix and decide how many times a week you will move.
+> One at a time, for one week. Try several together and you won't know which one worked.
+## When methods are not the answer
+If the cause stays, stress relief only helps you hold on. When the problem is workload or a person, look for ways to change that too. If sleep, meals or getting to work have been falling apart for weeks, talk to a doctor or counsellor.
+@@ja
+TITLE: ストレス解消法8つを、根拠の強い順に並べ直してみた
+DESC: 運動、自然、呼吸、書くこと、音楽、食べること、叩くこと。よくあるストレス解消法を、研究の根拠で3つに分けました。
+「ストレス解消法」で探すと、リストはすぐ見つかります。ただ、運動とバナナが同じ列に並んでいたりします。そこで数を増やす代わりに、根拠の量で分けてみました。分け方は作者の判断で、数字は下の資料によるものです。
+## まず試したいもの
+- **体を動かす**：1,039件の試験、約12万8千人をまとめた分析で、抑うつ、不安、心理的苦痛がいずれも減りました。8つの中でデータが最も多い方法です。ただし続けた場合の話で、怒った直後に走れという意味ではありません。
+- **長く吐く呼吸**：お金も場所もいりません。やり方は[5分以内のストレス解消法](quick-relief.html)にあります。
+- **やることを書いておく**：退勤後も仕事が頭に残るときに。[退勤前5分、寝る前5分](work-off.html)をどうぞ。
+## 良いけれど条件がつくもの
+- **自然の中で20分**：ストレスホルモンが減ったという研究がありますが、参加者は36人です。[やり方](nature-20min.html)は別にまとめました。
+- **音楽**：全体では効果がありましたが、健康な人がストレスの後に聴く場合だけを集めると、はっきりしませんでした。[どんな研究か](music-stress.html)はこちら。
+- **気持ちを書く**：役に立ちますが、効果は小さめです。[4行](anger-journal.html)で十分です。
+## 気分は出るけれど根拠は弱いもの
+- **おいしいものを食べる**：気分は良くなりましたが、何も食べなかった人も同じだけ良くなりました。[食べて解消できる？](stress-food.html)で紹介しています。
+- **叩く、壊す**：怒りは減りませんでした。叩くゲームの作者が言うのは気まずいのですが、[研究](stress-games.html)ではそうなっています。
+3つ目をやめろという意味ではありません。楽しいからやる、で十分です。ただ、すっきりしなくても自分を責める必要はありません。
+## 選び方：今どんな状態か
+- 心臓がドキドキして顔が熱い：まず呼吸。運動は落ち着いてから。
+- 同じ考えがぐるぐる回る：書く。頭の中だけで整理すると、また回り始めます。
+- 怒ってはいないが、だるい：外に出て歩く。
+- 何日もたまっている：1日だけの解消法より、週に何回動くかを決める。
+> 一度にひとつ、1週間だけ。いくつも同時に始めると、何が合ったのかわからなくなります。
+## 方法では足りないとき
+原因がそのままなら、解消法は耐えるための道具でしかありません。仕事量や人が問題なら、そちらを変える方法も一緒に探してください。睡眠、食事、出勤が何週間も崩れているなら、病院や相談機関に話してみてください。
+@@zh
+TITLE: 8种解压方法，按依据的强弱重新排一遍
+DESC: 运动、自然、呼吸、书写、音乐、吃东西、打东西。把常见的解压方法按研究依据分成三组。
+搜"解压方法"，清单一下就出来了，只是运动和香蕉常常排在同一列。所以这里不再加长清单，而是按依据多少来分组。分组是作者自己的判断，数字来自下面的资料。
+## 值得先试的
+- **动一动**：一项分析汇总了1039项试验、约12.8万人，抑郁、焦虑和心理痛苦都有减轻。八种方法里它的数据最多。不过说的是坚持运动，不是让你一生气就去跑。
+- **拉长呼气**：不花钱，也不挑地方。做法见[5分钟内的解压方法](quick-relief.html)。
+- **把要做的事写下来**：适合下班后工作还跟着你的时候。见[下班前5分钟，睡前5分钟](work-off.html)。
+## 不错，但有条件的
+- **在自然里待20分钟**：有研究发现压力激素下降，但参加者只有36人。[具体做法](nature-20min.html)另有一篇。
+- **音乐**：总体上有效，但只看健康人在压力之后听音乐的研究，效果就不明显了。[研究是怎么做的](music-stress.html)在这里。
+- **写下情绪**：有帮助，但效果偏小。[四行](anger-journal.html)就够。
+## 感觉不错，依据较弱的
+- **吃点好的**：心情确实变好了，可什么都没吃的人也一样变好了。见[吃东西能解压吗](stress-food.html)。
+- **打和砸**：没能让怒气减少。由打人小游戏的作者来说有点尴尬，但[研究](stress-games.html)就是这样。
+这不是说第三组不能做。因为好玩而做，理由已经足够。只是没解压的时候，不必怪自己。
+## 怎么选：你现在是什么状态
+- 心跳快、脸发烫：先呼吸，运动等平静下来再说。
+- 同一个念头转个不停：写下来。只在脑子里整理，它又会转起来。
+- 没生气，就是提不起劲：出门走走。
+- 攒了好几天：别找一次性的办法，先定好每周动几次。
+> 一次只试一个，试一周。几个一起来，就不知道是哪个管用了。
+## 方法不够用的时候
+原因还在，解压方法就只是帮你撑着的工具。问题出在工作量或某个人身上，也要一起想办法改变那一边。如果睡眠、吃饭、上班已经乱了几个星期，请找医生或咨询机构聊聊。

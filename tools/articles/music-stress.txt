@@ -1,0 +1,103 @@
+CAT: science
+SRC: de Witte et al. (2020), Music interventions and stress, Health Psychology Review 14(2) | https://pubmed.ncbi.nlm.nih.gov/31167611/
+SRC: Music listening and stress recovery (2022), PLOS ONE 17(6) | https://pmc.ncbi.nlm.nih.gov/articles/PMC9205498
+@@ko
+TITLE: 스트레스 받을 때 음악, 효과 있을까? 결과가 엇갈린 두 분석
+DESC: 연구 104건에서는 효과가 있었고, 건강한 사람만 모은 분석에서는 뚜렷하지 않았습니다. 왜 다른지, 그럼 퇴근길에 뭘 들으면 되는지.
+스트레스 해소법 목록에 음악은 거의 빠지지 않습니다. 돈도 거의 안 들고 이어폰만 있으면 되니까요. 그런데 연구를 모아 놓고 보면 답이 하나가 아닙니다.
+## 104건을 모았더니: 효과 있음
+2020년에 나온 분석은 임상시험 104건, 9,617명의 자료를 모았습니다. 음악을 쓴 쪽은 심박수나 혈압, 호르몬 같은 몸의 반응도, 본인이 느끼는 스트레스도 줄었습니다. 효과는 작은 것과 중간 사이였고, 몸보다 마음 쪽이 조금 더 컸습니다.
+## 건강한 사람만 봤더니: 글쎄
+2022년 분석은 질문을 좁혔습니다. 건강한 사람이 스트레스를 받은 다음 음악을 들으면 더 빨리 회복할까? 모아 보니 평균 효과가 작았고, 우연이라고 해도 이상하지 않은 정도였습니다.
+다만 연구마다 결과가 꽤 달랐습니다. 장르, 빠르기, 그리고 누가 곡을 골랐는지에 따라 달라지는 것으로 보인다고 연구진은 적었습니다.
+## 왜 다를까
+두 분석은 서로 다른 걸 물었습니다. 첫 번째는 여러 상황에서 음악을 쓴 연구를 두루 모았고, 두 번째는 이미 스트레스를 받은 건강한 사람의 회복만 봤습니다. 그러니 "음악은 효과가 없다"도 "음악이면 다 풀린다"도 지나친 말입니다. 음악은 약이라기보다 분위기를 바꾸는 도구에 가깝습니다.
+## 그럼 뭘 들을까
+정답 곡은 없습니다. 연구에서 확실한 목록을 뽑을 수 없으니, 아래는 직접 시험해 보는 방법입니다.
+- 남이 만든 "힐링 음악" 말고 본인이 고른 곡으로 시작합니다. 싫은 곡은 느려도 짜증이 납니다.
+- 하루는 느린 곡, 하루는 신나는 곡으로 퇴근길을 채워 봅니다. 집에 도착했을 때 기분을 0에서 10으로 적습니다.
+- 일주일이면 어느 쪽이 맞는지 대충 보입니다. 상황마다 다를 수도 있으니 화난 날과 지친 날을 나눠 적으면 더 좋습니다.
+## 퇴근길 목록 만드는 법
+세 곡이면 됩니다.
+- 첫 곡: 지금 기분과 비슷한 곡. 억지로 밝은 곡을 틀지 않아도 됩니다.
+- 둘째 곡: 조금 가벼운 곡.
+- 셋째 곡: 집에 들어갈 때 듣고 싶은 곡.
+이 순서가 연구로 증명된 건 아닙니다. 회사와 집 사이에 끝나는 지점을 하나 만드는 게 목적입니다. [퇴근했는데 머리는 아직 회사일 때](work-off.html)에 적은 "문 하나 만들기"와 같은 생각입니다.
+> 음악을 틀어 놓고 회사 메신저를 보면 소용이 없습니다. 듣는 동안은 듣기만 하세요.
+## 소리가 오히려 거슬리는 날
+하루 종일 시달린 날엔 음악도 소음입니다. 그럴 땐 이어폰을 빼는 게 맞습니다. [공원에서 20분](nature-20min.html) 조용히 있는 쪽을 권합니다.
+@@en
+TITLE: Does music help with stress? Two reviews that don't quite agree
+DESC: Across 104 trials music helped; in a review of healthy people only, the effect was unclear. Why they differ, and what to play on the way home.
+Music is on nearly every stress relief list. It costs little and all you need is earphones. Put the studies together, though, and there is more than one answer.
+## 104 trials: it helps
+A 2020 analysis pooled 104 trials with 9,617 people. Music lowered physical signs such as heart rate, blood pressure and hormone levels, and people also felt less stressed. The effect was between small and medium, a little larger for how people felt than for the body.
+## Healthy people only: hard to say
+A 2022 analysis asked something narrower. After healthy people have been stressed, does music help them recover faster? The average effect was small, and chance alone could explain it.
+Results varied a lot between studies, however. The authors noted that genre, tempo and who picked the music all seemed to matter.
+## Why the difference
+The two asked different questions. The first gathered music used in many kinds of situations. The second looked only at recovery in healthy people who had already been stressed. So "music doesn't work" and "music fixes everything" both go too far. It is less a medicine than a way to change the mood in the room.
+## So what should you play?
+There is no correct song. The research doesn't give us a reliable playlist, so here is a way to test it on yourself.
+- Start with songs you picked, not someone else's "healing music". A slow song you dislike is still annoying.
+- Fill one trip home with slow songs and another with lively ones. When you arrive, rate your mood from 0 to 10.
+- After a week you will have a rough idea. It may depend on the day, so mark angry days and tired days separately.
+## A three-song trip home
+Three songs are enough.
+- First: one that matches how you feel now. No need to force something cheerful.
+- Second: something a little lighter.
+- Third: the one you want playing as you walk in.
+No study proved this order. The point is to put an ending between work and home, the same idea as the "door" in [home, but your head is still at work](work-off.html).
+> Music won't help while you read work messages. While you listen, just listen.
+## On days when sound is too much
+After a draining day even music is noise. Then taking the earphones out is the right call. Try [twenty quiet minutes in a park](nature-20min.html) instead.
+@@ja
+TITLE: ストレスに音楽は効く？ 結果が分かれた2つの分析
+DESC: 104件の試験では効果あり、健康な人だけを集めた分析でははっきりせず。なぜ違うのか、帰り道に何を聴けばいいのか。
+ストレス解消法のリストに、音楽はほぼ必ず入っています。お金もほとんどかからず、イヤホンがあれば十分です。ところが研究を集めてみると、答えはひとつではありません。
+## 104件を集めると：効果あり
+2020年の分析は、104件の試験、9,617人のデータをまとめました。音楽を使うと、心拍数や血圧、ホルモンといった体の反応も、本人が感じるストレスも減りました。効果は「小」と「中」のあいだで、体より気持ちのほうがやや大きめでした。
+## 健康な人だけを見ると：微妙
+2022年の分析は、質問をしぼりました。健康な人がストレスを受けたあと、音楽を聴くと早く回復するのか。まとめてみると平均の効果は小さく、偶然と言われてもおかしくない程度でした。
+ただし、結果は研究ごとにかなり違いました。ジャンル、テンポ、そして誰が曲を選んだかで変わるようだ、と研究チームは書いています。
+## なぜ違うのか
+2つの分析は、別のことを尋ねています。ひとつ目はさまざまな場面で音楽を使った研究を広く集め、2つ目はすでにストレスを受けた健康な人の回復だけを見ました。ですから「音楽は効かない」も「音楽で全部解消」も言いすぎです。音楽は薬というより、雰囲気を変える道具に近いものです。
+## では何を聴く？
+正解の曲はありません。研究から確かなリストは作れないので、自分で試す方法を書きます。
+- 誰かが作った「癒やしの音楽」ではなく、自分で選んだ曲から始めます。嫌いな曲は、ゆっくりでもイライラします。
+- ある日はゆっくりした曲、別の日はにぎやかな曲で帰ります。家に着いたら気分を0から10で書きます。
+- 1週間でだいたい見えてきます。日によって違うこともあるので、怒った日と疲れた日を分けて書くとなお良いです。
+## 帰り道は3曲で
+3曲あれば足ります。
+- 1曲目：今の気分に近い曲。無理に明るい曲にしなくてかまいません。
+- 2曲目：少し軽い曲。
+- 3曲目：家に入るときに聴きたい曲。
+この順番が研究で証明されたわけではありません。会社と家のあいだに終わりをひとつ作るのが目的です。[退勤したのに頭はまだ会社](work-off.html)に書いた「ドアをひとつ作る」と同じ考えです。
+> 音楽を流しながら仕事のメッセージを見ては意味がありません。聴くあいだは、聴くだけに。
+## 音がうるさく感じる日
+一日中もまれた日は、音楽も騒音です。そんなときはイヤホンを外すのが正解です。[公園で20分](nature-20min.html)、静かに過ごすほうをおすすめします。
+@@zh
+TITLE: 压力大时听音乐有用吗？两份结论不太一样的分析
+DESC: 汇总104项试验时有效，只看健康人时却不明显。为什么不同，下班路上又该听什么。
+解压清单里几乎少不了音乐。花不了多少钱，有耳机就行。可是把研究放在一起看，答案并不只有一个。
+## 汇总104项：有效
+2020年的一份分析汇总了104项试验、9617人的数据。用了音乐之后，心率、血压、激素这些身体反应，以及自己感到的压力都有下降。效果介于小和中等之间，心理方面比身体方面稍大一些。
+## 只看健康人：不好说
+2022年的分析把问题缩小了：健康人在受到压力之后听音乐，会恢复得更快吗？汇总下来平均效果很小，说是偶然也不奇怪。
+不过各项研究的结果差别不小。研究者写道，曲风、快慢，还有歌是谁选的，似乎都有影响。
+## 为什么不同
+两份分析问的不是同一件事。第一份广泛收集了各种场合使用音乐的研究，第二份只看健康人受到压力之后的恢复。所以"音乐没用"和"听歌全都能好"都说过头了。音乐与其说是药，不如说是换个气氛的工具。
+## 那听什么好
+没有标准答案。研究给不出可靠的歌单，所以这里写的是自己试的办法。
+- 先从自己选的歌开始，而不是别人做的"治愈音乐"。不喜欢的歌，再慢也让人烦。
+- 一天下班路上放慢歌，另一天放欢快的歌。到家时给心情打分，0到10。
+- 一周下来大概就能看出哪种适合你。不同日子可能不一样，把生气的日子和疲惫的日子分开记更好。
+## 下班路上的三首歌
+三首就够。
+- 第一首：和现在心情接近的歌，不用勉强放欢快的。
+- 第二首：稍微轻松一点的歌。
+- 第三首：进家门时想听的歌。
+这个顺序并没有被研究证明。目的是在公司和家之间放一个结束点，和[下班了，脑子还在公司](work-off.html)里说的"做一扇门"是同一个意思。
+> 一边放音乐一边看工作消息，就白听了。听的时候只管听。
+## 觉得声音很吵的日子
+被折腾了一整天，音乐也成了噪音。这种时候摘下耳机才对。不如去[公园安静地待20分钟](nature-20min.html)。

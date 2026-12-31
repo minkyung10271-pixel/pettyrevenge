@@ -8,8 +8,13 @@ ART, I18N, BLOG = (os.path.join(ROOT, *p) for p in (('tools', 'articles'), ('too
 SITE, DATE, FIRST = 'https://pettyrevenge.kr', '2026-12-23', '2026-12-04'
 LANGS = ['ko', 'en', 'ja', 'zh']
 ORDER = ['why-i-made', 'making-face', 'making-sound', 'stress-games', 'why-popping-feels-good', 'quick-relief', 'ten-minute-rule',
-         'anger-journal', 'work-off', 'office-stress', 'boss-words', 'after-fight', 'group-chat']
-NEW = {'why-i-made', 'making-face', 'making-sound'}
+         'anger-journal', 'work-off', 'office-stress', 'boss-words', 'after-fight', 'group-chat',
+         'stress-methods', 'stress-food', 'nature-20min', 'music-stress']
+NEW = {'why-i-made', 'making-face', 'making-sound', 'stress-methods', 'stress-food', 'nature-20min', 'music-stress'}
+# DATE 와 다른 날 올린 글: 글 → (날짜, 언어별 표시)
+D1231 = ('2026-12-31', dict(ko='2026년 12월 31일', en='December 31, 2026', ja='2026年12月31日', zh='2026年12月31日'))
+PUB = {k: D1231 for k in ('stress-methods', 'stress-food', 'nature-20min', 'music-stress')}
+date = lambda slug: PUB[slug][0] if slug in PUB else DATE
 # 합친 글의 옛 주소 → 새 글
 MOVED = {'scream-safely': 'stress-games', 'laugh-stress': 'stress-games', 'walk-it-off': 'quick-relief',
          'stretch-release': 'quick-relief', 'small-joys': 'quick-relief', 'write-it-out': 'anger-journal',
@@ -84,7 +89,7 @@ def main_html(a, lang, arts):
     same = [x for x in arts if x['cat'] == a['cat'] and x is not a]
     rel = (same + [x for x in arts[i+1:] + arts[:i] if x['cat'] != a['cat']])[:3]
     h = (f'<p><a href="./">← {u["back"]}</a></p>\n<h1>{html.escape(t, quote=False)}</h1>\n'
-         f'<p class="soft"><a href="../about.html" style="color:inherit">{u["by"]}</a> · <time datetime="{DATE}">{u["d"]}</time>{"" if a["slug"] in NEW else u["upd"]}</p>\n{body(md)}\n')
+         f'<p class="soft"><a href="../about.html" style="color:inherit">{u["by"]}</a> · <time datetime="{date(a["slug"])}">{PUB[a["slug"]][1][lang] if a["slug"] in PUB else u["d"]}</time>{"" if a["slug"] in NEW else u["upd"]}</p>\n{body(md)}\n')
     h += f'<h2>{u["src"]}</h2>\n<ul class="soft">' + ''.join(f'<li><a href="{esc(l)}" rel="noopener">{html.escape(n, quote=False)}</a></li>' for n, l in a['src']) + '</ul>\n'
     if a['cat'] != 'making': h += f'<p class="soft">{u["note"]}</p>\n'
     h += f'<h2>{u["more"]}</h2>\n<div class="list">' + ''.join(f'<a href="{x["slug"]}.html"><b>{html.escape(x[lang][0], quote=False)}</b><span>{html.escape(x[lang][1], quote=False)}</span></a>' for x in rel) + '</div>\n'
@@ -121,7 +126,7 @@ if __name__ == '__main__':
     for a in arts:
         t, d, _ = a['ko']
         ld = '<script type="application/ld+json">' + json.dumps({'@context': 'https://schema.org', '@type': 'Article',
-              'datePublished': DATE if a['slug'] in NEW else FIRST, 'dateModified': DATE,
+              'datePublished': date(a['slug']) if a['slug'] in NEW else FIRST, 'dateModified': date(a['slug']),
               'author': {'@type': 'Organization', 'name': 'Petty Revenge', 'url': SITE + '/about.html'},
               'publisher': {'@type': 'Organization', 'name': 'Petty Revenge'}, 'image': SITE + '/og.png'}) + '</script>\n'
         write(os.path.join(BLOG, a['slug'] + '.html'), page(tpl, f'blog/{a["slug"]}.html', t, d, main_html(a, 'ko', arts), ld))

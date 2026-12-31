@@ -1,0 +1,88 @@
+CAT: science
+SRC: Wagner et al. (2014), The myth of comfort food, Health Psychology 33(12) | https://pubmed.ncbi.nlm.nih.gov/25133833/
+SRC: NPR — Eating comfort foods may not be so comforting after all (2014) | https://www.npr.org/sections/thesalt/2014/10/07/354142689/eating-comfort-foods-may-not-be-so-comforting-after-all
+SRC: Survey of 2,083 Korean office workers (2006), The Safety Technology | https://koreascience.kr/article/JAKO200644271526686.pdf
+@@ko
+TITLE: 스트레스 받을 때 먹으면 정말 풀릴까? 아무것도 안 먹은 사람과 비교한 실험
+DESC: 우울한 영상을 본 뒤 좋아하는 음식을 먹은 사람과 안 먹은 사람을 비교한 실험. 먹는 즐거움은 그대로 두고, 기대만 조금 낮추는 법.
+힘든 날 치킨이나 떡볶이가 생각나는 건 이상한 일이 아닙니다. 2006년에 소개된 국내 직장인 2,083명 설문에서도 스트레스 해소법 1위는 폭음과 폭식(24.1%)이었습니다. 20년 전 조사지만 지금도 낯설지 않습니다. 그런데 정말 풀리는 걸까요?
+## 실험: 슬픈 영상, 그리고 좋아하는 음식
+미국 미네소타대 연구진은 사람들에게 기분이 나빠지는 영상을 보여 줬습니다. 그다음 네 번의 실험에 걸쳐 비교했습니다. 어떤 날은 "기분 풀리는 음식"이라고 직접 고른 것을 주고, 다른 날은 그냥 좋아하는 음식이나 평범한 음식을 주거나, 아무것도 주지 않았습니다.
+기분 풀리는 음식을 먹은 사람은 기분이 나아졌습니다. 여기까지는 예상대로입니다. 그런데 다른 음식을 먹은 사람도, 아무것도 안 먹은 사람도 비슷하게 나아졌습니다.
+## 음식이 아니라 시간이었다
+연구 결과를 쉽게 옮기면 이렇습니다. 가라앉은 기분은 잠시 지나면 어느 정도 돌아오는데, 그때 마침 먹고 있었으니 음식 덕분이라고 느낀다는 겁니다.
+다만 이 실험에서 본 건 영상 때문에 생긴 짧은 기분 변화입니다. 몇 주씩 쌓인 스트레스나, 친구와 같이 먹는 저녁까지 이 결과로 설명할 수는 없습니다.
+## 그럼 먹지 말라는 말인가
+아닙니다. 맛있는 건 맛있어서 먹으면 됩니다. 달라지는 건 순서와 기대입니다.
+- 화가 났을 때 바로 시키지 말고, 먼저 10분만 다른 일을 해 봅니다. 그래도 먹고 싶으면 그건 그냥 먹고 싶은 겁니다.
+- "이걸 먹으면 풀린다" 대신 "이건 맛있다"로 생각합니다. 안 풀려도 실망할 일이 없습니다.
+- 가능하면 누군가와 같이 먹습니다. 음식보다 하소연 쪽이 필요했던 날도 많으니까요.
+술은 이야기가 다릅니다. 술을 스트레스 푸는 방법으로 정해 두지는 마세요.
+## 10분 동안 할 것
+기분이 저절로 돌아올 시간을 벌면 됩니다. [한숨 호흡이나 스트레칭](quick-relief.html), 짧은 산책, 노래 두세 곡이면 10분은 금방 갑니다. [답장을 참는 10분](ten-minute-rule.html)과 원리가 비슷합니다.
+> 배가 고파서 짜증이 난 거라면 얼른 드세요. 끼니를 거른 날의 짜증은 이 글과 상관이 없습니다.
+## 먹는 문제로 힘들다면
+먹는 걸 멈추기 어렵거나, 먹고 나서 심하게 자책하거나, 식사가 두려워졌다면 의지나 요령의 문제가 아닙니다. 혼자 해결하려 하지 말고 병원이나 상담 기관에 이야기해 보세요.
+@@en
+TITLE: Does eating really relieve stress? An experiment that included people who ate nothing
+DESC: Researchers put people in a bad mood, then compared comfort food with other food and with no food. Keep the pleasure, lower the expectations.
+Craving fried chicken on a rough day is nothing strange. In a survey of 2,083 Korean office workers reported in 2006, the most common way to deal with stress was heavy drinking and overeating (24.1%). The survey is twenty years old, but the answer still sounds familiar. Does it work, though?
+## The experiment: sad clips, then a favourite food
+Researchers at the University of Minnesota showed people clips that put them in a bad mood. Then, across four studies, they compared what came next. On one day people got a food they had named as their own comfort food. On another they got a food they simply liked, a neutral food, or nothing.
+People who ate their comfort food felt better, as you would expect. But so did those who ate something else, and so did those who ate nothing, by about as much.
+## It was time, not food
+Put simply: a low mood lifts a little on its own after a while. If you happen to be eating when it does, the food gets the credit.
+Keep in mind that this was a short dip in mood caused by a film. It can't tell us about stress that has built up over weeks, or about dinner with a friend.
+## So should you stop?
+No. Eat good food because it is good. What changes is the order and the expectation.
+- When you are angry, don't order straight away. Do something else for ten minutes. If you still want it, you simply want it.
+- Swap "this will fix my mood" for "this tastes good". Then there is nothing to be let down by.
+- Eat with someone if you can. Some days what you needed was to complain, not to eat.
+Alcohol is another matter. Don't make it your set way of handling stress.
+## What to do with the ten minutes
+You are only buying time for your mood to come back. [Sighing or stretching](quick-relief.html), a short walk or two or three songs will fill it. The idea is close to [waiting ten minutes before you reply](ten-minute-rule.html).
+> If you are irritable because you are hungry, go and eat. A skipped meal is a different problem.
+## If eating itself is hard
+If it feels hard to stop eating, if you blame yourself badly afterwards, or if meals have become frightening, this is not about willpower or tricks. Please don't handle it alone; talk to a doctor or counsellor.
+@@ja
+TITLE: ストレスは食べて解消できる？ 何も食べない人と比べた実験
+DESC: 気分が落ち込む映像を見せたあと、好きな食べ物を食べた人と食べなかった人を比べた実験。楽しみはそのままに、期待だけ少し下げる方法。
+つらい日にフライドチキンが浮かぶのは、おかしなことではありません。2006年に紹介された韓国の会社員2,083人の調査でも、ストレス解消法の1位は暴飲暴食（24.1%）でした。20年前の調査ですが、今でも見覚えのある答えです。では、本当に解消できるのでしょうか。
+## 実験：悲しい映像と、好きな食べ物
+米ミネソタ大学の研究チームは、気分が落ち込む映像を見せたあと、4回の実験で比べました。ある日は、本人が「元気が出る食べ物」に選んだものを出します。別の日は、ただ好きな食べ物やふつうの食べ物を出すか、何も出しません。
+元気が出る食べ物を食べた人は、気分が良くなりました。ここまでは予想どおりです。ところが、別のものを食べた人も、何も食べなかった人も、同じくらい良くなっていました。
+## 食べ物ではなく、時間だった
+かみくだくとこうなります。落ちた気分は、少したてばある程度戻ります。そのときちょうど食べていると、食べ物のおかげだと感じるのです。
+ただし、この実験で見たのは映像による短い気分の変化です。何週間もたまったストレスや、友だちと食べる夕食まで説明できるわけではありません。
+## では食べるなということ？
+いいえ。おいしいものは、おいしいから食べればいいのです。変えるのは順番と期待です。
+- 腹が立ってもすぐ注文せず、10分だけ別のことをします。それでも食べたければ、単に食べたいのです。
+- 「食べればすっきりする」ではなく「これはおいしい」と考えます。すっきりしなくても、がっかりしません。
+- できれば誰かと食べます。必要だったのは食べ物ではなく、愚痴だった日も多いものです。
+お酒は別の話です。ストレス解消法としてお酒を決めておくのはやめましょう。
+## 10分のあいだにすること
+気分が自然に戻る時間をかせげば十分です。[ため息呼吸やストレッチ](quick-relief.html)、短い散歩、曲を2、3曲。10分はすぐたちます。[返信を待つ10分](ten-minute-rule.html)と似た考え方です。
+> おなかがすいてイライラしているなら、早く食べてください。食事を抜いた日のイライラは別の話です。
+## 食べることがつらいなら
+食べるのを止めにくい、食べたあとひどく自分を責める、食事が怖い。そうなっているなら、意志やコツの問題ではありません。ひとりで抱えず、病院や相談機関に話してみてください。
+@@zh
+TITLE: 压力大时吃东西真的能解压吗？一个连"什么都不吃"也比较了的实验
+DESC: 看完让人难过的影片后，吃喜欢的食物和不吃有什么差别？保留吃的乐趣，只把期待放低一点。
+难熬的日子想吃炸鸡，一点也不奇怪。2006年介绍的一份韩国上班族调查（2083人）里，排第一的解压方式就是暴饮暴食（24.1%）。虽然是二十年前的调查，现在看也不陌生。可是，真的能解压吗？
+## 实验：难过的影片，和喜欢的食物
+美国明尼苏达大学的研究团队先给人看会让心情变差的影片，然后用四次实验来比较。有一天，给他们自己选出的"治愈食物"；另一天，给只是喜欢的食物、普通的食物，或者什么都不给。
+吃了治愈食物的人心情变好了，这在意料之中。但吃了别的食物的人，还有什么都没吃的人，也变好了差不多那么多。
+## 起作用的是时间，不是食物
+简单说，低落的心情过一会儿自己就会回来一些。那时候正好在吃东西，就觉得是食物的功劳。
+不过，这个实验看的是影片带来的短暂情绪变化。积了几个星期的压力，或者和朋友一起吃的晚饭，不能用这个结果来解释。
+## 那就别吃了吗？
+不是。好吃的东西，因为好吃就可以吃。要改的是顺序和期待。
+- 生气时别马上点外卖，先做十分钟别的事。还想吃的话，那就只是想吃而已。
+- 把"吃了就好了"换成"这个真好吃"。心情没好转，也不会失望。
+- 可以的话，和别人一起吃。有些日子需要的不是食物，而是找人吐槽。
+酒是另一回事。别把喝酒当成固定的解压方法。
+## 这十分钟做什么
+只要给心情一点自己回来的时间。[叹气呼吸或拉伸](quick-relief.html)、散一小会儿步、听两三首歌，十分钟很快就过去。这和[等十分钟再回复](ten-minute-rule.html)的思路差不多。
+> 如果是因为饿才烦躁，那就快去吃饭。没吃饭的烦躁和这篇文章无关。
+## 如果吃饭本身让你很难受
+如果很难停下来，吃完后狠狠责怪自己，或者开始害怕吃饭，那不是意志力或技巧的问题。别一个人扛着，请找医生或咨询机构聊聊。

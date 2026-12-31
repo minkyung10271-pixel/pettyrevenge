@@ -1,0 +1,123 @@
+@@en
+TITLE: 8 ways to relieve stress, re-sorted by how good the evidence is — Petty Revenge
+DESC: Exercise, nature, breathing, writing, music, food and hitting things: common stress relief advice, sorted into three groups by the research behind it.
+<p><a href="./">← Stress Stories</a></p>
+<h1>8 ways to relieve stress, re-sorted by how good the evidence is</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">By the maker of Petty Revenge</a> · <time datetime="2026-12-31">December 31, 2026</time></p>
+<p>Search for ways to relieve stress and you get a list in seconds, often with exercise and bananas sitting side by side. So instead of a longer list, here is one grouped by evidence. The grouping is my own judgement; the numbers come from the sources below.</p>
+<h2>Worth trying first</h2>
+<ul>
+<li><b>Moving your body</b>: an analysis pooling 1,039 trials and about 128,000 people found less depression, anxiety and distress. Nothing else here has as much data. That is about keeping it up, though, not about sprinting the moment you get angry.</li>
+<li><b>Long out-breaths</b>: free, and you can do it anywhere. The steps are in <a href="quick-relief.html">stress relief in under 5 minutes</a>.</li>
+<li><b>Writing down what's next</b>: good for when work follows you home. See <a href="work-off.html">five minutes before leaving, five before bed</a>.</li>
+</ul>
+<h2>Good, with conditions</h2>
+<ul>
+<li><b>20 minutes in nature</b>: one study found a drop in stress hormone, but it had 36 people. <a href="nature-20min.html">How to do it</a> has its own page.</li>
+<li><b>Music</b>: it helped overall, but when researchers looked only at healthy people listening after something stressful, the effect was unclear. <a href="music-stress.html">Here is what they did</a>.</li>
+<li><b>Writing about feelings</b>: it helps, though the effect is small. <a href="anger-journal.html">Four lines</a> are enough.</li>
+</ul>
+<h2>Feels good, weak evidence</h2>
+<ul>
+<li><b>Eating something nice</b>: mood improved, but it improved just as much in people who ate nothing. More in <a href="stress-food.html">does eating help?</a></li>
+<li><b>Hitting and smashing</b>: it did not bring anger down. Awkward to say as the maker of a bopping game, but that is what <a href="stress-games.html">the research</a> shows.</li>
+</ul>
+<p>This is not a ban on the third group. Fun is a fine reason to do something. It just means you needn't blame yourself when it doesn't fix the stress.</p>
+<h2>Choosing: what state are you in?</h2>
+<ul>
+<li>Heart racing, face hot: breathe first. Exercise can wait until you settle.</li>
+<li>The same thought on repeat: write it down. Sorting it in your head only restarts the loop.</li>
+<li>Not angry, just flat: go outside and walk.</li>
+<li>Days of build-up: skip the one-off fix and decide how many times a week you will move.</li>
+</ul>
+<div class="tip">One at a time, for one week. Try several together and you won't know which one worked.</div>
+<h2>When methods are not the answer</h2>
+<p>If the cause stays, stress relief only helps you hold on. When the problem is workload or a person, look for ways to change that too. If sleep, meals or getting to work have been falling apart for weeks, talk to a doctor or counsellor.</p>
+<h2>Sources</h2>
+<ul class="soft"><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10579187/" rel="noopener">Singh et al. (2023), Physical activity umbrella review, Br J Sports Med</a></li><li><a href="https://www.frontiersin.org/news/2019/04/09/20-minute-nature-pill-relieves-stress/" rel="noopener">Hunter et al. (2019), Nature pill — Frontiers news</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/31167611/" rel="noopener">de Witte et al. (2020), Music interventions, Health Psychology Review 14(2)</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/25133833/" rel="noopener">Wagner et al. (2014), The myth of comfort food, Health Psychology 33(12)</a></li></ul>
+<p class="soft">This is general information and does not replace medical care or counselling.</p>
+<h2>Read next</h2>
+<div class="list"><a href="quick-relief.html"><b>Stress relief in under 5 minutes: pick by the time you have</b><span>Short stress relief sorted by 1, 3 or 5 minutes: the sighing exercise from a Stanford study, seated stretches, and a treat list to make in advance.</span></a><a href="ten-minute-rule.html"><b>How not to reply while angry: the 10-minute rule, with examples</b><span>Messages sent in anger are hard to take back. How to spend ten minutes, before-and-after replies, and ready-made lines that buy you time.</span></a><a href="anger-journal.html"><b>How to keep an anger journal: turn "ugh" into four lines</b><span>Naming a feeling changes how the brain responds, and writing helps a little on average. A four-line template you can copy, with an example.</span></a></div>
+<a class="cta" href="../">Try Petty Revenge</a>
+@@ja
+TITLE: ストレス解消法8つを、根拠の強い順に並べ直してみた — ささやかな仕返し
+DESC: 運動、自然、呼吸、書くこと、音楽、食べること、叩くこと。よくあるストレス解消法を、研究の根拠で3つに分けました。
+<p><a href="./">← ストレスのはなし</a></p>
+<h1>ストレス解消法8つを、根拠の強い順に並べ直してみた</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">文・「ささやかな仕返し」の作者</a> · <time datetime="2026-12-31">2026年12月31日</time></p>
+<p>「ストレス解消法」で探すと、リストはすぐ見つかります。ただ、運動とバナナが同じ列に並んでいたりします。そこで数を増やす代わりに、根拠の量で分けてみました。分け方は作者の判断で、数字は下の資料によるものです。</p>
+<h2>まず試したいもの</h2>
+<ul>
+<li><b>体を動かす</b>：1,039件の試験、約12万8千人をまとめた分析で、抑うつ、不安、心理的苦痛がいずれも減りました。8つの中でデータが最も多い方法です。ただし続けた場合の話で、怒った直後に走れという意味ではありません。</li>
+<li><b>長く吐く呼吸</b>：お金も場所もいりません。やり方は<a href="quick-relief.html">5分以内のストレス解消法</a>にあります。</li>
+<li><b>やることを書いておく</b>：退勤後も仕事が頭に残るときに。<a href="work-off.html">退勤前5分、寝る前5分</a>をどうぞ。</li>
+</ul>
+<h2>良いけれど条件がつくもの</h2>
+<ul>
+<li><b>自然の中で20分</b>：ストレスホルモンが減ったという研究がありますが、参加者は36人です。<a href="nature-20min.html">やり方</a>は別にまとめました。</li>
+<li><b>音楽</b>：全体では効果がありましたが、健康な人がストレスの後に聴く場合だけを集めると、はっきりしませんでした。<a href="music-stress.html">どんな研究か</a>はこちら。</li>
+<li><b>気持ちを書く</b>：役に立ちますが、効果は小さめです。<a href="anger-journal.html">4行</a>で十分です。</li>
+</ul>
+<h2>気分は出るけれど根拠は弱いもの</h2>
+<ul>
+<li><b>おいしいものを食べる</b>：気分は良くなりましたが、何も食べなかった人も同じだけ良くなりました。<a href="stress-food.html">食べて解消できる？</a>で紹介しています。</li>
+<li><b>叩く、壊す</b>：怒りは減りませんでした。叩くゲームの作者が言うのは気まずいのですが、<a href="stress-games.html">研究</a>ではそうなっています。</li>
+</ul>
+<p>3つ目をやめろという意味ではありません。楽しいからやる、で十分です。ただ、すっきりしなくても自分を責める必要はありません。</p>
+<h2>選び方：今どんな状態か</h2>
+<ul>
+<li>心臓がドキドキして顔が熱い：まず呼吸。運動は落ち着いてから。</li>
+<li>同じ考えがぐるぐる回る：書く。頭の中だけで整理すると、また回り始めます。</li>
+<li>怒ってはいないが、だるい：外に出て歩く。</li>
+<li>何日もたまっている：1日だけの解消法より、週に何回動くかを決める。</li>
+</ul>
+<div class="tip">一度にひとつ、1週間だけ。いくつも同時に始めると、何が合ったのかわからなくなります。</div>
+<h2>方法では足りないとき</h2>
+<p>原因がそのままなら、解消法は耐えるための道具でしかありません。仕事量や人が問題なら、そちらを変える方法も一緒に探してください。睡眠、食事、出勤が何週間も崩れているなら、病院や相談機関に話してみてください。</p>
+<h2>参考資料</h2>
+<ul class="soft"><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10579187/" rel="noopener">Singh et al. (2023), Physical activity umbrella review, Br J Sports Med</a></li><li><a href="https://www.frontiersin.org/news/2019/04/09/20-minute-nature-pill-relieves-stress/" rel="noopener">Hunter et al. (2019), Nature pill — Frontiers news</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/31167611/" rel="noopener">de Witte et al. (2020), Music interventions, Health Psychology Review 14(2)</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/25133833/" rel="noopener">Wagner et al. (2014), The myth of comfort food, Health Psychology 33(12)</a></li></ul>
+<p class="soft">この記事は一般的な情報で、診療や相談の代わりにはなりません。</p>
+<h2>続けて読む</h2>
+<div class="list"><a href="quick-relief.html"><b>5分以内のストレス解消法：1分・3分・5分で選ぶ</b><span>残り時間で選ぶ短いストレス解消法。スタンフォードの研究で使われた「ため息呼吸」、座ったままのストレッチ、先に作るごほうびリスト。</span></a><a href="ten-minute-rule.html"><b>怒ったときにすぐ返信しない方法：10分ルールと例文</b><span>怒ったまま送ったメッセージは取り消しにくいもの。10分の過ごし方、返信のビフォー・アフター、時間をかせぐ例文をまとめました。</span></a><a href="anger-journal.html"><b>怒り日記の書き方：「ムカつく」を4行に変える</b><span>感情に名前をつけると脳の反応が変わるという研究と、書くことの現実的な効果。そのまま使える4行の型と例つき。</span></a></div>
+<a class="cta" href="../">「ささやかな仕返し」で遊ぶ</a>
+@@zh
+TITLE: 8种解压方法，按依据的强弱重新排一遍 — 小小报复
+DESC: 运动、自然、呼吸、书写、音乐、吃东西、打东西。把常见的解压方法按研究依据分成三组。
+<p><a href="./">← 压力小故事</a></p>
+<h1>8种解压方法，按依据的强弱重新排一遍</h1>
+<p class="soft"><a href="../about.html" style="color:inherit">文 · 小小报复的作者</a> · <time datetime="2026-12-31">2026年12月31日</time></p>
+<p>搜"解压方法"，清单一下就出来了，只是运动和香蕉常常排在同一列。所以这里不再加长清单，而是按依据多少来分组。分组是作者自己的判断，数字来自下面的资料。</p>
+<h2>值得先试的</h2>
+<ul>
+<li><b>动一动</b>：一项分析汇总了1039项试验、约12.8万人，抑郁、焦虑和心理痛苦都有减轻。八种方法里它的数据最多。不过说的是坚持运动，不是让你一生气就去跑。</li>
+<li><b>拉长呼气</b>：不花钱，也不挑地方。做法见<a href="quick-relief.html">5分钟内的解压方法</a>。</li>
+<li><b>把要做的事写下来</b>：适合下班后工作还跟着你的时候。见<a href="work-off.html">下班前5分钟，睡前5分钟</a>。</li>
+</ul>
+<h2>不错，但有条件的</h2>
+<ul>
+<li><b>在自然里待20分钟</b>：有研究发现压力激素下降，但参加者只有36人。<a href="nature-20min.html">具体做法</a>另有一篇。</li>
+<li><b>音乐</b>：总体上有效，但只看健康人在压力之后听音乐的研究，效果就不明显了。<a href="music-stress.html">研究是怎么做的</a>在这里。</li>
+<li><b>写下情绪</b>：有帮助，但效果偏小。<a href="anger-journal.html">四行</a>就够。</li>
+</ul>
+<h2>感觉不错，依据较弱的</h2>
+<ul>
+<li><b>吃点好的</b>：心情确实变好了，可什么都没吃的人也一样变好了。见<a href="stress-food.html">吃东西能解压吗</a>。</li>
+<li><b>打和砸</b>：没能让怒气减少。由打人小游戏的作者来说有点尴尬，但<a href="stress-games.html">研究</a>就是这样。</li>
+</ul>
+<p>这不是说第三组不能做。因为好玩而做，理由已经足够。只是没解压的时候，不必怪自己。</p>
+<h2>怎么选：你现在是什么状态</h2>
+<ul>
+<li>心跳快、脸发烫：先呼吸，运动等平静下来再说。</li>
+<li>同一个念头转个不停：写下来。只在脑子里整理，它又会转起来。</li>
+<li>没生气，就是提不起劲：出门走走。</li>
+<li>攒了好几天：别找一次性的办法，先定好每周动几次。</li>
+</ul>
+<div class="tip">一次只试一个，试一周。几个一起来，就不知道是哪个管用了。</div>
+<h2>方法不够用的时候</h2>
+<p>原因还在，解压方法就只是帮你撑着的工具。问题出在工作量或某个人身上，也要一起想办法改变那一边。如果睡眠、吃饭、上班已经乱了几个星期，请找医生或咨询机构聊聊。</p>
+<h2>参考资料</h2>
+<ul class="soft"><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10579187/" rel="noopener">Singh et al. (2023), Physical activity umbrella review, Br J Sports Med</a></li><li><a href="https://www.frontiersin.org/news/2019/04/09/20-minute-nature-pill-relieves-stress/" rel="noopener">Hunter et al. (2019), Nature pill — Frontiers news</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/31167611/" rel="noopener">de Witte et al. (2020), Music interventions, Health Psychology Review 14(2)</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/25133833/" rel="noopener">Wagner et al. (2014), The myth of comfort food, Health Psychology 33(12)</a></li></ul>
+<p class="soft">本文为一般信息，不能代替诊疗或心理咨询。</p>
+<h2>接着读</h2>
+<div class="list"><a href="quick-relief.html"><b>5分钟内的解压方法：按1分钟、3分钟、5分钟来选</b><span>按剩余时间挑选的短时解压法：斯坦福研究用过的叹气呼吸、坐着就能做的拉伸，以及提前准备的奖励清单。</span></a><a href="ten-minute-rule.html"><b>生气时怎样忍住不马上回复：10分钟规则与例句</b><span>生气时发出的消息很难收回。这里有10分钟的用法、发送前后的对比，以及可以直接用的缓兵之计。</span></a><a href="anger-journal.html"><b>愤怒日记怎么写：把"烦死了"变成四行字</b><span>给情绪命名会改变大脑反应，而书写的效果其实不大。附上可以直接照抄的四行模板和例子。</span></a></div>
+<a class="cta" href="../">去玩小小报复</a>
